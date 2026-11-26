@@ -14,7 +14,7 @@
   // 1) npx wrangler d1 create wow-words   2) paste the database_id it prints below.
   // 3) npx wrangler d1 migrations apply wow-words --remote
   "d1_databases": [
-    { "binding": "DB", "database_name": "wow-words", "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "wow-words", "database_id": "85c928d9-eaad-4870-8eab-5dad31a9b068", "migrations_dir": "migrations" }
   ],
 
   // Slows down guessing of class codes and passwords (per IP). Remove if you prefer a WAF rule.
