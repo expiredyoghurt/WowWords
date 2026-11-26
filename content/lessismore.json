@@ -1,0 +1,613 @@
+{
+ "note": "Less is more. Each paragraph has three sentences with one phrase each, written {{phrase|plain}}: the plain words show when the child takes the phrase out. Exactly one sentence (keep) tells of the event that causes the feeling. The other two are ordinary moments, marked as such with words like 'as usual', and are over-dressed. The child keeps the one phrase that fits the event.",
+ "paragraphs": [
+  {
+   "level": 1,
+   "id": "LM1-1",
+   "keep": 1,
+   "s": [
+    {
+     "t": "As usual, Mei {{was walking on air as she tied|tied}} her shoelaces.",
+     "item": "F1-10"
+    },
+    {
+     "t": "At assembly, Mei {{was over the moon|was happy}} because she won the spelling prize.",
+     "item": "F1-03"
+    },
+    {
+     "t": "Like every day, she {{was in seventh heaven while she queued|queued}} at the canteen.",
+     "item": "F1-08"
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "id": "LM1-2",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Raj {{had a whale of a time as he washed|washed}} the car.",
+     "item": "F1-07"
+    },
+    {
+     "t": "Like every Saturday, he {{was dizzy with delight while he put|put}} the bucket away.",
+     "item": "F1-04"
+    },
+    {
+     "t": "Then his father gave him a new bicycle, and Raj {{grinned from ear to ear|smiled}}.",
+     "item": "F1-09"
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "id": "LM2-1",
+   "keep": 0,
+   "s": [
+    {
+     "t": "When her best friend moved to another school, Aisyah {{was reduced to tears|was sad}}.",
+     "item": "F2-08"
+    },
+    {
+     "t": "As usual, her brother {{was in the doldrums as he ate|ate}} his toast.",
+     "item": "F2-06"
+    },
+    {
+     "t": "Like every morning, her father {{was wretched with grief while he read|read}} the newspaper.",
+     "item": "F2-05"
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "id": "LM2-2",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Wei Jie {{was down in the dumps as he sharpened|sharpened}} his pencils.",
+     "item": "F2-01"
+    },
+    {
+     "t": "Like every day, the cleaner {{felt blue while she swept|swept}} the corridor.",
+     "item": "F2-03"
+    },
+    {
+     "t": "When the team lost the final, Wei Jie {{looked crestfallen|looked sad}}.",
+     "item": "F2-09"
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "id": "LM3-1",
+   "keep": 1,
+   "s": [
+    {
+     "t": "As usual, Daniel {{was exasperated as he zipped|zipped}} up his bag.",
+     "item": "F3-09"
+    },
+    {
+     "t": "When someone scribbled on his project, Daniel {{was blinded by rage|was angry}}.",
+     "item": "F3-01"
+    },
+    {
+     "t": "Like every afternoon, his friend {{was on the warpath as he wiped|wiped}} the whiteboard.",
+     "item": "F3-05"
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "id": "LM3-2",
+   "keep": 0,
+   "s": [
+    {
+     "t": "When the bully broke her ruler, Hui Min {{expressed outrage|spoke up}}.",
+     "item": "F3-04"
+    },
+    {
+     "t": "As usual, the monitor {{felt animosity as he handed|handed}} out the books.",
+     "item": "F3-07"
+    },
+    {
+     "t": "Like every Friday, the teacher {{was exasperated while she watered|watered}} the plants.",
+     "item": "F3-09"
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "id": "LM4-1",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Farid {{was on pins and needles as he brushed|brushed}} his teeth.",
+     "item": "F4-07"
+    },
+    {
+     "t": "Like every night, he {{felt a sense of foreboding while he folded|folded}} his towel.",
+     "item": "F4-05"
+    },
+    {
+     "t": "When the lights went out in the empty hall, Farid {{shook like a leaf|shook}}.",
+     "item": "F4-09"
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "id": "LM4-2",
+   "keep": 1,
+   "s": [
+    {
+     "t": "As usual, Su Lin {{was scared out of her wits as she opened|opened}} her water bottle.",
+     "item": "F4-08"
+    },
+    {
+     "t": "When a hand touched her shoulder in the dark, Su Lin {{felt her blood run cold|was afraid}}.",
+     "item": "F4-02"
+    },
+    {
+     "t": "Like every day, her cousin {{got goose bumps while he set|set}} the table.",
+     "item": "F4-03"
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "id": "LM5-1",
+   "keep": 0,
+   "s": [
+    {
+     "t": "When the teacher announced a surprise test, Ravi {{was taken aback|was surprised}}.",
+     "item": "F5-03"
+    },
+    {
+     "t": "As usual, his deskmate {{was flabbergasted as he packed|packed}} his pencil case.",
+     "item": "F5-06"
+    },
+    {
+     "t": "Like every break, the girl beside him {{was dumbstruck while she ate|ate}} her biscuit.",
+     "item": "F5-02"
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "id": "LM5-2",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Nora {{was caught off guard as she hung|hung}} up her jacket.",
+     "item": "F5-05"
+    },
+    {
+     "t": "Like every morning, her uncle {{was stupefied while he tied|tied}} his shoes.",
+     "item": "F5-07"
+    },
+    {
+     "t": "When her cousin called her out of the blue, Nora {{was at a loss for words|was surprised}}.",
+     "item": "F5-01"
+    }
+   ]
+  },
+  {
+   "level": 6,
+   "id": "LM6-1",
+   "keep": 1,
+   "s": [
+    {
+     "t": "As usual, Jun Hao {{was bouncing off the walls as he stacked|stacked}} the chairs.",
+     "item": "F6-01"
+    },
+    {
+     "t": "When the coach named him captain, Jun Hao {{felt a ripple of excitement|was excited}}.",
+     "item": "F6-04"
+    },
+    {
+     "t": "Like every Tuesday, his sister {{was bursting with excitement while she folded|folded}} the laundry.",
+     "item": "F6-07"
+    }
+   ]
+  },
+  {
+   "level": 6,
+   "id": "LM6-2",
+   "keep": 0,
+   "s": [
+    {
+     "t": "On the morning of the race, Ann {{raced off with adrenaline pumping|ran off}}.",
+     "item": "F6-02"
+    },
+    {
+     "t": "As usual, her neighbour {{worked with zeal as he trimmed|trimmed}} the hedge.",
+     "item": "F6-10"
+    },
+    {
+     "t": "Like every Sunday, the baker {{sang with fervour while he kneaded|kneaded}} the dough.",
+     "item": "F6-09"
+    }
+   ]
+  },
+  {
+   "level": 7,
+   "id": "LM7-1",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Ben {{had a throbbing toe as he poured|poured}} his juice.",
+     "item": "F7-08"
+    },
+    {
+     "t": "Like every day, his teacher {{was in torment while she marked|marked}} the books.",
+     "item": "F7-02"
+    },
+    {
+     "t": "When the heavy box fell on his foot, Ben {{writhed in pain|cried out}}.",
+     "item": "F7-05"
+    }
+   ]
+  },
+  {
+   "level": 7,
+   "id": "LM7-2",
+   "keep": 1,
+   "s": [
+    {
+     "t": "As usual, Kai {{had an agonising toothache as he sipped|sipped}} his milk.",
+     "item": "F7-06"
+    },
+    {
+     "t": "When he fell off the swing, Kai {{had a tender knee|hurt his knee}} for days.",
+     "item": "F7-04"
+    },
+    {
+     "t": "Like every break, his friend {{had an excruciating headache while he read|read}} a comic.",
+     "item": "F7-07"
+    }
+   ]
+  },
+  {
+   "level": 8,
+   "id": "LM8-1",
+   "keep": 0,
+   "s": [
+    {
+     "t": "After the long hike, Hana {{was dog-tired|was tired}}.",
+     "item": "F8-07"
+    },
+    {
+     "t": "As usual, her brother {{was ready to drop as he watered|watered}} the plants.",
+     "item": "F8-05"
+    },
+    {
+     "t": "Like every morning, her mother {{felt drained while she poured|poured}} the tea.",
+     "item": "F8-10"
+    }
+   ]
+  },
+  {
+   "level": 8,
+   "id": "LM8-2",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Sam {{was worn out as he brushed|brushed}} his hair.",
+     "item": "F8-03"
+    },
+    {
+     "t": "Like every day, his teacher {{was dead on her feet while she wrote|wrote}} the date.",
+     "item": "F8-09"
+    },
+    {
+     "t": "After the school camp, Sam {{slept like a log|slept deeply}} all afternoon.",
+     "item": "F8-02"
+    }
+   ]
+  },
+  {
+   "level": 9,
+   "id": "LM9-1",
+   "keep": 1,
+   "s": [
+    {
+     "t": "As usual, Ravi {{was on the ball as he sharpened|sharpened}} his pencil.",
+     "item": "I1-10"
+    },
+    {
+     "t": "During the maths quiz, Mei {{found it a piece of cake|found it easy}} because she had practised every night.",
+     "item": "I1-09"
+    },
+    {
+     "t": "Like every day, Kai {{had it in the bag when he queued|queued}} at the canteen.",
+     "item": "I1-05"
+    }
+   ]
+  },
+  {
+   "level": 9,
+   "id": "LM9-2",
+   "keep": 0,
+   "s": [
+    {
+     "t": "After an hour in the rain, Dad {{was a sight for sore eyes|was a welcome face}} at the gate.",
+     "item": "I1-01"
+    },
+    {
+     "t": "As usual, Priya {{got the icing on the cake as she poured|poured}} her milk.",
+     "item": "I1-08"
+    },
+    {
+     "t": "Like every day, Zara {{was the cream of the crop as she walked|walked}} to school.",
+     "item": "I1-03"
+    }
+   ]
+  },
+  {
+   "level": 10,
+   "id": "LM10-1",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Su Lin {{hit the books as she brushed|brushed}} her teeth.",
+     "item": "I2-05"
+    },
+    {
+     "t": "Like every night, Farid {{called it a day as he switched|switched}} off the lamp.",
+     "item": "I2-02"
+    },
+    {
+     "t": "When the bus began to leave, Kai {{ran like the wind|ran very fast}} to the stop.",
+     "item": "I2-07"
+    }
+   ]
+  },
+  {
+   "level": 10,
+   "id": "LM10-2",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Jun Hao {{gave it a shot as he tied|tied}} his shoelaces.",
+     "item": "I2-04"
+    },
+    {
+     "t": "Like every day, Nora {{ran out of steam as she walked|walked}} to class.",
+     "item": "I2-08"
+    },
+    {
+     "t": "Before the dentist’s visit, Kai {{bit the bullet|stayed brave}} and sat still.",
+     "item": "I2-01"
+    }
+   ]
+  },
+  {
+   "level": 11,
+   "id": "LM11-1",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Priya {{was all ears as she ate|ate}} her toast.",
+     "item": "I3-01"
+    },
+    {
+     "t": "Like every morning, Wei Jie {{held his tongue as he waited|waited}} for the lift.",
+     "item": "I3-06"
+    },
+    {
+     "t": "When Ms Tan asked about the gift, Farid {{spilled the beans|told the secret}} by accident.",
+     "item": "I3-10"
+    }
+   ]
+  },
+  {
+   "level": 11,
+   "id": "LM11-2",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Kai {{fished for compliments while he combed|combed}} his hair.",
+     "item": "I3-04"
+    },
+    {
+     "t": "Like every day, Raj {{was full of hot air as he drank|drank}} his juice.",
+     "item": "I3-05"
+    },
+    {
+     "t": "Before the surprise party, Nora {{let the cat out of the bag|let the secret slip}} to Dad.",
+     "item": "I3-07"
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "id": "LM12-1",
+   "keep": 1,
+   "s": [
+    {
+     "t": "As usual, Ravi {{flew off the handle as he opened|opened}} his lunch box.",
+     "item": "I4-04"
+    },
+    {
+     "t": "When the children asked to stay up late, Mum {{put her foot down|said no firmly}} at once.",
+     "item": "I4-07"
+    },
+    {
+     "t": "Like every day, Raj {{fanned the flames while he sat|sat}} at his desk.",
+     "item": "I4-03"
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "id": "LM12-2",
+   "keep": 1,
+   "s": [
+    {
+     "t": "As usual, Nora {{hit the roof as she watered|watered}} the plants.",
+     "item": "I4-06"
+    },
+    {
+     "t": "At the meeting, Zara {{stirred up a hornet’s nest|caused a big quarrel}} by naming who was wrong.",
+     "item": "I4-09"
+    },
+    {
+     "t": "Like every day, Kai {{got out of hand as he fed|fed}} the fish.",
+     "item": "I4-05"
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "id": "LM13-1",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Aisyah {{was a social butterfly as she packed|packed}} her bag.",
+     "item": "I5-08"
+    },
+    {
+     "t": "Like every morning, Hui Min {{was on the same page as her mum while she dressed|dressed}} herself.",
+     "item": "I5-06"
+    },
+    {
+     "t": "When the boxes were too heavy, Priya {{gave her classmate a hand|helped her classmate}} at once.",
+     "item": "I5-02"
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "id": "LM13-2",
+   "keep": 2,
+   "s": [
+    {
+     "t": "Like every day, Kai {{was joined at the hip to his shoes while he queued|queued}} at the gate.",
+     "item": "I5-04"
+    },
+    {
+     "t": "As usual, Mei {{saw eye to eye with her clock as she woke|woke}} up.",
+     "item": "I5-07"
+    },
+    {
+     "t": "When her friend said sorry for being late, Zara {{let her friend off the hook|forgave her friend}} at once.",
+     "item": "I5-05"
+    }
+   ]
+  },
+  {
+   "level": 14,
+   "id": "LM14-1",
+   "keep": 2,
+   "s": [
+    {
+     "t": "Like every day, Kai {{ate his toast rain or shine|ate his toast}} at breakfast.",
+     "item": "I6-06"
+    },
+    {
+     "t": "As usual, Priya {{thought twice before she closed|closed}} her bag.",
+     "item": "I6-07"
+    },
+    {
+     "t": "When the doors began to close, Mei {{got there by the skin of her teeth|only just got there}} at the bus stop.",
+     "item": "I6-02"
+    }
+   ]
+  },
+  {
+   "level": 14,
+   "id": "LM14-2",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Raj {{turned a blind eye as he swept|swept}} the floor.",
+     "item": "I6-09"
+    },
+    {
+     "t": "Like every night, Su Lin {{played it by ear while she brushed|brushed}} her teeth.",
+     "item": "I6-05"
+    },
+    {
+     "t": "When his pencil case went missing, Farid {{went on a wild goose chase|searched in all the wrong places}} around school.",
+     "item": "I6-10"
+    }
+   ]
+  },
+  {
+   "level": 15,
+   "id": "LM15-1",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Ravi {{stayed on his toes as he brushed|brushed}} his hair.",
+     "item": "I7-08"
+    },
+    {
+     "t": "Like every day, Mei {{knew it like the back of her hand as she tied|tied}} her shoelaces.",
+     "item": "I7-06"
+    },
+    {
+     "t": "After a week of practice, Su Lin {{knew it by heart|could say it perfectly}} on stage.",
+     "item": "I7-05"
+    }
+   ]
+  },
+  {
+   "level": 15,
+   "id": "LM15-2",
+   "keep": 0,
+   "s": [
+    {
+     "t": "When everyone began collecting stickers, Aisyah {{jumped on the bandwagon|joined the craze}} at once.",
+     "item": "I7-04"
+    },
+    {
+     "t": "As usual, Kai {{decided to live and learn as he ate|ate}} his rice.",
+     "item": "I7-07"
+    },
+    {
+     "t": "Like every day, Zara {{got to the bottom of it as she brushed|brushed}} her hair.",
+     "item": "I7-02"
+    }
+   ]
+  },
+  {
+   "level": 16,
+   "id": "LM16-1",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Daniel {{felt under the weather as he laced|laced}} his shoes.",
+     "item": "I8-09"
+    },
+    {
+     "t": "Like every day, Priya {{had a sweet tooth as she walked|walked}} to class.",
+     "item": "I8-08"
+    },
+    {
+     "t": "When her cousin showed off a new tablet, Hui Min {{was green with envy|was very jealous}} for a moment.",
+     "item": "I8-04"
+    }
+   ]
+  },
+  {
+   "level": 16,
+   "id": "LM16-2",
+   "keep": 2,
+   "s": [
+    {
+     "t": "As usual, Kai {{got a kick out of it as he buttoned|buttoned}} his shirt.",
+     "item": "I8-10"
+    },
+    {
+     "t": "Like every night, Zara {{cracked up as she turned|turned}} off her lamp.",
+     "item": "I8-03"
+    },
+    {
+     "t": "When two children began to quarrel, Ms Tan {{nipped it in the bud|stopped it early}} at once.",
+     "item": "I8-06"
+    }
+   ]
+  }
+ ]
+}

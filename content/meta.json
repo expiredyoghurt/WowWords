@@ -1,0 +1,194 @@
+{
+  "groups": [
+    "Happiness",
+    "Sadness",
+    "Anger",
+    "Fear",
+    "Surprise",
+    "Excitement",
+    "Pain",
+    "Tiredness",
+    "Easy and Excellent",
+    "Hard Work",
+    "Secrets and Talk",
+    "Tempers",
+    "Friends and Fairness",
+    "Chances and Plans",
+    "Knowing and Learning",
+    "Everyday Life",
+    "Size and Things",
+    "Feeling Words",
+    "Looks and Feels",
+    "Moving",
+    "Speaking",
+    "Eating and Looking"
+  ],
+  "allowed": {
+    "Happiness": [
+      "Sadness",
+      "Anger",
+      "Fear",
+      "Tiredness",
+      "Pain"
+    ],
+    "Sadness": [
+      "Happiness",
+      "Excitement",
+      "Surprise",
+      "Tiredness"
+    ],
+    "Anger": [
+      "Happiness",
+      "Excitement",
+      "Fear",
+      "Tiredness"
+    ],
+    "Fear": [
+      "Happiness",
+      "Excitement",
+      "Anger",
+      "Sadness",
+      "Tiredness"
+    ],
+    "Surprise": [
+      "Sadness",
+      "Anger",
+      "Tiredness",
+      "Pain"
+    ],
+    "Excitement": [
+      "Sadness",
+      "Anger",
+      "Fear",
+      "Tiredness",
+      "Pain"
+    ],
+    "Pain": [
+      "Happiness",
+      "Excitement",
+      "Surprise"
+    ],
+    "Tiredness": [
+      "Happiness",
+      "Excitement",
+      "Anger",
+      "Fear",
+      "Surprise"
+    ],
+    "Easy and Excellent": [
+      "Secrets and Talk",
+      "Tempers",
+      "Knowing and Learning",
+      "Everyday Life"
+    ],
+    "Hard Work": [
+      "Secrets and Talk",
+      "Tempers",
+      "Friends and Fairness",
+      "Everyday Life"
+    ],
+    "Secrets and Talk": [
+      "Easy and Excellent",
+      "Hard Work",
+      "Chances and Plans",
+      "Everyday Life"
+    ],
+    "Tempers": [
+      "Easy and Excellent",
+      "Hard Work",
+      "Chances and Plans",
+      "Knowing and Learning",
+      "Everyday Life"
+    ],
+    "Friends and Fairness": [
+      "Easy and Excellent",
+      "Hard Work",
+      "Chances and Plans",
+      "Knowing and Learning",
+      "Everyday Life"
+    ],
+    "Chances and Plans": [
+      "Easy and Excellent",
+      "Secrets and Talk",
+      "Tempers",
+      "Knowing and Learning",
+      "Everyday Life"
+    ],
+    "Knowing and Learning": [
+      "Easy and Excellent",
+      "Tempers",
+      "Friends and Fairness",
+      "Chances and Plans",
+      "Everyday Life"
+    ],
+    "Everyday Life": [
+      "Easy and Excellent",
+      "Hard Work",
+      "Secrets and Talk",
+      "Tempers",
+      "Friends and Fairness",
+      "Chances and Plans",
+      "Knowing and Learning"
+    ],
+    "Size and Things": [
+      "Feeling Words",
+      "Looks and Feels"
+    ],
+    "Feeling Words": [
+      "Size and Things",
+      "Looks and Feels"
+    ],
+    "Looks and Feels": [
+      "Size and Things",
+      "Feeling Words"
+    ],
+    "Moving": [
+      "Speaking",
+      "Eating and Looking"
+    ],
+    "Speaking": [
+      "Moving",
+      "Eating and Looking"
+    ],
+    "Eating and Looking": [
+      "Moving",
+      "Speaking"
+    ]
+  },
+  "mustBeChatty": [
+    "go ballistic",
+    "hissy fit",
+    "bummed out",
+    "pumped",
+    "buzz",
+    "eager beaver",
+    "the heebie-jeebies"
+  ],
+  "zones": [
+    {
+      "id": "feelings",
+      "name": "Feelings",
+      "prefix": "F",
+      "first": 1,
+      "last": 8,
+      "source": "phrases"
+    },
+    {
+      "id": "idioms",
+      "name": "Idioms",
+      "prefix": "I",
+      "first": 9,
+      "last": 16,
+      "source": "idioms"
+    },
+    {
+      "id": "words",
+      "name": "Words",
+      "prefix": "W",
+      "first": 17,
+      "last": 22,
+      "source": "authored",
+      "junior": true
+    }
+  ]
+}

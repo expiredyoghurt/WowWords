@@ -1,0 +1,154 @@
+{
+ "group": "Easy and Excellent",
+ "items": [
+  {
+   "n": 2,
+   "hw": "a sight for sore eyes",
+   "forms": [
+    "a sight for sore eyes"
+   ],
+   "kind": "noun phrase",
+   "m": "wonderful to see after waiting",
+   "use": "was a sight for sore eyes",
+   "g": "m",
+   "sw": "Ravi {{was a welcome sight}} when he arrived with the umbrella.",
+   "sc": "Mei waited in the rain until Dad came with an umbrella. He ___.",
+   "b": "Dad|was|a sight for sore eyes|at|the gate."
+  },
+  {
+   "n": 8,
+   "hw": "best thing since sliced bread",
+   "forms": [
+    "best thing since sliced bread"
+   ],
+   "kind": "noun phrase",
+   "m": "something wonderful and very useful",
+   "use": "called it the best thing since sliced bread",
+   "g": "f",
+   "sw": "Aisyah {{called it wonderful}} when she tried the new robot kit.",
+   "sc": "Aisyah built a moving car in minutes with the robot kit. She ___.",
+   "b": "Aisyah called it|the best thing since sliced bread|at|lunch."
+  },
+  {
+   "n": 16,
+   "hw": "cream of the crop",
+   "forms": [
+    "cream of the crop"
+   ],
+   "kind": "noun phrase",
+   "m": "the very best of a group",
+   "use": "was the cream of the crop",
+   "g": "m",
+   "sw": "Wei Jie {{was among the best}} in the school choir this year.",
+   "sc": "Wei Jie scored the highest marks in the choir audition. He ___.",
+   "b": "Wei Jie|was|the cream of the crop|at|the audition."
+  },
+  {
+   "n": 37,
+   "hw": "hit the nail on the head",
+   "forms": [
+    "hit the nail on the head"
+   ],
+   "kind": "verb phrase",
+   "m": "say exactly the right thing",
+   "use": "hit the nail on the head",
+   "g": "f",
+   "sw": "Nora {{said exactly the right thing}} when she explained why the plant had wilted.",
+   "sc": "Nora guessed that the plant needed more sunlight, and she was correct. She ___.",
+   "b": "Nora|hit the nail on the head|at|the meeting."
+  },
+  {
+   "n": 41,
+   "hw": "in the bag",
+   "forms": [
+    "in the bag"
+   ],
+   "kind": "adjective",
+   "m": "almost certain to be won",
+   "use": "had it in the bag",
+   "g": "m",
+   "sw": "Kai {{felt sure of winning}} when his team led by ten points.",
+   "sc": "Kai’s team was ten points ahead with one minute left. He ___.",
+   "b": "Kai|had|it in the bag|by|halftime."
+  },
+  {
+   "n": 51,
+   "hw": "lion’s share",
+   "forms": [
+    "lion’s share"
+   ],
+   "kind": "noun phrase",
+   "m": "the biggest part of something",
+   "use": "took the lion’s share",
+   "g": "m",
+   "sw": "Daniel {{took the biggest part}} of the pizza because he was very hungry.",
+   "sc": "The pizza was cut into eight slices, and Daniel was starving. He ___.",
+   "b": "Daniel took|the lion’s share|at|lunch."
+  },
+  {
+   "n": 78,
+   "hw": "the best of both worlds",
+   "forms": [
+    "best of both worlds"
+   ],
+   "kind": "noun phrase",
+   "m": "all the good things from two choices",
+   "use": "had the best of both worlds",
+   "g": "f",
+   "sw": "Priya {{had every advantage}} because her flat was near the beach and the school.",
+   "sc": "Priya’s flat is close to the park and the shopping mall. She ___.",
+   "b": "Priya|had|the best of both worlds|in|her estate."
+  },
+  {
+   "n": 79,
+   "hw": "the icing on the cake",
+   "forms": [
+    "icing on the cake"
+   ],
+   "kind": "noun phrase",
+   "m": "a lovely extra on top of good news",
+   "use": "got the icing on the cake",
+   "g": "m",
+   "sw": "Raj {{got a lovely extra}} when his prize came with a free ticket to the zoo.",
+   "sc": "Raj won the art prize, and the judges gave him a zoo ticket as well. He ___.",
+   "b": "Raj|got|the icing on the cake|at|the end."
+  },
+  {
+   "n": 59,
+   "hw": "piece of cake",
+   "forms": [
+    "piece of cake"
+   ],
+   "kind": "noun phrase",
+   "m": "very easy to do",
+   "use": "found it a piece of cake",
+   "g": "f",
+   "sw": "Mei {{found it very easy}} when the quiz had only simple sums.",
+   "sc": "The maths quiz had only simple sums. Mei ___.",
+   "b": "Mei found it|a piece of cake|at|school."
+  },
+  {
+   "n": 58,
+   "hw": "on the ball",
+   "forms": [
+    "on the ball"
+   ],
+   "kind": "adjective",
+   "m": "alert and quick to act",
+   "use": "was on the ball",
+   "g": "f",
+   "sw": "Zara {{was alert and quick}} when the teacher asked a tricky question.",
+   "sc": "The teacher asked a tricky question, and Zara answered at once. She ___.",
+   "b": "Zara|was|on the ball|during|the quiz."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Mei sat down to do the maths quiz.",
+   "Then she read the first few sums.",
+   "In the end, Mei found it a piece of cake and finished early."
+  ],
+  "phrase": 9,
+  "reason": "She sits down, reads the sums, then finishes early."
+ }
+}

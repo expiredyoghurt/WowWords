@@ -1,0 +1,166 @@
+{
+ "group": "Tempers",
+ "items": [
+  {
+   "n": 18,
+   "hw": "drive someone up the wall",
+   "forms": [
+    "drove her brother up the wall",
+    "drove his brother up the wall",
+    "drive someone up the wall"
+   ],
+   "kind": "verb phrase",
+   "m": "make a person extremely irritated",
+   "use": "drove {his} brother up the wall",
+   "g": "f",
+   "sw": "Mei {{annoyed her brother greatly}} by singing the same song all day.",
+   "sc": "Mei sang the same song all morning, and her brother covered his ears. She ___.",
+   "b": "Mei|drove her brother up the wall|at|home."
+  },
+  {
+   "n": 19,
+   "hw": "egg someone on",
+   "forms": [
+    "egged his friend on",
+    "egged her friend on",
+    "egg someone on"
+   ],
+   "kind": "verb phrase",
+   "m": "push a person to do something silly",
+   "use": "egged {his} friend on",
+   "g": "m",
+   "sw": "Daniel {{encouraged his friend}} to jump off the low wall even though it was risky.",
+   "sc": "Daniel’s friend wanted to jump off the low wall, and Daniel cheered. He ___.",
+   "b": "Daniel|egged his friend on|at|the park."
+  },
+  {
+   "n": 21,
+   "hw": "fan the flames",
+   "forms": [
+    "fan the flames",
+    "fanned the flames"
+   ],
+   "kind": "verb phrase",
+   "m": "make a bad situation worse",
+   "use": "fanned the flames",
+   "g": "m",
+   "sw": "Raj {{made things worse}} when he laughed at the two arguing boys.",
+   "sc": "Two boys were arguing about a football, and Raj laughed at them. He ___.",
+   "b": "Raj|fanned the flames|during|the quarrel."
+  },
+  {
+   "n": 24,
+   "hw": "fly off the handle",
+   "forms": [
+    "fly off the handle",
+    "flew off the handle"
+   ],
+   "kind": "verb phrase",
+   "m": "become angry all of a sudden",
+   "use": "flew off the handle",
+   "g": "m",
+   "sw": "Ravi {{became very angry}} when someone knocked over his tower of blocks.",
+   "sc": "Someone knocked over Ravi’s tower of blocks. He ___.",
+   "b": "Ravi|flew off the handle|at|the noise."
+  },
+  {
+   "n": 27,
+   "hw": "get out of hand",
+   "forms": [
+    "get out of hand",
+    "got out of hand"
+   ],
+   "kind": "verb phrase",
+   "m": "become too wild to control",
+   "use": "got out of hand",
+   "g": "f",
+   "sw": "Zara’s game {{became too wild}} when twenty children joined in.",
+   "sc": "Twenty children ran around at Zara’s party and nobody listened. The party ___.",
+   "b": "The game|got out of hand|during|the break."
+  },
+  {
+   "n": 38,
+   "hw": "hit the roof",
+   "forms": [
+    "hit the roof"
+   ],
+   "kind": "verb phrase",
+   "m": "become extremely angry",
+   "use": "hit the roof",
+   "g": "f",
+   "sw": "Aisyah’s dad {{became extremely angry}} when he saw the dent in the car.",
+   "sc": "Aisyah’s dad saw a big dent in the car door. He ___.",
+   "b": "Dad|hit the roof|when|he|saw the dent."
+  },
+  {
+   "n": 64,
+   "hw": "put one’s foot down",
+   "forms": [
+    "put his foot down",
+    "put her foot down",
+    "put my foot down"
+   ],
+   "kind": "verb phrase",
+   "m": "firmly refuse to allow something",
+   "use": "put {his} foot down",
+   "g": "f",
+   "sw": "Mum {{said no firmly}} when the children asked to stay up after midnight.",
+   "sc": "The children begged to stay up after midnight. Mum ___.",
+   "b": "Mum|put her foot down|at|bedtime."
+  },
+  {
+   "n": 67,
+   "hw": "rain on somebody’s parade",
+   "forms": [
+    "rained on his sister’s parade",
+    "rained on her sister’s parade",
+    "rain on somebody’s parade"
+   ],
+   "kind": "verb phrase",
+   "m": "ruin another person’s happy moment",
+   "use": "rained on {his} sister’s parade",
+   "g": "m",
+   "sw": "Raj {{spoiled his sister’s happy moment}} by saying her cake looked burnt.",
+   "sc": "Raj’s sister was proud of her cake, but he said it looked burnt. He ___.",
+   "b": "Raj|rained on his sister’s parade|during|dinner."
+  },
+  {
+   "n": 74,
+   "hw": "stir up a hornet’s nest",
+   "forms": [
+    "stir up a hornet’s nest",
+    "stirred up a hornet’s nest"
+   ],
+   "kind": "verb phrase",
+   "m": "cause a lot of trouble and anger",
+   "use": "stirred up a hornet’s nest",
+   "g": "f",
+   "sw": "Nora {{caused a lot of trouble}} when she told the class who had cheated.",
+   "sc": "Nora told the whole class who had copied the answers. She ___.",
+   "b": "Nora|stirred up a hornet’s nest|at|school."
+  },
+  {
+   "n": 77,
+   "hw": "the last straw",
+   "forms": [
+    "the last straw"
+   ],
+   "kind": "noun phrase",
+   "m": "the final problem that ends your patience",
+   "use": "was the last straw",
+   "g": "m",
+   "sw": "For Ravi, the broken pencil {{was the final upset}} after a bad day.",
+   "sc": "Ravi had a bad day, and then his pencil snapped. It ___.",
+   "b": "The snapped pencil|was|the last straw|for|poor Ravi."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Ravi built a tall tower of blocks.",
+   "Then his little brother ran past and knocked it down.",
+   "Finally, Ravi flew off the handle and shouted."
+  ],
+  "phrase": 4,
+  "reason": "He builds the tower, it is knocked down, then he shouts."
+ }
+}

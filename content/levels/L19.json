@@ -1,0 +1,144 @@
+{
+ "group": "Looks and Feels",
+ "items": [
+  {
+   "hw": "sparkling",
+   "forms": [
+    "sparkling"
+   ],
+   "kind": "adjective",
+   "m": "shining with many tiny flashes",
+   "use": "sparkling",
+   "g": "m",
+   "sw": "The water was {{shining brightly}} in the sun.",
+   "sc": "The sun lit up the pool. The water was ___.",
+   "b": "The water|was|sparkling|in|the sun."
+  },
+  {
+   "hw": "noisy",
+   "forms": [
+    "noisy"
+   ],
+   "kind": "adjective",
+   "m": "making a lot of sound",
+   "use": "noisy",
+   "g": "m",
+   "sw": "The canteen was {{full of loud sounds}} at lunch.",
+   "sc": "Hundreds of children ate lunch and shouted. The canteen was ___.",
+   "b": "The canteen|was|noisy|at|lunch."
+  },
+  {
+   "hw": "silent",
+   "forms": [
+    "silent"
+   ],
+   "kind": "adjective",
+   "m": "making no sound at all",
+   "use": "silent",
+   "g": "m",
+   "sw": "The library was {{very quiet}} at night.",
+   "sc": "Nobody spoke in the library. It was ___.",
+   "b": "The library|was|silent|at|night."
+  },
+  {
+   "hw": "delicious",
+   "forms": [
+    "delicious"
+   ],
+   "kind": "adjective",
+   "m": "tasting very good",
+   "use": "delicious",
+   "g": "m",
+   "sw": "The soup was {{very tasty}} and warm.",
+   "sc": "Mum made soup, and Kai asked for more. It was ___.",
+   "b": "The soup|was|delicious|for|lunch."
+  },
+  {
+   "hw": "fluffy",
+   "forms": [
+    "fluffy"
+   ],
+   "kind": "adjective",
+   "m": "soft and light like cotton",
+   "use": "fluffy",
+   "g": "m",
+   "sw": "The pillow was {{soft and light}} under my head.",
+   "sc": "The pillow felt like a cloud. It was ___.",
+   "b": "The pillow|was|fluffy|on|the bed."
+  },
+  {
+   "hw": "sticky",
+   "forms": [
+    "sticky"
+   ],
+   "kind": "adjective",
+   "m": "likely to stick to things",
+   "use": "sticky",
+   "g": "m",
+   "sw": "The honey was {{like glue}} on my hands.",
+   "sc": "Honey dripped onto Ravi’s hands. It was ___.",
+   "b": "The honey|was|sticky|on|my hands."
+  },
+  {
+   "hw": "slippery",
+   "forms": [
+    "slippery"
+   ],
+   "kind": "adjective",
+   "m": "hard to hold or walk on",
+   "use": "slippery",
+   "g": "m",
+   "sw": "The wet floor was {{hard to stand on}}.",
+   "sc": "The floor was wet and Kai nearly fell. It was ___.",
+   "b": "The floor|was|slippery|after|the rain."
+  },
+  {
+   "hw": "gloomy",
+   "forms": [
+    "gloomy"
+   ],
+   "kind": "adjective",
+   "m": "dark and dull",
+   "use": "gloomy",
+   "g": "m",
+   "sw": "The sky was {{dark and grey}} all day.",
+   "sc": "Clouds covered the sun all day. The sky was ___.",
+   "b": "The sky|was|gloomy|during|the storm."
+  },
+  {
+   "hw": "colourful",
+   "forms": [
+    "colourful"
+   ],
+   "kind": "adjective",
+   "m": "full of bright shades",
+   "use": "colourful",
+   "g": "m",
+   "sw": "The kite was {{red, blue and yellow}} in the sky.",
+   "sc": "The kite was red, blue, green and orange. It was ___.",
+   "b": "The kite|was|colourful|in|the sky."
+  },
+  {
+   "hw": "freezing",
+   "forms": [
+    "freezing"
+   ],
+   "kind": "adjective",
+   "m": "extremely cold",
+   "use": "freezing",
+   "g": "m",
+   "sw": "The water was {{very cold}} on my feet.",
+   "sc": "Mei opened the freezer and touched the ice. It was ___.",
+   "b": "The ice|was|freezing|in|the freezer."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Kai walked to the beach in the morning.",
+   "Then the sun came out.",
+   "Finally, the sea looked sparkling."
+  ],
+  "phrase": 1,
+  "reason": "He walks to the beach, the sun comes out, then the sea shines."
+ }
+}

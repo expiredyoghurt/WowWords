@@ -1,0 +1,167 @@
+{
+ "group": "Secrets and Talk",
+ "items": [
+  {
+   "n": 4,
+   "hw": "all ears",
+   "forms": [
+    "all ears"
+   ],
+   "kind": "adjective",
+   "m": "listening with full attention",
+   "use": "was all ears",
+   "g": "f",
+   "sw": "Priya {{listened closely}} when the teacher began to tell the class about the trip.",
+   "sc": "The teacher said she had exciting news about the trip. Priya ___.",
+   "b": "Priya|was|all ears|during|the talk."
+  },
+  {
+   "n": 7,
+   "hw": "beat around the bush",
+   "forms": [
+    "beat around the bush",
+    "beating around the bush"
+   ],
+   "kind": "verb phrase",
+   "m": "avoid getting to the point",
+   "use": "beat around the bush",
+   "g": "m",
+   "sw": "Ravi {{avoided the point}} instead of saying that he broke the ruler.",
+   "sc": "Ravi did not want to say that he broke the ruler. He ___.",
+   "b": "Ravi|beat around the bush|for|ages."
+  },
+  {
+   "n": 20,
+   "hw": "elephant in the room",
+   "forms": [
+    "elephant in the room"
+   ],
+   "kind": "noun phrase",
+   "m": "an obvious problem nobody mentions",
+   "use": "ignored the elephant in the room",
+   "g": "f",
+   "sw": "Aisyah {{ignored the obvious problem}} when the group chatted about everything except the late project.",
+   "sc": "Nobody in the group mentioned the late project. Aisyah ___.",
+   "b": "Aisyah ignored|the elephant in the room|at|lunch."
+  },
+  {
+   "n": 23,
+   "hw": "fish for compliments",
+   "forms": [
+    "fish for compliments",
+    "fished for compliments",
+    "fishing for compliments"
+   ],
+   "kind": "verb phrase",
+   "m": "try to get people to praise you",
+   "use": "fished for compliments",
+   "g": "m",
+   "sw": "Kai {{tried to get praise}} by asking everyone whether his new haircut looked good.",
+   "sc": "Kai asked everybody whether his new haircut looked good. He ___.",
+   "b": "Kai|fished for compliments|at|school."
+  },
+  {
+   "n": 25,
+   "hw": "full of hot air",
+   "forms": [
+    "full of hot air"
+   ],
+   "kind": "adjective",
+   "m": "talking a lot with nothing real behind it",
+   "use": "was full of hot air",
+   "g": "m",
+   "sw": "Jun Hao {{talked big but did nothing}} when he promised to win every race.",
+   "sc": "Jun Hao boasted that he would win every race, but he came last. He ___.",
+   "b": "Jun Hao|was|full of hot air|at|the track."
+  },
+  {
+   "n": 40,
+   "hw": "hold one’s tongue",
+   "forms": [
+    "hold his tongue",
+    "held his tongue",
+    "hold her tongue",
+    "held her tongue",
+    "hold my tongue",
+    "held my tongue"
+   ],
+   "kind": "verb phrase",
+   "m": "stay quiet when you want to speak",
+   "use": "held {his} tongue",
+   "g": "m",
+   "sw": "Wei Jie {{stayed quiet}} although he wanted to correct his friend’s mistake.",
+   "sc": "Wei Jie wanted to correct his friend, but he knew it would be rude. He ___.",
+   "b": "Wei Jie|held his tongue|during|the talk."
+  },
+  {
+   "n": 50,
+   "hw": "let the cat out of the bag",
+   "forms": [
+    "let the cat out of the bag"
+   ],
+   "kind": "verb phrase",
+   "m": "let a secret slip by accident",
+   "use": "let the cat out of the bag",
+   "g": "f",
+   "sw": "Nora {{told the secret by mistake}} when she mentioned the surprise party.",
+   "sc": "Nora promised to keep the surprise party quiet, but she mentioned it to Dad. She ___.",
+   "b": "Nora|let the cat out of the bag|at|dinner."
+  },
+  {
+   "n": 61,
+   "hw": "pipe down",
+   "forms": [
+    "pipe down",
+    "piped down"
+   ],
+   "kind": "verb phrase",
+   "m": "stop making noise",
+   "reg": "chatty",
+   "use": "piped down",
+   "g": "f",
+   "sw": "“Zara {{went quiet}} when the principal walked in,” said Mei.",
+   "sc": "The principal walked into the noisy hall. “Zara ___,” he said.",
+   "b": "“Zara|piped down|today,”|said Mei."
+  },
+  {
+   "n": 63,
+   "hw": "pull someone’s leg",
+   "forms": [
+    "pull someone’s leg",
+    "pulling his friend’s leg",
+    "pulling her friend’s leg"
+   ],
+   "kind": "verb phrase",
+   "m": "tease a person with a made-up story",
+   "use": "was pulling {his} friend’s leg",
+   "g": "f",
+   "sw": "Hui Min {{was teasing her friend}} when she said the test was cancelled.",
+   "sc": "Hui Min told her friend that the test was cancelled, but it was a joke. She ___.",
+   "b": "Hui Min|was|pulling her friend’s leg|at|lunch."
+  },
+  {
+   "n": 72,
+   "hw": "spill the beans",
+   "forms": [
+    "spill the beans",
+    "spilled the beans"
+   ],
+   "kind": "verb phrase",
+   "m": "share every private detail",
+   "use": "spilled the beans",
+   "g": "m",
+   "sw": "Farid {{revealed the secret}} about the class gift to Ms Tan.",
+   "sc": "The class planned a secret gift for their teacher, but Farid told her about it. He ___.",
+   "b": "Farid|spilled the beans|at|lunch."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "The class planned a surprise for Ms Tan.",
+   "Soon Farid was asked what the class was planning.",
+   "At last, Farid spilled the beans by accident."
+  ],
+  "phrase": 10,
+  "reason": "The plan is made, Farid is asked, then he lets it out."
+ }
+}

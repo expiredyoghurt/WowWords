@@ -1,0 +1,167 @@
+{
+ "group": "Hard Work",
+ "items": [
+  {
+   "n": 9,
+   "hw": "bite the bullet",
+   "forms": [
+    "bite the bullet",
+    "bit the bullet"
+   ],
+   "kind": "verb phrase",
+   "m": "do a hard thing bravely",
+   "use": "bit the bullet",
+   "g": "m",
+   "sw": "Farid {{faced it bravely}} and ran the whole cross-country route in the rain.",
+   "sc": "It was raining hard, but Farid still had to run the cross-country route. He ___.",
+   "b": "Farid|bit the bullet|before|the race."
+  },
+  {
+   "n": 12,
+   "hw": "call it a day",
+   "forms": [
+    "call it a day",
+    "called it a day"
+   ],
+   "kind": "verb phrase",
+   "m": "stop working for now",
+   "use": "called it a day",
+   "g": "m",
+   "sw": "Jun Hao {{stopped for the day}} when the sun began to set and he felt tired.",
+   "sc": "Jun Hao had weeded the garden for three hours, and it was getting dark. He ___.",
+   "b": "Jun Hao|called it a day|at|six o’clock."
+  },
+  {
+   "n": 28,
+   "hw": "get your act together",
+   "forms": [
+    "get your act together",
+    "got her act together",
+    "got his act together",
+    "got my act together"
+   ],
+   "kind": "verb phrase",
+   "m": "start doing things in an organised way",
+   "use": "got {his} act together",
+   "g": "f",
+   "sw": "Priya {{became organised}} when she saw her messy desk before the test.",
+   "sc": "Priya’s desk was a mess before the big test. She ___.",
+   "b": "Priya|got her act together|before|the test."
+  },
+  {
+   "n": 31,
+   "hw": "give something a shot",
+   "forms": [
+    "give something a shot",
+    "give it a shot",
+    "gave it a shot"
+   ],
+   "kind": "verb phrase",
+   "m": "try it for the first time",
+   "use": "gave it a shot",
+   "g": "m",
+   "sw": "Ravi {{tried it}} when his friend showed him how to juggle.",
+   "sc": "Ravi’s friend showed him how to juggle three balls. He ___.",
+   "b": "Ravi|gave it a shot|after|school."
+  },
+  {
+   "n": 36,
+   "hw": "hit the books",
+   "forms": [
+    "hit the books"
+   ],
+   "kind": "verb phrase",
+   "m": "study hard",
+   "use": "hit the books",
+   "g": "f",
+   "sw": "Su Lin {{studied hard}} when the exams were two weeks away.",
+   "sc": "Su Lin’s exams were only two weeks away. She ___.",
+   "b": "Su Lin|hit the books|after|dinner."
+  },
+  {
+   "n": 48,
+   "hw": "leave no stone unturned",
+   "forms": [
+    "leave no stone unturned",
+    "left no stone unturned"
+   ],
+   "kind": "verb phrase",
+   "m": "try every possible way",
+   "use": "left no stone unturned",
+   "g": "f",
+   "sw": "Mei {{tried every way}} to find her lost library card.",
+   "sc": "Mei’s library card was missing, so she searched every room, bag and drawer. She ___.",
+   "b": "Mei|left no stone unturned|at|home."
+  },
+  {
+   "n": 65,
+   "hw": "run like the wind",
+   "forms": [
+    "run like the wind",
+    "ran like the wind"
+   ],
+   "kind": "verb phrase",
+   "m": "go extremely fast",
+   "use": "ran like the wind",
+   "g": "m",
+   "sw": "Kai {{ran extremely fast}} when the school bus started to leave.",
+   "sc": "The school bus began to leave without Kai. He ___.",
+   "b": "Kai|ran like the wind|to|the stop."
+  },
+  {
+   "n": 66,
+   "hw": "run out of steam",
+   "forms": [
+    "run out of steam",
+    "ran out of steam"
+   ],
+   "kind": "verb phrase",
+   "m": "lose all your energy",
+   "use": "ran out of steam",
+   "g": "m",
+   "sw": "Wei Jie {{lost all his energy}} halfway through the long hike.",
+   "sc": "The hike up the hill was long, and Wei Jie was slowing down. He ___.",
+   "b": "Wei Jie|ran out of steam|during|the hike."
+  },
+  {
+   "n": 76,
+   "hw": "take a crack at it",
+   "forms": [
+    "take a crack at it",
+    "took a crack at it"
+   ],
+   "kind": "verb phrase",
+   "m": "make an attempt",
+   "use": "took a crack at it",
+   "g": "f",
+   "sw": "Zara {{made an attempt}} when the teacher asked for someone to solve the puzzle.",
+   "sc": "The teacher put a hard puzzle on the board and asked for a volunteer. Zara ___.",
+   "b": "Zara|took a crack at it|after|lunch."
+  },
+  {
+   "n": 88,
+   "hw": "wrap your head around something",
+   "forms": [
+    "wrap his head around",
+    "wrap her head around",
+    "wrap my head around"
+   ],
+   "kind": "verb phrase",
+   "m": "understand a very hard idea",
+   "use": "could not wrap {his} head around it",
+   "g": "m",
+   "sw": "Daniel {{could not understand it}} even after the teacher explained long division twice.",
+   "sc": "The teacher explained long division twice, but Daniel was still lost. He ___.",
+   "b": "Daniel could not|wrap his head around it|at|first."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Su Lin looked at the calendar on her wall.",
+   "Next she saw that her exams were close.",
+   "Finally, Su Lin hit the books every evening."
+  ],
+  "phrase": 5,
+  "reason": "She sees the calendar, notices the exams, then studies."
+ }
+}

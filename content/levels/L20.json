@@ -1,0 +1,144 @@
+{
+ "group": "Moving",
+ "items": [
+  {
+   "hw": "dashed",
+   "forms": [
+    "dashed"
+   ],
+   "kind": "single word",
+   "m": "ran very fast for a short way",
+   "use": "dashed",
+   "g": "f",
+   "sw": "Priya {{ran very fast}} to catch the bus.",
+   "sc": "Priya was late for the bus. She ___ to the stop.",
+   "b": "Priya|dashed|to|the stop."
+  },
+  {
+   "hw": "tiptoed",
+   "forms": [
+    "tiptoed"
+   ],
+   "kind": "single word",
+   "m": "walked quietly on your toes",
+   "use": "tiptoed",
+   "g": "m",
+   "sw": "Kai {{walked very softly}} to the door.",
+   "sc": "The baby was asleep. Kai ___ to the door.",
+   "b": "Kai|tiptoed|to|the door."
+  },
+  {
+   "hw": "stomped",
+   "forms": [
+    "stomped"
+   ],
+   "kind": "single word",
+   "m": "walked with loud, heavy steps",
+   "use": "stomped",
+   "g": "f",
+   "sw": "Mei {{walked with loud steps}} to her room.",
+   "sc": "Mei was very cross about the game. She ___ to her room.",
+   "b": "Mei|stomped|to|her room."
+  },
+  {
+   "hw": "crawled",
+   "forms": [
+    "crawled"
+   ],
+   "kind": "single word",
+   "m": "moved on hands and knees",
+   "use": "crawled",
+   "g": "m",
+   "sw": "The baby {{moved on hands and knees}} across the mat.",
+   "sc": "The baby wanted the red ball. He ___ across the mat.",
+   "b": "The baby|crawled|to|the ball."
+  },
+  {
+   "hw": "hopped",
+   "forms": [
+    "hopped"
+   ],
+   "kind": "single word",
+   "m": "jumped on one foot",
+   "use": "hopped",
+   "g": "f",
+   "sw": "Zara {{jumped on one foot}} across the yard.",
+   "sc": "Zara played hopscotch in the yard. She ___ from square to square.",
+   "b": "Zara|hopped|to|the end."
+  },
+  {
+   "hw": "wandered",
+   "forms": [
+    "wandered"
+   ],
+   "kind": "single word",
+   "m": "walked around with no plan",
+   "use": "wandered",
+   "g": "m",
+   "sw": "Farid {{walked around with no plan}} in the park.",
+   "sc": "Farid had nothing to do after school. He ___ around the park.",
+   "b": "Farid|wandered|in|the park."
+  },
+  {
+   "hw": "marched",
+   "forms": [
+    "marched"
+   ],
+   "kind": "single word",
+   "m": "walked with firm, even steps",
+   "use": "marched",
+   "g": "m",
+   "sw": "The band {{walked in step}} to the field.",
+   "sc": "The band played loudly in the parade. They ___ to the field.",
+   "b": "The band|marched|to|the field."
+  },
+  {
+   "hw": "tumbled",
+   "forms": [
+    "tumbled"
+   ],
+   "kind": "single word",
+   "m": "fell and rolled over",
+   "use": "tumbled",
+   "g": "m",
+   "sw": "Daniel {{fell and rolled}} down the grassy slope.",
+   "sc": "Daniel lost his balance on the slope. He ___ down the grass.",
+   "b": "Daniel|tumbled|on|the grass."
+  },
+  {
+   "hw": "leapt",
+   "forms": [
+    "leapt"
+   ],
+   "kind": "single word",
+   "m": "jumped high or far",
+   "use": "leapt",
+   "g": "m",
+   "sw": "The cat {{jumped high}} onto the wall.",
+   "sc": "The cat saw a bird on the wall. It ___ up at once.",
+   "b": "The cat|leapt|on|the wall."
+  },
+  {
+   "hw": "staggered",
+   "forms": [
+    "staggered"
+   ],
+   "kind": "single word",
+   "m": "walked unsteadily, almost falling",
+   "use": "staggered",
+   "g": "m",
+   "sw": "Raj {{walked unsteadily}} under the heavy box.",
+   "sc": "The box was far too heavy for Raj. He ___ to the door.",
+   "b": "Raj|staggered|to|the door."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Priya heard the bus coming.",
+   "Then she grabbed her bag.",
+   "Finally, Priya dashed to the stop."
+  ],
+  "phrase": 1,
+  "reason": "She hears the bus, grabs her bag, then runs."
+ }
+}

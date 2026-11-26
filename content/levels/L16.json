@@ -1,0 +1,164 @@
+{
+ "group": "Everyday Life",
+ "items": [
+  {
+   "n": 6,
+   "hw": "back on one’s feet",
+   "forms": [
+    "back on his feet",
+    "back on her feet",
+    "back on my feet"
+   ],
+   "kind": "adjective",
+   "m": "healthy and active again",
+   "use": "was back on {his} feet",
+   "g": "m",
+   "sw": "Kai {{was well again}} after resting at home for three days.",
+   "sc": "Kai had a bad cold and rested at home for three days. Now he ___.",
+   "b": "Kai|was|back on his feet|after|a week."
+  },
+  {
+   "n": 14,
+   "hw": "costs an arm and a leg",
+   "forms": [
+    "cost an arm and a leg",
+    "costs an arm and a leg"
+   ],
+   "kind": "verb phrase",
+   "m": "be extremely expensive",
+   "use": "cost an arm and a leg",
+   "g": "f",
+   "sw": "Mei’s new bicycle {{was very expensive}} because it had special gears.",
+   "sc": "Mei’s new bicycle had special gears and a light frame. It ___.",
+   "b": "The bicycle|cost an arm and a leg|at|the shop."
+  },
+  {
+   "n": 15,
+   "hw": "crack up",
+   "forms": [
+    "crack up",
+    "cracked up"
+   ],
+   "kind": "verb phrase",
+   "m": "burst out laughing",
+   "use": "cracked up",
+   "g": "m",
+   "sw": "Daniel {{burst out laughing}} when the teacher’s chair made a funny squeak.",
+   "sc": "The teacher’s chair made a loud, funny squeak. Daniel ___.",
+   "b": "Daniel|cracked up|when|he|heard it."
+  },
+  {
+   "n": 35,
+   "hw": "green with envy",
+   "forms": [
+    "green with envy"
+   ],
+   "kind": "adjective",
+   "m": "very jealous",
+   "use": "was green with envy",
+   "g": "f",
+   "sw": "Hui Min {{was very jealous}} when her cousin showed off a new tablet.",
+   "sc": "Hui Min’s cousin showed off a shiny new tablet. She ___.",
+   "b": "Hui Min|was|green with envy|at|the party."
+  },
+  {
+   "n": 53,
+   "hw": "make yourself scarce",
+   "forms": [
+    "make himself scarce",
+    "made himself scarce"
+   ],
+   "kind": "verb phrase",
+   "m": "leave quickly to avoid trouble",
+   "reg": "chatty",
+   "use": "made himself scarce",
+   "g": "m",
+   "sw": "“Kai {{went away quickly}} when Mum began to wrap the presents,” said Dad.",
+   "sc": "Mum began to wrap the birthday presents. “Kai ___,” he said.",
+   "b": "“Kai|made himself scarce|today,”|said Dad."
+  },
+  {
+   "n": 54,
+   "hw": "nip something in the bud",
+   "forms": [
+    "nip it in the bud",
+    "nipped it in the bud"
+   ],
+   "kind": "verb phrase",
+   "m": "stop a problem early",
+   "use": "nipped it in the bud",
+   "g": "f",
+   "sw": "Ms Tan {{stopped it early}} when she saw two children starting to quarrel.",
+   "sc": "Ms Tan saw two children starting to argue. She ___.",
+   "b": "Ms Tan|nipped it in the bud|at|once."
+  },
+  {
+   "n": 60,
+   "hw": "pig out",
+   "forms": [
+    "pig out",
+    "pigged out"
+   ],
+   "kind": "verb phrase",
+   "m": "eat far too much",
+   "reg": "chatty",
+   "use": "pigged out",
+   "g": "m",
+   "sw": "“Kai {{ate far too much}} at the buffet,” said Dad.",
+   "sc": "There was a huge birthday buffet. “Kai ___,” she said.",
+   "b": "“Kai|pigged out|today,”|said Mum."
+  },
+  {
+   "n": 75,
+   "hw": "sweet tooth",
+   "forms": [
+    "sweet tooth"
+   ],
+   "kind": "noun phrase",
+   "m": "a great love of sugary food",
+   "use": "had a sweet tooth",
+   "g": "f",
+   "sw": "Zara {{loved sugary food}} and always chose cake first.",
+   "sc": "Zara always picked cake before anything else at the party. She ___.",
+   "b": "Zara|had|a sweet tooth|at|parties."
+  },
+  {
+   "n": 84,
+   "hw": "under the weather",
+   "forms": [
+    "under the weather"
+   ],
+   "kind": "adjective",
+   "m": "slightly unwell",
+   "use": "felt under the weather",
+   "g": "m",
+   "sw": "Raj {{felt slightly unwell}} so he stayed home.",
+   "sc": "Raj woke up with a sore throat and a tired body. He ___.",
+   "b": "Raj|felt|under the weather|at|school."
+  },
+  {
+   "n": 26,
+   "hw": "get a kick out of something",
+   "forms": [
+    "get a kick out of",
+    "got a kick out of"
+   ],
+   "kind": "verb phrase",
+   "m": "enjoy it very much",
+   "use": "got a kick out of it",
+   "g": "f",
+   "sw": "Priya {{enjoyed it very much}} when her little brother tried to juggle.",
+   "sc": "Priya’s little brother tried to juggle oranges and dropped them all. She ___.",
+   "b": "Priya|got a kick out of it|during|the show."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Raj woke up with a sore throat.",
+   "Then he told his mum that his head felt heavy.",
+   "Finally, Raj admitted that he felt under the weather."
+  ],
+  "phrase": 9,
+  "reason": "He wakes with a sore throat, tells Mum, then admits he is unwell."
+ }
+}

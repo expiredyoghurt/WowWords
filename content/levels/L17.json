@@ -1,0 +1,144 @@
+{
+ "group": "Size and Things",
+ "items": [
+  {
+   "hw": "enormous",
+   "forms": [
+    "enormous"
+   ],
+   "kind": "adjective",
+   "m": "extremely big",
+   "use": "enormous",
+   "g": "m",
+   "sw": "The whale at the zoo was {{very big}}.",
+   "sc": "We saw a whale at the zoo. It was ___.",
+   "b": "The whale|was|enormous|at|the zoo."
+  },
+  {
+   "hw": "tiny",
+   "forms": [
+    "tiny"
+   ],
+   "kind": "adjective",
+   "m": "very small",
+   "use": "tiny",
+   "g": "m",
+   "sw": "The ant was {{very small}} on the leaf.",
+   "sc": "An ant sat on a leaf. It was ___.",
+   "b": "The ant|was|tiny|on|the leaf."
+  },
+  {
+   "hw": "narrow",
+   "forms": [
+    "narrow"
+   ],
+   "kind": "adjective",
+   "m": "not wide",
+   "use": "narrow",
+   "g": "m",
+   "sw": "The path was {{not wide}} between the walls.",
+   "sc": "The path ran between two walls. It was ___.",
+   "b": "The path|was|narrow|at|the wall."
+  },
+  {
+   "hw": "steep",
+   "forms": [
+    "steep"
+   ],
+   "kind": "adjective",
+   "m": "going up or down very sharply",
+   "use": "steep",
+   "g": "m",
+   "sw": "The hill was {{very hard to climb}} for the little boy.",
+   "sc": "Ravi pushed his bike up the hill. It was ___.",
+   "b": "The hill|was|steep|at|the school."
+  },
+  {
+   "hw": "shallow",
+   "forms": [
+    "shallow"
+   ],
+   "kind": "adjective",
+   "m": "not deep",
+   "use": "shallow",
+   "g": "m",
+   "sw": "The pool was {{not deep}} at the baby end.",
+   "sc": "Little children played at one end of the pool. It was ___.",
+   "b": "The pool|was|shallow|at|the end."
+  },
+  {
+   "hw": "crowded",
+   "forms": [
+    "crowded"
+   ],
+   "kind": "adjective",
+   "m": "full of people",
+   "use": "crowded",
+   "g": "m",
+   "sw": "The train was {{full of people}} at six o’clock.",
+   "sc": "Everyone went home at six o’clock. The train was ___.",
+   "b": "The train|was|crowded|at|six o’clock."
+  },
+  {
+   "hw": "spacious",
+   "forms": [
+    "spacious"
+   ],
+   "kind": "adjective",
+   "m": "with lots of room",
+   "use": "spacious",
+   "g": "m",
+   "sw": "The new hall was {{very roomy}} for all of us.",
+   "sc": "The new hall had room for a hundred children. It was ___.",
+   "b": "The hall|was|spacious|for|everyone."
+  },
+  {
+   "hw": "heavy",
+   "forms": [
+    "heavy"
+   ],
+   "kind": "adjective",
+   "m": "hard to lift",
+   "use": "heavy",
+   "g": "m",
+   "sw": "The bag of rice was {{hard to lift}} for Mei.",
+   "sc": "Mei could not lift the bag of rice. It was ___.",
+   "b": "The bag|was|heavy|for|her."
+  },
+  {
+   "hw": "ancient",
+   "forms": [
+    "ancient"
+   ],
+   "kind": "adjective",
+   "m": "extremely old, from long ago",
+   "use": "ancient",
+   "g": "m",
+   "sw": "The temple was {{extremely old}} and made of stone.",
+   "sc": "The temple was built thousands of years ago. It was ___.",
+   "b": "The temple|was|ancient|in|the town."
+  },
+  {
+   "hw": "fragile",
+   "forms": [
+    "fragile"
+   ],
+   "kind": "adjective",
+   "m": "easily broken",
+   "use": "fragile",
+   "g": "m",
+   "sw": "The glass was {{easy to break}}, so Dad held it gently.",
+   "sc": "Dad held the thin glass very gently. It was ___.",
+   "b": "The glass|was|fragile|in|his hands."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Mei went to the zoo with her class.",
+   "Then she saw a whale in the big pool.",
+   "Finally, Mei said the whale was enormous."
+  ],
+  "phrase": 1,
+  "reason": "She goes to the zoo, sees the whale, then describes it."
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "wow-words",
+  "version": "0.6.0",
+  "description": "Wow Words: tap-only phrase practice for Primary 4 to 6.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:items": "node scripts/build-items.mjs",
+    "make:review": "node scripts/make-review.mjs",
+    "check:content": "node scripts/check-content.mjs",
+    "check:content:selftest": "node scripts/check-content.mjs --self-test",
+    "test:engine": "node --test \"test/engine/*.test.mjs\"",
+    "test:server": "node --test \"test/server/*.test.mjs\"",
+    "test:ui": "node --test \"test/ui/*.test.mjs\"",
+    "test:visual": "node test/visual/run.mjs",
+    "test:visual:update": "UPDATE=1 node test/visual/run.mjs",
+    "test": "npm run build:items && npm run check:content && npm run check:content:selftest && npm run test:engine && npm run test:version && npm run test:server && npm run test:ui && npm run test:visual",
+    "serve": "node scripts/serve.mjs",
+    "test:version": "node --test \"test/version/*.test.mjs\""
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "pixelmatch": "^7.2.0",
+    "pngjs": "^7.0.0"
+  }
+}

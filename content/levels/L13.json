@@ -1,0 +1,166 @@
+{
+ "group": "Friends and Fairness",
+ "items": [
+  {
+   "n": 17,
+   "hw": "cut somebody some slack",
+   "forms": [
+    "cut his friend some slack",
+    "cut her friend some slack",
+    "cut somebody some slack"
+   ],
+   "kind": "verb phrase",
+   "m": "be kinder and less strict",
+   "use": "cut {his} friend some slack",
+   "g": "m",
+   "sw": "Daniel {{was kind and patient with his friend}} after he forgot the book.",
+   "sc": "Daniel’s friend forgot the book for the second time, but Daniel stayed patient. He ___.",
+   "b": "Daniel|cut his friend some slack|after|class."
+  },
+  {
+   "n": 30,
+   "hw": "give someone a hand",
+   "forms": [
+    "gave her classmate a hand",
+    "gave his classmate a hand",
+    "give someone a hand"
+   ],
+   "kind": "verb phrase",
+   "m": "help a person with a task",
+   "use": "gave {his} classmate a hand",
+   "g": "f",
+   "sw": "Priya {{helped her classmate}} with the heavy boxes.",
+   "sc": "Her classmate could not lift the heavy boxes alone. Priya ___.",
+   "b": "Priya|gave her classmate a hand|with|the boxes."
+  },
+  {
+   "n": 32,
+   "hw": "give someone the cold shoulder",
+   "forms": [
+    "gave his friend the cold shoulder",
+    "gave her friend the cold shoulder",
+    "give someone the cold shoulder"
+   ],
+   "kind": "verb phrase",
+   "m": "ignore a person on purpose",
+   "use": "gave {his} friend the cold shoulder",
+   "g": "m",
+   "sw": "Kai {{ignored his friend}} after they argued about the game.",
+   "sc": "Kai and his friend argued about the game, and now Kai would not even look at him. He ___.",
+   "b": "Kai|gave his friend the cold shoulder|at|school."
+  },
+  {
+   "n": 43,
+   "hw": "joined at the hip",
+   "forms": [
+    "joined at the hip"
+   ],
+   "kind": "adjective",
+   "m": "always together",
+   "use": "was joined at the hip to {his} best friend",
+   "g": "m",
+   "sw": "Ravi {{was always with his best friend}} at school.",
+   "sc": "Ravi and his best friend walked, ate and played together every day. He ___.",
+   "b": "Ravi|was|joined at the hip|with|his friend."
+  },
+  {
+   "n": 49,
+   "hw": "let someone off the hook",
+   "forms": [
+    "let his friend off the hook",
+    "let her friend off the hook",
+    "let someone off the hook"
+   ],
+   "kind": "verb phrase",
+   "m": "free a person from blame",
+   "use": "let {his} friend off the hook",
+   "g": "f",
+   "sw": "Zara {{excused her friend}} when she said sorry for being late.",
+   "sc": "Zara’s friend was late and said sorry, so Zara did not scold her. She ___.",
+   "b": "Zara|let her friend off the hook|after|school."
+  },
+  {
+   "n": 57,
+   "hw": "on the same page",
+   "forms": [
+    "on the same page"
+   ],
+   "kind": "adjective",
+   "m": "understanding and agreeing with others",
+   "use": "was on the same page as {his} teammates",
+   "g": "m",
+   "sw": "Wei Jie {{agreed with his teammates}} about how to win the game.",
+   "sc": "Wei Jie and his teammates all agreed on the plan for the game. He ___.",
+   "b": "Wei Jie|was|on the same page|with|the team."
+  },
+  {
+   "n": 69,
+   "hw": "see eye to eye",
+   "forms": [
+    "see eye to eye",
+    "saw eye to eye"
+   ],
+   "kind": "verb phrase",
+   "m": "have the same opinion",
+   "use": "saw eye to eye with {his} sister",
+   "g": "f",
+   "sw": "Hui Min {{had the same opinion as her sister}} about which pet to adopt.",
+   "sc": "Hui Min and her sister both wanted a rabbit. She ___.",
+   "b": "Hui Min|saw eye to eye|with|her sister."
+  },
+  {
+   "n": 71,
+   "hw": "social butterfly",
+   "forms": [
+    "social butterfly"
+   ],
+   "kind": "noun phrase",
+   "m": "someone who loves chatting to everyone",
+   "use": "was a social butterfly",
+   "g": "f",
+   "sw": "Aisyah {{chatted happily to everyone}} at the school fair.",
+   "sc": "At the school fair, Aisyah chatted with every single visitor. She ___.",
+   "b": "Aisyah|was|a social butterfly|at|the fair."
+  },
+  {
+   "n": 73,
+   "hw": "steal someone’s thunder",
+   "forms": [
+    "stole his friend’s thunder",
+    "stole her friend’s thunder",
+    "steal someone’s thunder"
+   ],
+   "kind": "verb phrase",
+   "m": "take credit that another person earned",
+   "use": "stole {his} friend’s thunder",
+   "g": "m",
+   "sw": "Raj {{took the attention from his friend}} by announcing his own prize first.",
+   "sc": "Raj’s friend was about to announce his prize, but Raj spoke first. He ___.",
+   "b": "Raj|stole his friend’s thunder|at|assembly."
+  },
+  {
+   "n": 86,
+   "hw": "wet blanket",
+   "forms": [
+    "wet blanket"
+   ],
+   "kind": "noun phrase",
+   "m": "a person who spoils others’ fun",
+   "reg": "chatty",
+   "use": "was a wet blanket",
+   "g": "m",
+   "sw": "“Ravi {{spoiled the fun}} when he refused to join the game,” said Mei.",
+   "sc": "Ravi refused to join the game. “He ___,” she said.",
+   "b": "“Ravi|was|a wet blanket|today,”|said Mei."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Kai and Jun Hao argued about the game.",
+   "The next day, Kai walked past Jun Hao in the corridor.",
+   "In the end, Kai gave his friend the cold shoulder."
+  ],
+  "phrase": 3,
+  "reason": "They argue, then Kai walks past, then he ignores his friend."
+ }
+}

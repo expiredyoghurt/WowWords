@@ -1,0 +1,161 @@
+{
+ "group": "Chances and Plans",
+ "items": [
+  {
+   "n": 5,
+   "hw": "at the drop of a hat",
+   "forms": [
+    "at the drop of a hat"
+   ],
+   "kind": "noun phrase",
+   "m": "immediately, with no planning",
+   "use": "joined in at the drop of a hat",
+   "g": "m",
+   "sw": "Kai {{joined in at once}} when his friends asked him to play.",
+   "sc": "Kai’s friends asked him to play football, and he ran to join them. He ___.",
+   "b": "Kai joined in|at the drop of a hat|after|school."
+  },
+  {
+   "n": 11,
+   "hw": "by the skin of your teeth",
+   "forms": [
+    "by the skin of his teeth",
+    "by the skin of her teeth",
+    "by the skin of my teeth"
+   ],
+   "kind": "adjective",
+   "m": "only just, with no time left",
+   "use": "got there by the skin of {his} teeth",
+   "g": "f",
+   "sw": "Priya {{only just got there}} before the doors closed.",
+   "sc": "Priya ran to the bus stop as the doors began to close. She ___.",
+   "b": "Priya got there|by the skin of her teeth|at|noon."
+  },
+  {
+   "n": 13,
+   "hw": "coast is clear",
+   "forms": [
+    "coast was clear",
+    "coast is clear"
+   ],
+   "kind": "noun phrase",
+   "m": "no one is around to see",
+   "use": "waited until the coast was clear",
+   "g": "m",
+   "sw": "Ravi {{waited until nobody was watching}} before he took a biscuit.",
+   "sc": "Ravi wanted a biscuit before dinner, but Mum was in the kitchen. He ___.",
+   "b": "Ravi waited until|the coast was clear|at|home."
+  },
+  {
+   "n": 42,
+   "hw": "in the clear",
+   "forms": [
+    "in the clear"
+   ],
+   "kind": "adjective",
+   "m": "free from danger or blame",
+   "use": "was in the clear",
+   "g": "m",
+   "sw": "Wei Jie {{was safe from blame}} when the camera showed who broke the vase.",
+   "sc": "The camera showed that someone else broke the vase. Wei Jie ___.",
+   "b": "Wei Jie|was|in the clear|at|last."
+  },
+  {
+   "n": 62,
+   "hw": "play it by ear",
+   "forms": [
+    "play it by ear",
+    "played it by ear"
+   ],
+   "kind": "verb phrase",
+   "m": "decide as things happen",
+   "use": "played it by ear",
+   "g": "f",
+   "sw": "Mei {{decided as she went}} because she did not have a plan for the trip.",
+   "sc": "Mei had no plan for the day trip. She ___.",
+   "b": "Mei|played it by ear|during|the trip."
+  },
+  {
+   "n": 68,
+   "hw": "rain or shine",
+   "forms": [
+    "rain or shine"
+   ],
+   "kind": "noun phrase",
+   "m": "whatever the weather is like",
+   "use": "went jogging rain or shine",
+   "g": "f",
+   "sw": "Zara {{went jogging whatever the weather}} before the big race.",
+   "sc": "Zara was training for a big race and never skipped a run. She ___.",
+   "b": "Zara went jogging|rain or shine|before|dawn."
+  },
+  {
+   "n": 81,
+   "hw": "think twice",
+   "forms": [
+    "think twice",
+    "thought twice"
+   ],
+   "kind": "verb phrase",
+   "m": "consider carefully before acting",
+   "use": "thought twice",
+   "g": "f",
+   "sw": "Nora {{considered carefully}} before she jumped off the high diving board.",
+   "sc": "The diving board was very high, and Nora looked down at the water. She ___.",
+   "b": "Nora|thought twice|before|jumping."
+  },
+  {
+   "n": 82,
+   "hw": "throw caution to the wind",
+   "forms": [
+    "throw caution to the wind",
+    "threw caution to the wind"
+   ],
+   "kind": "verb phrase",
+   "m": "take a big risk without worrying",
+   "use": "threw caution to the wind",
+   "g": "m",
+   "sw": "Jun Hao {{took a big risk}} and tried out for the school play.",
+   "sc": "Jun Hao was very shy, but he signed up for the school play anyway. He ___.",
+   "b": "Jun Hao|threw caution to the wind|at|auditions."
+  },
+  {
+   "n": 83,
+   "hw": "turn a blind eye",
+   "forms": [
+    "turn a blind eye",
+    "turned a blind eye"
+   ],
+   "kind": "verb phrase",
+   "m": "pretend not to see something wrong",
+   "use": "turned a blind eye to it",
+   "g": "m",
+   "sw": "Mr Lee {{pretended not to see it}} when the boys ran in the corridor.",
+   "sc": "The boys ran in the corridor, but Mr Lee kept walking. He ___.",
+   "b": "Mr Lee|turned a blind eye|to|it."
+  },
+  {
+   "n": 87,
+   "hw": "wild goose chase",
+   "forms": [
+    "wild goose chase"
+   ],
+   "kind": "noun phrase",
+   "m": "a hopeless search for something",
+   "use": "went on a wild goose chase",
+   "g": "m",
+   "sw": "Farid {{went on a hopeless search}} for his pencil case, which was in his bag all along.",
+   "sc": "Farid searched all over the school for his pencil case, but it was in his bag. He ___.",
+   "b": "Farid went on|a wild goose chase|at|school."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Mei and her cousin went to the park.",
+   "Soon they saw that the rain was coming.",
+   "In the end, Mei played it by ear and chose a new game."
+  ],
+  "phrase": 5,
+  "reason": "They go to the park, see the rain, then change the plan."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "group": "Speaking",
+ "items": [
+  {
+   "hw": "whispered",
+   "forms": [
+    "whispered"
+   ],
+   "kind": "single word",
+   "m": "spoke very softly",
+   "use": "whispered",
+   "g": "f",
+   "sw": "Mei {{spoke very softly}} in the library.",
+   "sc": "The library was quiet. Mei ___ to her friend.",
+   "b": "Mei|whispered|to|her friend."
+  },
+  {
+   "hw": "shouted",
+   "forms": [
+    "shouted"
+   ],
+   "kind": "single word",
+   "m": "spoke very loudly",
+   "use": "shouted",
+   "g": "m",
+   "sw": "Ravi {{called out loudly}} across the field.",
+   "sc": "His friend was far away on the field. Ravi ___ across the grass.",
+   "b": "Ravi|shouted|to|his friend."
+  },
+  {
+   "hw": "mumbled",
+   "forms": [
+    "mumbled"
+   ],
+   "kind": "single word",
+   "m": "spoke in an unclear voice",
+   "use": "mumbled",
+   "g": "m",
+   "sw": "Kai {{spoke in a low, unclear way}} when asked a question.",
+   "sc": "Kai was shy and his voice was hard to hear. He ___ his answer.",
+   "b": "Kai|mumbled|to|the teacher."
+  },
+  {
+   "hw": "giggled",
+   "forms": [
+    "giggled"
+   ],
+   "kind": "single word",
+   "m": "laughed in a silly, light way",
+   "use": "giggled",
+   "g": "f",
+   "sw": "Priya {{laughed in a silly way}} at the funny face.",
+   "sc": "Dad made a funny face. Priya ___.",
+   "b": "Priya|giggled|at|the joke."
+  },
+  {
+   "hw": "groaned",
+   "forms": [
+    "groaned"
+   ],
+   "kind": "single word",
+   "m": "made a low sound of annoyance",
+   "use": "groaned",
+   "g": "m",
+   "sw": "The class {{made a sound of annoyance}} when the teacher gave homework.",
+   "sc": "Mr Lee gave everyone extra homework. The class ___.",
+   "b": "The class|groaned|at|the news."
+  },
+  {
+   "hw": "sighed",
+   "forms": [
+    "sighed"
+   ],
+   "kind": "single word",
+   "m": "let out a long, tired breath",
+   "use": "sighed",
+   "g": "f",
+   "sw": "Su Lin {{let out a long breath}} when the bell rang.",
+   "sc": "The long day was finally over. Su Lin ___ and smiled.",
+   "b": "Su Lin|sighed|at|last."
+  },
+  {
+   "hw": "gasped",
+   "forms": [
+    "gasped"
+   ],
+   "kind": "single word",
+   "m": "breathed in suddenly in surprise",
+   "use": "gasped",
+   "g": "f",
+   "sw": "Zara {{breathed in suddenly}} when the lights came on.",
+   "sc": "The lights came on and there was a cake. Zara ___.",
+   "b": "Zara|gasped|at|the cake."
+  },
+  {
+   "hw": "announced",
+   "forms": [
+    "announced"
+   ],
+   "kind": "single word",
+   "m": "told everyone in a clear voice",
+   "use": "announced",
+   "g": "f",
+   "sw": "The teacher {{told everyone clearly}} that school was closing early.",
+   "sc": "Ms Tan stood up and spoke to the whole hall. She ___ the winner.",
+   "b": "Ms Tan|announced|to|the class."
+  },
+  {
+   "hw": "exclaimed",
+   "forms": [
+    "exclaimed"
+   ],
+   "kind": "single word",
+   "m": "said something suddenly with excitement",
+   "use": "exclaimed",
+   "g": "f",
+   "sw": "Nora {{said with sudden excitement}} that she saw a rainbow.",
+   "sc": "A rainbow appeared over the school. Nora ___ with joy.",
+   "b": "Nora|exclaimed|at|the rainbow."
+  },
+  {
+   "hw": "begged",
+   "forms": [
+    "begged"
+   ],
+   "kind": "single word",
+   "m": "asked for something in a needy way",
+   "use": "begged",
+   "g": "m",
+   "sw": "Jun Hao {{asked again and again}} for a puppy.",
+   "sc": "Jun Hao wanted a puppy so much. He ___ his mum for one.",
+   "b": "Jun Hao|begged|for|a puppy."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "The class sat in the library.",
+   "Soon Mei had a secret to share.",
+   "At last, Mei whispered it to her friend."
+  ],
+  "phrase": 1,
+  "reason": "The class sits down, Mei has a secret, then she tells it softly."
+ }
+}

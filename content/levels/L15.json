@@ -1,0 +1,165 @@
+{
+ "group": "Knowing and Learning",
+ "items": [
+  {
+   "n": 3,
+   "hw": "a taste of your own medicine",
+   "forms": [
+    "a taste of his own medicine",
+    "a taste of her own medicine",
+    "a taste of my own medicine"
+   ],
+   "kind": "noun phrase",
+   "m": "the same bad treatment you gave",
+   "use": "got a taste of {his} own medicine",
+   "g": "m",
+   "sw": "Kai {{was treated the way he treated others}} when his friend teased him.",
+   "sc": "Kai often teased his friend, but today his friend teased him back. He ___.",
+   "b": "Kai|got|a taste of his own medicine|at|lunch."
+  },
+  {
+   "n": 29,
+   "hw": "get to the bottom of it",
+   "forms": [
+    "get to the bottom of it",
+    "got to the bottom of it"
+   ],
+   "kind": "verb phrase",
+   "m": "find out the real cause",
+   "use": "got to the bottom of it",
+   "g": "f",
+   "sw": "Priya {{found out the real cause}} after the sandwiches went missing.",
+   "sc": "The sandwiches kept going missing from the fridge. Priya ___.",
+   "b": "Priya|got to the bottom of it|at|last."
+  },
+  {
+   "n": 34,
+   "hw": "go against the grain",
+   "forms": [
+    "go against the grain",
+    "went against the grain"
+   ],
+   "kind": "verb phrase",
+   "m": "feel wrong or unnatural to you",
+   "use": "went against the grain",
+   "g": "f",
+   "sw": "Getting up early {{felt unnatural}} for Mei because she loved her sleep.",
+   "sc": "Mei loved to sleep in. A five o’clock alarm ___ for her.",
+   "b": "Early rising|went against the grain|for|her."
+  },
+  {
+   "n": 44,
+   "hw": "jump on the bandwagon",
+   "forms": [
+    "jump on the bandwagon",
+    "jumped on the bandwagon"
+   ],
+   "kind": "verb phrase",
+   "m": "join something because it is popular",
+   "use": "jumped on the bandwagon",
+   "g": "f",
+   "sw": "Aisyah {{joined in because it was popular}} when everyone began collecting stickers.",
+   "sc": "Everyone in class suddenly began collecting stickers. Aisyah ___.",
+   "b": "Aisyah|jumped on the bandwagon|at|school."
+  },
+  {
+   "n": 46,
+   "hw": "know by heart",
+   "forms": [
+    "by heart"
+   ],
+   "kind": "verb phrase",
+   "m": "remember perfectly, word for word",
+   "use": "knew it by heart",
+   "g": "f",
+   "sw": "Su Lin {{remembered it perfectly}} after practising the poem every night.",
+   "sc": "Su Lin practised the poem every night for a week. She ___.",
+   "b": "Su Lin knew it|by heart|at|the contest."
+  },
+  {
+   "n": 47,
+   "hw": "know something like the back of your hand",
+   "forms": [
+    "like the back of his hand",
+    "like the back of her hand",
+    "like the back of my hand"
+   ],
+   "kind": "verb phrase",
+   "m": "be completely familiar with it",
+   "use": "knew it like the back of {his} hand",
+   "g": "m",
+   "sw": "Jun Hao {{knew it very well}} after walking the same path to school every day.",
+   "sc": "Jun Hao walked the same path to school every day for years. He ___.",
+   "b": "Jun Hao knew it|like the back of his hand|at|dawn."
+  },
+  {
+   "n": 52,
+   "hw": "live and learn",
+   "forms": [
+    "live and learn"
+   ],
+   "kind": "verb phrase",
+   "m": "accept that mistakes teach you things",
+   "use": "decided to live and learn",
+   "g": "m",
+   "sw": "Kai {{accepted his mistake and moved on}} after he lost his bus pass.",
+   "sc": "Kai lost his bus pass and had to pay again. He ___.",
+   "b": "Kai decided to|live and learn|at|last."
+  },
+  {
+   "n": 56,
+   "hw": "on one’s toes",
+   "forms": [
+    "on his toes",
+    "on her toes",
+    "on my toes"
+   ],
+   "kind": "adjective",
+   "m": "ready and alert",
+   "use": "stayed on {his} toes",
+   "g": "m",
+   "sw": "Ravi {{stayed alert}} while he waited for the ball in the goal.",
+   "sc": "Ravi was the goalkeeper, and the other team kept shooting. He ___.",
+   "b": "Ravi stayed|on his toes|during|the match."
+  },
+  {
+   "n": 70,
+   "hw": "slipped someone’s mind",
+   "forms": [
+    "slipped his mind",
+    "slipped her mind",
+    "slipped my mind"
+   ],
+   "kind": "verb phrase",
+   "m": "be forgotten for a while",
+   "use": "slipped {his} mind",
+   "g": "f",
+   "sw": "Mei’s homework {{was forgotten}} until she reached school.",
+   "sc": "Mei remembered her homework only after she reached school. It ___.",
+   "b": "The homework|slipped her mind|at|home."
+  },
+  {
+   "n": 80,
+   "hw": "the tip of the iceberg",
+   "forms": [
+    "tip of the iceberg"
+   ],
+   "kind": "noun phrase",
+   "m": "a small part of a bigger problem",
+   "use": "was only the tip of the iceberg",
+   "g": "m",
+   "sw": "Ravi’s lost pencil {{was only a small part of the problem}} because his whole bag was a mess.",
+   "sc": "Ravi lost his pencil, but his whole bag was in a mess. The lost pencil ___.",
+   "b": "The lost pencil was|only the tip of the iceberg|at|best."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Su Lin practised the poem every night.",
+   "Then she said it out loud to her mum.",
+   "Finally, on stage, Su Lin knew it by heart."
+  ],
+  "phrase": 5,
+  "reason": "She practises, says it to Mum, then performs on stage."
+ }
+}

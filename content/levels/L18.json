@@ -1,0 +1,144 @@
+{
+ "group": "Feeling Words",
+ "items": [
+  {
+   "hw": "delighted",
+   "forms": [
+    "delighted"
+   ],
+   "kind": "adjective",
+   "m": "very, very happy",
+   "use": "delighted",
+   "g": "f",
+   "sw": "Mei was {{very happy}} when she won the prize.",
+   "sc": "Mei won the prize. She was ___.",
+   "b": "Mei|was|delighted|at|the news."
+  },
+  {
+   "hw": "furious",
+   "forms": [
+    "furious"
+   ],
+   "kind": "adjective",
+   "m": "extremely angry",
+   "use": "furious",
+   "g": "m",
+   "sw": "Dad was {{very angry}} when the milk spilt.",
+   "sc": "The milk spilt all over the floor. Dad was ___.",
+   "b": "Dad|was|furious|at|the mess."
+  },
+  {
+   "hw": "terrified",
+   "forms": [
+    "terrified"
+   ],
+   "kind": "adjective",
+   "m": "extremely scared",
+   "use": "terrified",
+   "g": "m",
+   "sw": "Kai was {{very scared}} of the big dog.",
+   "sc": "A big dog ran towards Kai. He was ___.",
+   "b": "Kai|was|terrified|by|the dog."
+  },
+  {
+   "hw": "exhausted",
+   "forms": [
+    "exhausted"
+   ],
+   "kind": "adjective",
+   "m": "extremely tired",
+   "use": "exhausted",
+   "g": "f",
+   "sw": "Su Lin was {{very tired}} after the long run.",
+   "sc": "Su Lin ran all the way home. She was ___.",
+   "b": "Su Lin|was|exhausted|after|the run."
+  },
+  {
+   "hw": "nervous",
+   "forms": [
+    "nervous"
+   ],
+   "kind": "adjective",
+   "m": "a little worried and shaky",
+   "use": "nervous",
+   "g": "m",
+   "sw": "Raj felt {{a little worried}} before the school show.",
+   "sc": "Raj was going on stage soon. He felt ___.",
+   "b": "Raj|felt|nervous|before|the show."
+  },
+  {
+   "hw": "puzzled",
+   "forms": [
+    "puzzled"
+   ],
+   "kind": "adjective",
+   "m": "not able to work something out",
+   "use": "puzzled",
+   "g": "f",
+   "sw": "Nora was {{confused}} by the riddle.",
+   "sc": "Nora read the riddle three times. She was ___.",
+   "b": "Nora|was|puzzled|by|the riddle."
+  },
+  {
+   "hw": "embarrassed",
+   "forms": [
+    "embarrassed"
+   ],
+   "kind": "adjective",
+   "m": "shy and red in the face",
+   "use": "embarrassed",
+   "g": "f",
+   "sw": "Zara felt {{shy and red in the face}} when she tripped on stage.",
+   "sc": "Zara tripped in front of everyone. She felt ___.",
+   "b": "Zara|felt|embarrassed|at|school."
+  },
+  {
+   "hw": "lonely",
+   "forms": [
+    "lonely"
+   ],
+   "kind": "adjective",
+   "m": "sad because you are alone",
+   "use": "lonely",
+   "g": "m",
+   "sw": "Farid felt {{sad and alone}} on his first day.",
+   "sc": "Farid had no friends at the new school yet. He felt ___.",
+   "b": "Farid|felt|lonely|at|lunch."
+  },
+  {
+   "hw": "proud",
+   "forms": [
+    "proud"
+   ],
+   "kind": "adjective",
+   "m": "pleased with what someone did",
+   "use": "proud",
+   "g": "m",
+   "sw": "Dad felt {{very pleased}} when Ravi finished the race.",
+   "sc": "Ravi finished the long race. Dad felt ___.",
+   "b": "Dad|felt|proud|at|the finish."
+  },
+  {
+   "hw": "curious",
+   "forms": [
+    "curious"
+   ],
+   "kind": "adjective",
+   "m": "wanting to know more",
+   "use": "curious",
+   "g": "f",
+   "sw": "Priya was {{eager to find out}} what was in the box.",
+   "sc": "A strange box sat on the table. Priya was ___.",
+   "b": "Priya|was|curious|during|the lesson."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Mei practised her song every day.",
+   "Then she sang it on stage.",
+   "In the end, Mei was delighted with the clapping."
+  ],
+  "phrase": 1,
+  "reason": "She practises, sings on stage, then feels happy."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "group": "Eating and Looking",
+ "items": [
+  {
+   "hw": "gobbled",
+   "forms": [
+    "gobbled"
+   ],
+   "kind": "single word",
+   "m": "ate very fast",
+   "use": "gobbled",
+   "g": "m",
+   "sw": "Daniel {{ate very fast}} because he was hungry.",
+   "sc": "Daniel was starving. He ___ his lunch.",
+   "b": "Daniel|gobbled|at|lunch."
+  },
+  {
+   "hw": "nibbled",
+   "forms": [
+    "nibbled"
+   ],
+   "kind": "single word",
+   "m": "ate in tiny bites",
+   "use": "nibbled",
+   "g": "m",
+   "sw": "The mouse {{ate in tiny bites}} at the cheese.",
+   "sc": "The mouse found a piece of cheese. It ___ the edge.",
+   "b": "The mouse|nibbled|at|the cheese."
+  },
+  {
+   "hw": "gulped",
+   "forms": [
+    "gulped"
+   ],
+   "kind": "single word",
+   "m": "drank quickly in big mouthfuls",
+   "use": "gulped",
+   "g": "m",
+   "sw": "Ravi {{drank very quickly}} after the race.",
+   "sc": "Ravi was thirsty after the race. He ___ his water.",
+   "b": "Ravi|gulped|after|the race."
+  },
+  {
+   "hw": "sipped",
+   "forms": [
+    "sipped"
+   ],
+   "kind": "single word",
+   "m": "drank in small mouthfuls",
+   "use": "sipped",
+   "g": "f",
+   "sw": "Mum {{drank in small mouthfuls}} her hot tea.",
+   "sc": "The tea was very hot. Mum ___ it slowly.",
+   "b": "Mum|sipped|at|the table."
+  },
+  {
+   "hw": "licked",
+   "forms": [
+    "licked"
+   ],
+   "kind": "single word",
+   "m": "ran your tongue over something",
+   "use": "licked",
+   "g": "f",
+   "sw": "Priya {{ran her tongue over}} her ice cream.",
+   "sc": "The ice cream began to melt. Priya ___ it.",
+   "b": "Priya|licked|at|the lolly."
+  },
+  {
+   "hw": "glanced",
+   "forms": [
+    "glanced"
+   ],
+   "kind": "single word",
+   "m": "looked quickly",
+   "use": "glanced",
+   "g": "m",
+   "sw": "Kai {{looked quickly}} at the clock.",
+   "sc": "Kai wanted to know the time. He ___ at the clock.",
+   "b": "Kai|glanced|at|the clock."
+  },
+  {
+   "hw": "stared",
+   "forms": [
+    "stared"
+   ],
+   "kind": "single word",
+   "m": "looked for a long time",
+   "use": "stared",
+   "g": "f",
+   "sw": "Mei {{looked for a long time}} at the huge cake.",
+   "sc": "The huge cake was beautiful. Mei ___ at it.",
+   "b": "Mei|stared|at|the cake."
+  },
+  {
+   "hw": "peeked",
+   "forms": [
+    "peeked"
+   ],
+   "kind": "single word",
+   "m": "looked quickly and secretly",
+   "use": "peeked",
+   "g": "f",
+   "sw": "Zara {{looked secretly}} through the door.",
+   "sc": "Zara wanted to see her present early. She ___ through the door.",
+   "b": "Zara|peeked|at|the gift."
+  },
+  {
+   "hw": "squinted",
+   "forms": [
+    "squinted"
+   ],
+   "kind": "single word",
+   "m": "looked with eyes almost shut",
+   "use": "squinted",
+   "g": "m",
+   "sw": "Jun Hao {{looked with his eyes almost shut}} in the bright sun.",
+   "sc": "The sun was very bright. Jun Hao ___ at the sky.",
+   "b": "Jun Hao|squinted|at|the sun."
+  },
+  {
+   "hw": "spotted",
+   "forms": [
+    "spotted"
+   ],
+   "kind": "single word",
+   "m": "saw something after looking",
+   "use": "spotted",
+   "g": "f",
+   "sw": "Nora {{saw at last}} her lost pencil under the desk.",
+   "sc": "Nora looked everywhere for her pencil. She ___ it under the desk.",
+   "b": "Nora|spotted|from|the door."
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Daniel ran home after football.",
+   "Then he sat down at the table.",
+   "Finally, Daniel gobbled his lunch."
+  ],
+  "phrase": 1,
+  "reason": "He runs home, sits down, then eats quickly."
+ }
+}
