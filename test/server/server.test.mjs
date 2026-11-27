@@ -44,7 +44,8 @@ test('rounds are recorded once, bad ids are dropped, and the table reports misse
   const h1 = tab.heat.find((c) => c.id === 'F1-01');
   assert.deepEqual([h1.attempts, h1.misses, h1.pupils], [2, 2, 1]);
   assert.ok(!tab.heat.some((c) => c.id === 'F9-01' || c.id === 'X9-99'));
-  assert.equal(Object.keys(tab.levels).length, 16, 'a normal class sees Feelings and Idioms only');
+  assert.equal(Object.keys(tab.levels).length, 22, 'a normal class sees Feelings, Idioms and Show It (levels 1 to 16 and 23 to 28)');
+  assert.equal(tab.levels[23], 'Body Language');
   assert.equal(tab.levels[9], 'Easy and Excellent');
 });
 
@@ -68,7 +69,7 @@ test('Junior mode: off by default, the teacher can switch it, pupils and the tab
   assert.equal(list.junior, true);
   const tab = (await call(env, 'GET', `/api/t/classes/${cls.id}/table`, undefined, t)).data;
   assert.equal(tab.junior, true);
-  assert.deepEqual(Object.keys(tab.levels), ['17', '18', '19', '20', '21', '22']);
+  assert.deepEqual(Object.keys(tab.levels), ['17', '18', '19', '20', '21', '22', '29', '30', '31'], 'a Junior class sees Words and Show Me');
   const mei = await login('Mei');
   const rr = await call(env, 'POST', '/api/round', { rid: 'junior-0001', mode: 'level', level: 17, stars: 3, results: [res('W1-01', true), res('W1-02', false)] }, mei);
   assert.equal(rr.data.counted, true);
@@ -78,7 +79,7 @@ test('Junior mode: off by default, the teacher can switch it, pupils and the tab
   await call(env, 'POST', '/api/round', { rid: 'junior-f1', mode: 'level', level: 1, stars: 2, results: [res('F1-01', true)] }, mei);
   const tab2 = (await call(env, 'GET', `/api/t/classes/${cls.id}/table`, undefined, t)).data;
   assert.equal(tab2.rows.find((x) => x.name === 'Mei').ahead, true);
-  assert.deepEqual(Object.keys(tab2.levels), ['1', '17', '18', '19', '20', '21', '22']);
+  assert.deepEqual(Object.keys(tab2.levels), ['1', '17', '18', '19', '20', '21', '22', '29', '30', '31']);
   assert.equal((await call(env, 'PATCH', `/api/t/classes/${cls.id}`, { junior: false }, t)).status, 200);
   assert.equal((await call(env, 'POST', '/api/class', { code: cls.code })).data.junior, false);
 });
@@ -124,10 +125,48 @@ test('server progress rules agree with the device (net.js)', () => {
 });
 
 test('sanitize drops junk', () => {
-  const s = sanitize({ levels: { 23: { done: true, stars: 3 }, 9: { done: true, stars: 3 }, 1: { done: true, stars: 99 } }, cards: { 'F1-01': 1, 'I1-01': 1, 'W1-01': 1, 'F9-01': 1, 'I9-01': 1, 'W7-01': 1 }, missed: { 'F1-01': -5 }, rounds: 'x', extra: 1 });
+  const s = sanitize({ levels: { 32: { done: true, stars: 3 }, 9: { done: true, stars: 3 }, 1: { done: true, stars: 99 } }, cards: { 'F1-01': 1, 'I1-01': 1, 'W1-01': 1, 'V6-10': 1, 'J3-01': 1, 'F9-01': 1, 'I9-01': 1, 'W7-01': 1, 'V7-01': 1, 'J4-01': 1 }, missed: { 'F1-01': -5 }, rounds: 'x', extra: 1 });
   assert.deepEqual(s.levels, { 1: { done: true, stars: 3 }, 9: { done: true, stars: 3 } });
-  assert.deepEqual(s.cards, { 'F1-01': 1, 'I1-01': 1, 'W1-01': 1 });
+  assert.deepEqual(s.cards, { 'F1-01': 1, 'I1-01': 1, 'W1-01': 1, 'V6-10': 1, 'J3-01': 1 });
   assert.deepEqual(s.missed, {});
   assert.equal(s.rounds, 0);
   assert.equal(s.extra, undefined);
+});
+
+test('Show It and Show Me rounds are recorded with their own levels and kinds, and the table follows the class type', async () => {
+  const { env, db, t, cls, login } = await setup();
+  const mei = await login('Mei');
+  const r1 = await call(env, 'POST', '/api/round', { rid: 'show-0001', mode: 'level', level: 26, stars: 2, results: [{ id: 'V4-01', level: 26, first: false, revealed: false, kind: 'senses' }, { id: 'V4-02', level: 26, first: true, revealed: false, kind: 'rung' }] }, mei);
+  assert.equal(r1.data.counted, true);
+  const bad = await call(env, 'POST', '/api/round', { rid: 'show-0002', mode: 'level', level: 31, stars: 1, results: [{ id: 'V7-01', level: 26, first: true, revealed: false, kind: 'swap' }, { id: 'J3-10', level: 31, first: false, revealed: true, kind: 'rung' }, { id: 'J3-10', level: 40, first: true, revealed: false, kind: 'rung' }] }, mei);
+  assert.equal(bad.data.counted, true);
+  assert.deepEqual(db.prepare('SELECT item_id, kind FROM answers WHERE rid = ? ORDER BY id').all('show-0001').map((x) => x.kind), ['senses', 'rung']);
+  assert.deepEqual(db.prepare('SELECT item_id FROM answers WHERE rid = ?').all('show-0002').map((x) => x.item_id), ['J3-10'], 'a bad id and a bad level are dropped');
+  const tab = (await call(env, 'GET', `/api/t/classes/${cls.id}/table`, undefined, t)).data;
+  assert.equal(tab.rows.find((x) => x.name === 'Mei').levels[26], 2);
+  assert.ok(tab.levels[26] === 'Senses' && tab.levels[31] === 'See and Hear', 'played levels are listed even in a class of the other type');
+  const prog = (await call(env, 'PUT', '/api/progress', { progress: { levels: { 31: { done: true, stars: 2 }, 26: { done: true, stars: 3 } }, cards: { 'V4-01': 1 }, seen: { rung: true, senses: true } } }, mei)).data.progress;
+  assert.deepEqual([prog.levels[31].stars, prog.levels[26].stars, prog.cards['V4-01'], prog.seen.rung, prog.seen.senses], [2, 3, 1, true, true]);
+});
+
+const feelingCards = (n) => Object.fromEntries(Array.from({ length: n }, (_, i) => [`F${Math.floor(i / 10) + 1}-${String((i % 10) + 1).padStart(2, '0')}`, 1]));
+
+test('the book friend: colour and accessory are saved, an accessory counts only once its zone has the cards, a device choice wins, and the device agrees with the server', async () => {
+  const { env, login } = await setup();
+  const mei = await login('Mei');
+  const put = async (progress) => (await call(env, 'PUT', '/api/progress', { progress }, mei)).data.progress;
+  let p = await put({ cards: feelingCards(10), pet: { c: 2, w: 'heart', set: true } });
+  assert.deepEqual(p.pet, { c: 2, w: '', set: true }, '10 Feelings cards do not unlock the heart (24 needed)');
+  p = await put({ cards: feelingCards(24), pet: { c: 2, w: 'heart', set: true } });
+  assert.deepEqual(p.pet, { c: 2, w: 'heart', set: true });
+  p = await put({ pet: { c: 9, w: 'crown', set: true } });
+  assert.deepEqual(p.pet, { c: 3, w: '', set: true }, 'a bad colour is clamped and an unknown accessory dropped');
+  p = await put({ cards: {}, pet: { c: 0, w: '', set: false } });
+  assert.equal(p.pet.c, 3, 'a device that never chose does not overwrite the account');
+  const win = { addEventListener() {}, WW: { u: {} } };
+  new Function('window', 'localStorage', readFileSync('public/js/net.js', 'utf8'))(win, { getItem: () => null, setItem() {}, removeItem() {} });
+  const dev = win.WW.net, norm = (o) => JSON.parse(JSON.stringify(o)).pet;
+  const a = { cards: feelingCards(30), pet: { c: 1, w: 'heart', set: true } }, b = { cards: feelingCards(5), pet: { c: 3, w: 'wings', set: true } }, c = { pet: { c: 2, w: 'bubble', set: false } };
+  for (const [x, y] of [[a, b], [b, a], [a, c], [c, a], [c, b]]) assert.deepEqual(norm(dev.merge(x, y)), norm(merge(x, y)));
+  assert.deepEqual(norm(dev.sanitize(a)), norm(sanitize(a)));
 });

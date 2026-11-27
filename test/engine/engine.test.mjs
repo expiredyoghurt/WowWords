@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { countValidOrders, countStoryOrders } from '../../scripts/check-content.mjs';
+import { countValidOrders, countShowOrders, countStoryOrders } from '../../scripts/check-content.mjs';
 
 const require = createRequire(import.meta.url);
 const E = require('../../public/js/engine.js');
@@ -13,11 +13,11 @@ const data = JSON.parse(readFileSync(join(ROOT, 'content/items.json'), 'utf8'));
 const ix = E.index(data);
 const seeds = [1, 2, 3, 7, 11, 42];
 
-test('220 items, 22 levels of 10, 22 stories, in three zones', () => {
-  assert.equal(data.items.length, 220);
-  for (let l = 1; l <= 22; l++) assert.equal(ix.byLevel[l].length, 10);
-  assert.equal(data.stories.length, 22);
-  assert.deepEqual(data.zones.map((z) => [z.id, z.first, z.last]), [['feelings', 1, 8], ['idioms', 9, 16], ['words', 17, 22]]);
+test('310 items, 31 levels of 10, 31 stories, in five zones', () => {
+  assert.equal(data.items.length, 310);
+  for (let l = 1; l <= 31; l++) assert.equal(ix.byLevel[l].length, 10);
+  assert.equal(data.stories.length, 31);
+  assert.deepEqual(data.zones.map((z) => [z.id, z.first, z.last]), [['feelings', 1, 8], ['idioms', 9, 16], ['words', 17, 22], ['show', 23, 28], ['showjr', 29, 31]]);
   assert.ok(ix.byLevel[1].every((i) => /^F[1-8]-/.test(i.id)) && ix.byLevel[9].every((i) => /^I1-/.test(i.id)));
 });
 
@@ -42,12 +42,13 @@ test('Swap and Scene: exactly one right tile, two wrong tiles from two other fee
       assert.equal(q.tiles.filter((t) => t.right).length, 1);
       assert.equal(E.checkTile(q, q.right), 'ok');
       const wrong = q.tiles.filter((t) => !t.right);
-      const groups = wrong.map((t) => ix.byId[t.itemId].group);
+      const groups = wrong.map((t) => it.fam ? ix.byId[t.itemId].fam : ix.byId[t.itemId].group);
       assert.notEqual(groups[0], groups[1], 'two wrong tiles share a feeling');
       for (const t of wrong) {
         const o = ix.byId[t.itemId];
-        assert.notEqual(o.group, it.group);
-        assert.ok(data.allowed[it.group].includes(o.group), `${o.group} not allowed beside ${it.group}`);
+        if (it.fam) { assert.notEqual(o.fam, it.fam, 'a wrong tile shows the same feeling family'); assert.equal(o.zone, it.zone); assert.ok(it.fam === 'trait' || o.fam !== 'trait'); }
+        else { assert.notEqual(o.group, it.group);
+        assert.ok(data.allowed[it.group].includes(o.group), `${o.group} not allowed beside ${it.group}`); }
         assert.equal(o.register, 'writing');
         assert.equal(o.hold, false);
         assert.notEqual(t.text, q.tiles[q.right].text);
@@ -68,7 +69,7 @@ test('Swap sentence reads right with the right tile in it', () => {
 
 test('Build: exactly one valid order (checker agrees), engine accepts only that order, shuffle is never already solved', () => {
   for (const it of data.items) {
-    assert.equal(countValidOrders(it.build.sentence.split('|')), 1, it.id);
+    assert.equal((it.fam ? countShowOrders : countValidOrders)(it.build.sentence.split('|')), 1, it.id);
     for (const s of seeds) {
       const q = E.buildQuestion(ix, it, E.mulberry32(s));
       assert.notDeepEqual(q.tray, q.chunks);
@@ -85,7 +86,7 @@ test('Build: exactly one valid order (checker agrees), engine accepts only that 
 });
 
 test('Story order: one sensible order (checker agrees), right / wrong / unfinished', () => {
-  for (let l = 1; l <= 22; l++) {
+  for (let l = 1; l <= 31; l++) {
     const q = E.storyQuestion(ix, l, E.mulberry32(3));
     assert.equal(countStoryOrders(q.answer), 1);
     assert.notDeepEqual(q.tray, q.answer);
@@ -295,7 +296,7 @@ test('hint: Swap and Scene give the right phrase\'s meaning; Build and Story giv
       assert.equal(h.keep.length, Math.max(1, n));
     }
   }
-  for (let l = 1; l <= 22; l++) {
+  for (let l = 1; l <= 31; l++) {
     const st = E.storyQuestion(ix, l, E.mulberry32(3));
     const h = E.hint(ix, st, st.answer.slice().reverse());
     assert.ok(h.keep.length >= 1 && h.keep.every((t, i) => t === st.answer[i]));
@@ -313,7 +314,7 @@ test('hint: the miss is counted before the hint, so a hinted answer is never fir
 });
 
 test('Junior (Words zone): regular classes see every zone, Junior sees Words only, Practise stays inside the active zone, repeat rounds never use Less is more', () => {
-  assert.deepEqual(E.visibleZones().map((z) => z.id), ['feelings', 'idioms', 'words'], 'regular classes have all zones');
+  assert.deepEqual(E.visibleZones().map((z) => z.id), ['feelings', 'idioms', 'words', 'show'], 'regular classes have every zone except the Junior-only Show Me');
   E.setActiveZones(['words']);
   try {
     assert.deepEqual(E.visibleZones().map((z) => z.id), ['words']);
@@ -330,13 +331,146 @@ test('Junior (Words zone): regular classes see every zone, Junior sees Words onl
 test('Trailblazer: all six Words levels finished unlocks Feelings and Idioms for Junior', () => {
   const prog = E.freshProgress();
   assert.equal(E.wordsComplete(prog), false);
-  assert.deepEqual(E.juniorZones(prog), ['words']);
+  assert.deepEqual(E.juniorZones(prog), ['words', 'showjr']);
   for (let l = 17; l <= 21; l++) prog.levels[l] = { done: true, stars: 3 };
   assert.equal(E.wordsComplete(prog), false, 'five of six is not enough');
   prog.levels[22] = { done: true, stars: 1 };
   assert.equal(E.wordsComplete(prog), true);
-  assert.deepEqual(E.juniorZones(prog).sort(), ['feelings', 'idioms', 'words']);
+  assert.deepEqual(E.juniorZones(prog).sort(), ['feelings', 'idioms', 'show', 'showjr', 'words']);
   assert.equal(E.BADGE_NAME, 'Trailblazer');
   E.setActiveZones(E.juniorZones(prog));
-  try { assert.deepEqual(E.visibleZones().map((z) => z.id), ['feelings', 'idioms', 'words']); } finally { E.setActiveZones(null); }
+  try { assert.deepEqual(E.visibleZones().map((z) => z.id), ['feelings', 'idioms', 'words', 'show', 'showjr']); } finally { E.setActiveZones(null); }
+});
+
+/* ---------- v0.7: the Show zones ---------- */
+const shows = data.items.filter((i) => i.fam);
+
+test('Show zones: every item has a family, the 60 + 30 items sit in zones show and showjr, one family per Match level', () => {
+  assert.equal(data.items.filter((i) => i.zone === 'show').length, 60);
+  assert.equal(data.items.filter((i) => i.zone === 'showjr').length, 30);
+  for (let l = 23; l <= 31; l++) {
+    const fams = ix.byLevel[l].map((i) => i.fam), meanings = ix.byLevel[l].map((i) => i.meaning);
+    assert.equal(new Set(meanings).size, 10, 'level ' + l);
+    if (l !== 28) assert.equal(new Set(fams).size, 10, 'level ' + l + ' has two items of one feeling family');
+  }
+  assert.ok(E.ZONES.find((z) => z.id === 'showjr').juniorOnly);
+});
+
+test('Show zones: Match tiles in any round never pair two items of one feeling family', () => {
+  for (let l = 23; l <= 31; l++) for (const s of seeds) {
+    const prog = E.freshProgress(); prog.levels[l] = { done: true, stars: 3 };
+    const rd = E.newRound(ix, 'level', l, prog, E.mulberry32(s));
+    for (const q of rd.questions.filter((x) => x.kind === 'match')) {
+      const fams = q.itemIds.map((id) => ix.byId[id].fam);
+      if (l !== 28) assert.equal(new Set(fams).size, 4);
+    }
+  }
+});
+
+test('Show zones: later rounds rotate Fits the scene, Build it, Tell/idiom/show and Which sense; never Less is more', () => {
+  const kinds = new Set();
+  for (const l of [23, 26, 29, 31]) {
+    const prog = E.freshProgress(); prog.levels[l] = { done: true, stars: 3 };
+    const last = [];
+    for (let r = 0; r < 4; r++) { prog.rounds = r; const qs = E.levelQuestions(ix, l, prog, E.mulberry32(r + 3)); assert.equal(qs.length, 5); last.push(qs[4].kind); }
+    assert.deepEqual(last.slice(0, 3), ['scene', 'build', 'rung']);
+    assert.equal(last[3], [26, 31].includes(l) ? 'senses' : 'scene');
+    last.forEach((k) => kinds.add(k));
+  }
+  assert.ok(kinds.has('rung') && kinds.has('senses') && !kinds.has('less'));
+  // A level's first round is the same five activities as every other level.
+  const first = E.newRound(ix, 'level', 24, E.freshProgress(), E.mulberry32(2));
+  assert.deepEqual(first.questions.map((q) => q.kind), ['swap', 'match', 'scene', 'build', 'story']);
+});
+
+test('Tell, idiom or show?: three sentences when the item has an idiom, two otherwise and in Show Me; only the right labels pass', () => {
+  for (const it of shows) for (const s of seeds) {
+    const q = E.rungQuestion(ix, it, E.mulberry32(s));
+    const three = !!it.idm && it.zone !== 'showjr';
+    assert.equal(q.rows.length, three ? 3 : 2);
+    assert.deepEqual(q.labels, three ? ['Tell', 'Idiom', 'Show'] : ['Tell', 'Show']);
+    assert.notDeepEqual(q.rows.map((r) => r.label), q.labels.slice().sort((a, b) => q.labels.indexOf(a) - q.labels.indexOf(b)), 'the rows must not already be in answer order');
+    assert.equal(E.checkRung(q, q.rows.map((r) => r.label)).status, 'ok');
+    assert.equal(E.checkRung(q, q.rows.map(() => null)).status, 'incomplete');
+    const wrong = q.rows.map((r) => r.label); wrong[0] = q.labels.find((l) => l !== wrong[0]);
+    const res = E.checkRung(q, wrong); assert.equal(res.status, 'wrong'); assert.ok(res.wrong.includes(0));
+    const tell = q.rows.find((r) => r.label === 'Tell'), show = q.rows.find((r) => r.label === 'Show');
+    assert.ok(tell.mid.startsWith('was ') || tell.mid.startsWith('felt '));
+    assert.equal(show.mid, E.tileText(it));
+  }
+});
+
+test('Which sense?: one right sense, never both smell and taste as tiles, a hint, only items with a sense', () => {
+  const withSense = shows.filter((i) => i.sense);
+  assert.equal(withSense.length, 20);
+  for (const it of withSense) for (const s of seeds) {
+    const q = E.sensesQuestion(ix, it, E.mulberry32(s));
+    assert.equal(q.tiles.length, 3); assert.equal(q.tiles.filter((t) => t.right).length, 1);
+    assert.equal(q.tiles[q.right].sense, it.sense);
+    const senses = q.tiles.map((t) => t.sense);
+    assert.ok(!(senses.includes('smell') && senses.includes('taste')));
+    assert.equal(E.checkTile(q, q.right), 'ok');
+    assert.equal(q.before + q.detail + q.after, it.swap.sentence.replace(/\{\{(.+?)\}\}/, E.tileText(it)));
+  }
+  assert.equal(E.hint(ix, E.sensesQuestion(ix, withSense[0], E.mulberry32(1)), 0).type, 'note');
+});
+
+test('Show Me is Junior only: regular classes never see it, Junior classes start with Words and Show Me', () => {
+  assert.ok(!E.visibleZones().some((z) => z.id === 'showjr'));
+  E.setActiveZones(E.juniorZones(E.freshProgress()));
+  try { assert.deepEqual(E.visibleZones().map((z) => z.id), ['words', 'showjr']); } finally { E.setActiveZones(null); }
+  assert.deepEqual([E.nextInZone(31), E.nextInZone(28), E.nextInZone(23), E.nextInZone(29)], [0, 0, 24, 30]);
+  assert.ok(E.unlocked(E.freshProgress(), 23) && E.unlocked(E.freshProgress(), 29) && !E.unlocked(E.freshProgress(), 24));
+});
+
+test('A revealed rung or senses answer comes back once at the end as a Swap of that item', () => {
+  const prog = E.freshProgress(); prog.levels[26] = { done: true, stars: 3 }; prog.rounds = 3;
+  const rd = E.newRound(ix, 'level', 26, prog, E.mulberry32(4));
+  for (let i = 0; i < 4; i++) { E.attempt(E.current(rd), true); E.finish(rd); }
+  const q = E.current(rd); assert.equal(q.kind, 'senses');
+  E.attempt(q, false); E.attempt(q, false);
+  E.finish(rd);
+  assert.equal(rd.questions.length, 6);
+  assert.equal(rd.questions[5].kind, 'swap');
+});
+
+/* ---------- v0.8: the book friend and Continue ---------- */
+const cardsOf = (prefix, n) => Object.fromEntries(Array.from({ length: n }, (_, i) => [`${prefix}${Math.floor(i / 10) + 1}-${String((i % 10) + 1).padStart(2, '0')}`, 1]));
+
+test('Book friend: stage comes from the cards won, with the thresholds 0, 15, 45, 100, 180, 260', () => {
+  const at = (n) => { const p = E.freshProgress(); p.cards = { ...cardsOf('F', Math.min(n, 80)), ...(n > 80 ? cardsOf('I', Math.min(n - 80, 80)) : {}), ...(n > 160 ? cardsOf('W', Math.min(n - 160, 60)) : {}), ...(n > 220 ? cardsOf('V', n - 220) : {}) }; return E.companion(p); };
+  const expect = [[0, 0, 'Notebook'], [14, 0, 'Notebook'], [15, 1, 'Sketchbook'], [44, 1, 'Sketchbook'], [45, 2, 'Storybook'], [99, 2, 'Storybook'], [100, 3, 'Big Book'], [179, 3, 'Big Book'], [180, 4, 'Golden Book'], [259, 4, 'Golden Book'], [260, 5, 'Great Book']];
+  for (const [n, stage, name] of expect) { const c = at(n); assert.equal(c.cards, n); assert.equal(c.stage, stage, `${n} cards`); assert.equal(c.stageName, name); }
+  assert.deepEqual(at(10).next, { at: 15, name: 'Sketchbook', need: 5 });
+  assert.equal(at(300).next, null);
+  assert.equal(E.STAGES[E.STAGES.length - 1].at <= data.items.length, true);
+});
+
+test('Book friend: an accessory unlocks at 30% of its zone and turns gold at every card; only unlocked ones can be worn', () => {
+  const p = E.freshProgress();
+  assert.deepEqual(E.ACCESSORIES.map((a) => a.at), [24, 24, 18, 18, 9]);
+  for (const a of E.ACCESSORIES) assert.equal(a.at, Math.ceil(E.CARD_TOTALS[a.zone] * 0.3), a.id);
+  p.cards = cardsOf('F', 23);
+  assert.equal(E.companion(p).acc[0].unlocked, false); assert.equal(E.companion(p).acc[0].need, 1);
+  E.setPet(p, { w: 'heart' }); assert.equal(p.pet.w, '', 'a locked accessory cannot be worn');
+  p.cards = cardsOf('F', 24);
+  E.setPet(p, { w: 'heart', c: 2 }); assert.deepEqual(p.pet, { c: 2, w: 'heart', set: true });
+  assert.equal(E.companion(p).worn, 'heart'); assert.deepEqual(E.companion(p).gold, []);
+  p.cards = cardsOf('F', 80); assert.deepEqual(E.companion(p).gold, ['heart']);
+  p.cards = cardsOf('J', 9); E.setPet(p, { w: 'lantern' }); assert.equal(p.pet.w, 'lantern');
+  p.cards = {}; assert.equal(E.companion(p).worn, '', 'losing the cards (it cannot happen) would also take the accessory off');
+  assert.equal(E.setPet(E.freshProgress(), { c: 7 }).c, 3);
+});
+
+test('Continue: the first open level with no stars, then the lowest-starred, then nothing when every level has 3 stars', () => {
+  const z = E.ZONES[0], p = E.freshProgress();
+  assert.equal(E.continueLevel(p, z), 1);
+  p.levels[1] = { done: true, stars: 3 }; assert.equal(E.continueLevel(p, z), 2);
+  for (let l = 2; l <= 8; l++) p.levels[l] = { done: true, stars: l === 5 ? 1 : l === 3 ? 2 : 3 };
+  assert.equal(E.continueLevel(p, z), 5, 'lowest stars first');
+  p.levels[5].stars = 3; assert.equal(E.continueLevel(p, z), 3);
+  p.levels[3].stars = 3; assert.equal(E.continueLevel(p, z), 0);
+  const q = E.freshProgress();
+  assert.equal(E.continueLevel(q, E.ZONES.find((x) => x.id === 'show')), 23);
+  assert.equal(E.continueLevel(q, E.ZONES.find((x) => x.id === 'showjr')), 29);
 });

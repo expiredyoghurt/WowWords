@@ -7,7 +7,7 @@ import { JSDOM, VirtualConsole } from 'jsdom';
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const PUB = join(ROOT, 'public');
 
-export async function loadGame({ seed = 7, voice = true, store = null, holdMs, idleMs, server = null, storage = null } = {}) {
+export async function loadGame({ seed = 7, voice = true, store = null, holdMs, idleMs, server = null, storage = null, howto = false } = {}) {
   const html = readFileSync(join(PUB, 'index.html'), 'utf8');
   const errors = [];
   const vc = new VirtualConsole();
@@ -33,6 +33,7 @@ export async function loadGame({ seed = 7, voice = true, store = null, holdMs, i
     if (w.__lose) throw new TypeError('reply lost');
     return res;
   };
+  if (!howto) w.WW_NO_HOWTO = true; // tests turn the first-time how-to card on with { howto: true }
   if (holdMs) w.WW_HOLD_MS = holdMs;
   if (idleMs) w.WW_IDLE_MS = idleMs;
   if (store) w.localStorage.setItem('ww.progress', JSON.stringify(store));
@@ -90,7 +91,15 @@ export async function loadGame({ seed = 7, voice = true, store = null, holdMs, i
       a(g.$('#primary'), ' ');
       return;
     }
-    if (q.kind === 'swap' || q.kind === 'scene') {
+    if (q.kind === 'rung') {
+      q.rows.forEach((row, i) => {
+        const label = right ? row.label : q.labels.find((l) => l !== row.label);
+        a(g.$(`.rungrow[data-i="${i}"] .tile.lab[data-label="${label}"]`));
+      });
+      a(g.$('#primary'), ' ');
+      return;
+    }
+    if (q.kind === 'swap' || q.kind === 'scene' || q.kind === 'senses') {
       if (q.kind === 'swap' && g.$('.plain') && !g.$('.plain').classList.contains('chosen') && g.$('.tiles').hidden) a(g.$('.plain'));
       const i = right ? q.right : q.tiles.findIndex((_, k) => k !== q.right && !g.$(`.tile[data-i="${k}"]`).disabled);
       a(g.$(`.tile.phrase[data-i="${i}"]`));
@@ -115,7 +124,7 @@ export async function loadGame({ seed = 7, voice = true, store = null, holdMs, i
   };
   g.startLevel = (l, how = 'tap') => {
     // Home shows one zone at a time: switch to the level's zone first if its stone is not on screen.
-    if (!g.$(`[data-level="${l}"]`)) g.activate(g.$(`[data-zone="${l > 8 ? 'idioms' : 'feelings'}"]`), how);
+    if (!g.$(`[data-level="${l}"]`)) g.activate(g.$(`[data-zone="${l > 28 ? 'showjr' : l > 22 ? 'show' : l > 16 ? 'words' : l > 8 ? 'idioms' : 'feelings'}"]`), how);
     g.activate(g.$(`[data-level="${l}"]`), how);
     g.go('Play', how);
   };
