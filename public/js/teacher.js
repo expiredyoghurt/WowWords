@@ -147,7 +147,7 @@
             if (n && n.trim()) api('PATCH', '/classes/' + id, { name: n }).then(function () { reload('ok', 'Renamed.'); }, fail);
           }),
           btn(cls.junior ? 'Junior mode: on' : 'Junior mode: off', cls.junior ? 'primary' : '', function () {
-            var msg = cls.junior ? 'Switch Junior mode off? Pupils see all three zones again. Their progress is kept.' : 'Switch Junior mode on for P2/P3? Pupils start with only the Words zone (Feelings and Idioms unlock for each pupil who finishes all six Words levels), with every sentence read aloud and bigger buttons. Tablets pick the change up the next time the class code or names screen loads.';
+            var msg = cls.junior ? 'Switch Junior mode off? Pupils see Feelings, Idioms, Words and Show It again. Their progress is kept.' : 'Switch Junior mode on for P2/P3? Pupils start with the Words and Show Me zones (Feelings, Idioms and Show It unlock for each pupil who finishes all six Words levels), with every sentence read aloud and bigger buttons. Tablets pick the change up the next time the class code or names screen loads.';
             if (!window.confirm(msg)) return;
             api('PATCH', '/classes/' + id, { junior: !cls.junior }).then(function () { reload('ok', cls.junior ? 'Junior mode is off.' : 'Junior mode is on.'); }, fail);
           }),
@@ -163,8 +163,10 @@
       ((window.WW_DATA && window.WW_DATA.items) || []).forEach(function (it) { names[it.id] = it.headword; });
       var nm = function (id) { return names[id] || id; };
       var LV = Object.keys(table.levels).map(Number).sort(function (a, b) { return a - b; });
-      var zoneName = function (l) { return l <= 8 ? 'Feelings' : l <= 16 ? 'Idioms' : 'Words'; }, zlev = function (l) { return l <= 8 ? l : l <= 16 ? l - 8 : l - 16; };
-      var feelingsCount = LV.filter(function (l) { return l <= 8; }).length, idiomCount = LV.filter(function (l) { return l > 8 && l <= 16; }).length, wordCount = LV.filter(function (l) { return l > 16; }).length;
+      var ZONES = [['Feelings', 1, 8], ['Idioms', 9, 16], ['Words', 17, 22], ['Show It', 23, 28], ['Show Me', 29, 31]];
+      var zoneOf = function (l) { return ZONES.filter(function (z) { return l >= z[1] && l <= z[2]; })[0]; };
+      var zoneName = function (l) { return zoneOf(l)[0]; }, zlev = function (l) { return l - zoneOf(l)[1] + 1; };
+      var groupHeads = ZONES.map(function (z) { return [z[0], LV.filter(function (l) { return l >= z[1] && l <= z[2]; }).length]; }).filter(function (g) { return g[1]; });
       var levelHeads = LV.map(function (l) { return h('th', { scope: 'col' }, 'L' + zlev(l) + ' ', h('span', { class: 'small' }, table.levels[l])); });
       var body = table.rows.map(function (r) {
         return h('tr', {},
@@ -179,7 +181,7 @@
           h('div', { class: 'tablewrap', tabindex: '0', role: 'region', 'aria-label': 'Progress table, scrolls sideways' },
             h('table', {}, h('caption', { class: 'small muted', style: 'text-align:left;padding:8px 12px' }, 'Stars are the best round at each level. The last column is the three phrases that pupil missed most often on the first try.'),
               h('thead', {},
-                h('tr', {}, h('th', { scope: 'col', rowspan: 2 }, 'Pupil'), feelingsCount ? h('th', { scope: 'colgroup', colspan: feelingsCount }, 'Feelings') : null, idiomCount ? h('th', { scope: 'colgroup', colspan: idiomCount }, 'Idioms') : null, wordCount ? h('th', { scope: 'colgroup', colspan: wordCount }, 'Words') : null, h('th', { scope: 'col', rowspan: 2 }, 'Last played'), h('th', { scope: 'col', rowspan: 2 }, 'Most missed phrases')),
+                h('tr', {}, h('th', { scope: 'col', rowspan: 2 }, 'Pupil'), groupHeads.map(function (g) { return h('th', { scope: 'colgroup', colspan: g[1] }, g[0]); }), h('th', { scope: 'col', rowspan: 2 }, 'Last played'), h('th', { scope: 'col', rowspan: 2 }, 'Most missed phrases')),
                 h('tr', {}, levelHeads)),
               h('tbody', {}, body)))
         ] : h('p', { class: 'muted' }, 'No pupils yet. Paste their names below.'));

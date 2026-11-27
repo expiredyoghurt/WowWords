@@ -2,6 +2,38 @@
 
 Newest first.
 
+## 0.8.0
+
+- New: **Continue** button on Home, above the stones. It goes to the first open level in the current zone with no stars (through the Learn card), then to the lowest-starred level (straight into a round). It disappears when every level in the zone has 3 stars, and Practise becomes the main button.
+- New: **icon zone picker**. Each zone button has an icon and its label, in a grid that fits five zones on a phone.
+- New: **first-time how-to card**. The first time an activity appears, the How to play sheet opens by itself with Got it (read aloud in a Junior class). It is marked seen as soon as it is closed and never opens by itself again. The `?` button still works.
+- Changed: **Check and Next stay on screen** on phones and tablets that are at least 520 px tall. The question scrolls inside its own area. Short landscape screens scroll the whole page as before.
+- New: **My book friend** (the RPG-lite companion). A book character in the top-left of Home.
+  - Its stage comes from the cards won (no score is stored): Notebook 0, Sketchbook 15, Storybook 45, Big Book 100, Golden Book 180, Great Book 260.
+  - Each zone gives an accessory at 30% of its cards (heart glow, speech bubble, wings, glasses, lantern), which turns gold at every card in the zone.
+  - The pupil picks one of four colours and wears one accessory. Both sync with the account.
+  - The Round done screen says when it grew or when an accessory unlocked.
+  - Calm mode shows it still. No leaderboards, and the teacher table does not show it.
+- Sync: the colour and worn accessory live inside the existing progress record. **No database migration.** The server and the device apply the same rules (an accessory counts only once its zone has the cards; a choice made on a device wins over an unset one).
+- Tests: stage thresholds, accessory unlocks, Continue rules, device and server agreement on the pet, and screens for Continue, the picker, the how-to card, the book friend and the growth message. The audit ignores targets scrolled out of view in the question area.
+
+## 0.7.0
+
+Show, not tell.
+
+- New: **Show It** zone (P4 to P6), 6 levels of 10 details that show a feeling or trait instead of telling it: Body Language, Face and Voice, Action, Senses, Setting and Weather, Small Details. Written for this game; the two sources you named (Reedsy and Writers Helping Writers) shaped the teaching, not the wording.
+- New: **Show Me** zone (P2/P3), 3 levels of 10 short details: My Body, What I Do, See and Hear. Shown to Junior classes only, from the start, beside Words.
+- New activity **Tell, idiom or show?**: the same moment written as a tell, an idiom and a show (Show Me: tell and show). The pupil labels each sentence. It is the "tell, then idiom, then show" ladder.
+- New activity **Which sense?** on the senses levels (26 and 31): the detail is picked out and the pupil names the sense it uses.
+- Show zones keep Swap it, Match, Fits the scene, Build it and Story order. Later rounds end with Fits the scene, Build it, Tell/idiom/show, or Which sense (senses levels). No Less is more here.
+- Wrong tiles in the Show zones always come from a different feeling family (fearful, happy, angry, low, sleepy, surprised, cold, hungry, curious, hot), and every Match has one item per family, so two answers cannot both fit by construction. Body details can still overlap in life; see content/REVIEW.md.
+- Phrase Book cards for Show details show the Tell / Idiom / Show ladder.
+- A Junior class now starts with Words and Show Me. Trailblazer unlocks Feelings, Idioms and Show It. Regular classes see Feelings, Idioms, Words and Show It.
+- Teacher page: Show It columns for regular classes, Show Me columns for Junior classes (each type adds the other once played).
+- Server, sync and checker accept levels 1 to 31, ids starting with V and J, and the kinds `rung` and `senses`. Show-zone checks: one feeling family per level, build shape (name, verb, something, the rest) with one valid order, scene never gives the feeling word away, Show Me length limits, idiom and sense rules.
+- Zone buttons sit two to a row on a phone.
+- No database change.
+
 ## 0.6.0
 
 Trailblazer badge for Junior classes.

@@ -1,7 +1,7 @@
 /* Offline shell for the game. Bump VERSION with package.json and CHANGELOG.md on every release.
    It never touches /api/ (sign-in, progress and rounds always go to the server) and never caches the teacher console.
    It prefers the network so a new version shows up straight away, and falls back to its saved copy when the network is slow or gone. */
-var VERSION = '0.6.0';
+var VERSION = '0.8.0';
 var CACHE = 'ww-' + VERSION;
 var SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png',

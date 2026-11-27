@@ -37,6 +37,21 @@ const NOTES = {
   'F2-04': 'The guide lists “heavy-hearted / heavy heart”. Both are accepted forms.'
 };
 
+Object.assign(NOTES, {
+  'V1-06': 'CHECK: surprise and fear can look alike (hands over the mouth, a gasp). The context is a party, but read it against the fear items.',
+  'V2-06': 'CHECK: wide eyes and an open mouth also fit fear. The context is cousins at the door.',
+  'V3-06': 'CHECK: a balloon bursting startles. Is this surprise or fear for your pupils?',
+  'V1-01': 'CHECK: a shaking hand could also be cold. The wrong tiles never include a cold item, so a pupil is not asked to choose between them.',
+  'V4-03': 'CHECK: sense is touch (nails into palms, a clenched fist). Is that clear to a P4 child?',
+  'V4-10': 'CHECK: sense is taste (salty sweat). Not every child will pick taste first.',
+  'V5-06': 'CHECK: amazed (a rainbow) is the surprise family here, not fear.',
+  'V6-01': 'CHECK: the context does not name the character (a dog blocks a path). The scene says “She ___.” and the story names her Hui Min.',
+  'V6-05': 'CHECK: “bought him another one” is the kind detail. The build has a one-word chunk “him”.',
+  'V6-06': 'CHECK: dropping a can on the pavement. Careless, but you may prefer a different example.',
+  'V6-10': 'CHECK: “honest” leans on money in a purse. Fine?',
+  'J3-05': 'CHECK: “felt his legs grow heavy” is touch for a child, but also tiredness.',
+  'J1-08': 'CHECK: patting a tummy and licking lips. Hungry, not greedy.'
+});
 const { flags } = check({ ...data, mustBeChatty: JSON.parse(readFileSync(join(ROOT, 'content/meta.json'), 'utf8')).mustBeChatty }, undefined, undefined, {});
 const lines = [];
 lines.push(`# Wow Words: content review (${data.zones.map((z) => z.name).join(' and ')}, ${data.items.length} items)`, '');
@@ -47,6 +62,8 @@ lines.push(`- ${(data.less || []).length} Less is more paragraphs (two a level).
 lines.push(`- ${data.items.filter((i) => i.kind === 'single word').length} items are single words (for example crestfallen, flabbergasted).`);
 lines.push('- Every meaning and sentence is my own wording. The checker fails any 6-word run that appears in the PDFs (the phrase itself is excluded).');
 lines.push('- **Words zone (P2/P3):** I wrote these 60 words for this game. There is no source list behind them, so nothing checks them except the shape rules. Read them with a P2/P3 teacher’s eye: is each word right for the age, and is each plain wording something a child of that age would say?');
+lines.push('- **Show It (P4 to P6) and Show Me (P2/P3):** 90 details written for this game, with no source list. Each shows a feeling or a trait instead of telling it, in the sites you named: body language, face and voice, action, the five senses, setting and weather, small character details. Judge three things: (1) does the detail clearly show the feeling in its sentence, (2) could a child fairly think a wrong tile also fits (the game only offers wrong tiles from other feeling families, but body details overlap in life), (3) are the idioms in the Tell, idiom or show? rung real and right for the feeling. The checker enforces shape, not these.');
+lines.push('- **Show zones: the Tell / Idiom / Show ladder.** In Show It the idiom line is a stock phrase (for example “had her heart in her mouth”). Pupils meet it as the middle rung between telling the feeling and showing it. It is practice in noticing the three tools, not a rule that idioms are bad. Show Me has Tell and Show only.');
 lines.push('- **Idioms zone:** the idiom list was not among the extracted PDF text, so the checker verified those 80 headwords only against content/vocab_headwords.json, not against the original document. Re-attach the idiom guide if you want that verified.');
 lines.push('- Checker output on blocked words (these live in the phrases themselves):', ...flags.map((f) => `  - ${f}`), '');
 for (const group of data.groups) {
@@ -58,10 +75,14 @@ for (const group of data.groups) {
     const swap = it.swap.sentence.replace(/\{\{(.+?)\}\}/, `**${use}**`).replace(`**${use}**`, `[${it.swap.plain} → ${use}]`);
     const scene = it.scene.text.replace('___', `**${use}**`);
     const note = NOTES[it.id] ? ` ${NOTES[it.id]}` : '';
-    lines.push(`- **${it.headword}**${it.register === 'chatty' ? ' (chatty)' : ''} · *${it.kind}* · means “${it.meaning}”`);
+    lines.push(`- **${it.headword}**${it.register === 'chatty' ? ' (chatty)' : ''} · *${it.kind}* · ${it.fam ? 'shows someone who is' : 'means'} “${it.meaning}”`);
     lines.push(`  - Swap: ${swap}`);
     lines.push(`  - Scene: ${scene}`);
     lines.push(`  - Build: ${it.build.sentence.split('|').join(' / ')}${note}`);
+    if (it.fam) {
+      const m = /\{\{(.+?)\}\}/.exec(it.swap.sentence);
+      lines.push(`  - Ladder: Tell “${m[1]}”${it.idm ? ` · Idiom “${res(it, it.idm)}”` : ''} · Show “${use}”${it.sense ? ` · sense: ${it.sense}` : ''} · family: ${it.fam}`);
+    }
   }
   const s = data.stories.find((x) => x.level === data.groups.indexOf(group) + 1);
   lines.push(`- **Story order:** ${s.sentences.join(' ')} (why: ${s.reason})`);

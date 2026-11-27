@@ -1,0 +1,164 @@
+{
+ "group": "Small Details",
+ "items": [
+  {
+   "hw": "stepped forward and held out her hand",
+   "forms": [
+    "stepped forward and held out her hand"
+   ],
+   "kind": "verb phrase",
+   "m": "brave",
+   "use": "stepped forward and held out {his} hand",
+   "g": "f",
+   "sw": "A big dog blocked the narrow path while the other children backed away, and she {{was brave}}.",
+   "sc": "A big dog blocked the narrow path while the other children backed away. She ___.",
+   "b": "Hui Min|stepped|forward|and held out her hand.",
+   "fam": "trait",
+   "idm": "had nerves of steel"
+  },
+  {
+   "hw": "looked at the floor and said nothing",
+   "forms": [
+    "looked at the floor and said nothing"
+   ],
+   "kind": "verb phrase",
+   "m": "shy",
+   "use": "looked at the floor and said nothing",
+   "g": "f",
+   "sw": "Priya stood by the classroom door on her first day while everyone else chatted, and she {{was shy}}.",
+   "sc": "Priya stood by the classroom door on her first day while everyone else chatted. She ___.",
+   "b": "Priya|looked|at the floor|and said nothing.",
+   "fam": "trait",
+   "idm": "kept {his} head down"
+  },
+  {
+   "hw": "piled six biscuits onto his own plate",
+   "forms": [
+    "piled six biscuits onto his own plate"
+   ],
+   "kind": "verb phrase",
+   "m": "greedy",
+   "use": "piled six biscuits onto {his} own plate",
+   "g": "m",
+   "sw": "A plate of ten biscuits was passed around the table where Ben sat with five friends, and he {{was greedy}}.",
+   "sc": "A plate of ten biscuits was passed around the table where Ben sat with five friends. He ___.",
+   "b": "Ben|piled|six biscuits|onto his own plate.",
+   "fam": "trait",
+   "idm": "had eyes bigger than {his} stomach"
+  },
+  {
+   "hw": "lounged against the wall with his hands in his pockets",
+   "forms": [
+    "lounged against the wall with his hands in his pockets"
+   ],
+   "kind": "verb phrase",
+   "m": "lazy",
+   "use": "lounged against the wall with {his} hands in {his} pockets",
+   "g": "m",
+   "sw": "The whole class, including Dev, was tidying the hall after the concert, and he {{was lazy}}.",
+   "sc": "The whole class, including Dev, was tidying the hall after the concert. He ___.",
+   "b": "Dev|lounged|against the wall|with his hands in his pockets.",
+   "fam": "trait",
+   "idm": "would not lift a finger"
+  },
+  {
+   "hw": "bought him another one",
+   "forms": [
+    "bought him another one"
+   ],
+   "kind": "verb phrase",
+   "m": "kind",
+   "use": "bought him another one",
+   "g": "f",
+   "sw": "A little boy dropped his ice cream and started to cry in front of Ella, and she {{was kind}}.",
+   "sc": "A little boy dropped his ice cream and started to cry in front of Ella. She ___.",
+   "b": "Ella|bought|him|another one.",
+   "fam": "trait",
+   "idm": "had a heart of gold"
+  },
+  {
+   "hw": "dropped the empty can on the pavement",
+   "forms": [
+    "dropped the empty can on the pavement"
+   ],
+   "kind": "verb phrase",
+   "m": "careless",
+   "use": "dropped the empty can on the pavement",
+   "g": "m",
+   "sw": "Raj finished his drink at the park and the bin stood right beside him, and he {{was careless}}.",
+   "sc": "Raj finished his drink at the park and the bin stood right beside him. He ___.",
+   "b": "Raj|dropped|the empty can|on the pavement.",
+   "fam": "trait",
+   "idm": "did not give it a second thought"
+  },
+  {
+   "hw": "ordered everyone to follow her plan",
+   "forms": [
+    "ordered everyone to follow her plan"
+   ],
+   "kind": "verb phrase",
+   "m": "bossy",
+   "use": "ordered everyone to follow {his} plan",
+   "g": "f",
+   "sw": "Zara’s group had been asked to plan the class party together, and she {{was bossy}}.",
+   "sc": "Zara’s group had been asked to plan the class party together. She ___.",
+   "b": "Zara|ordered|everyone|to follow her plan.",
+   "fam": "trait",
+   "idm": "liked to call the shots"
+  },
+  {
+   "hw": "arranged her pencils in a perfect row",
+   "forms": [
+    "arranged her pencils in a perfect row"
+   ],
+   "kind": "verb phrase",
+   "m": "tidy",
+   "use": "arranged {his} pencils in a perfect row",
+   "g": "f",
+   "sw": "Aisyah sat at her desk before the first lesson began, and she {{was tidy}}.",
+   "sc": "Aisyah sat at her desk before the first lesson began. She ___.",
+   "b": "Aisyah|arranged|her pencils|in a perfect row.",
+   "fam": "trait",
+   "idm": "was as neat as a pin"
+  },
+  {
+   "hw": "waited calmly with his hands folded",
+   "forms": [
+    "waited calmly with his hands folded"
+   ],
+   "kind": "verb phrase",
+   "m": "patient",
+   "use": "waited calmly with {his} hands folded",
+   "g": "m",
+   "sw": "The queue for the ice-cream stall had not moved for twenty minutes while Jun Hao stood in it, and he {{was patient}}.",
+   "sc": "The queue for the ice-cream stall had not moved for twenty minutes while Jun Hao stood in it. He ___.",
+   "b": "Jun Hao|waited|calmly|with his hands folded.",
+   "fam": "trait",
+   "idm": "had the patience of a saint"
+  },
+  {
+   "hw": "carried the purse straight to the teacher",
+   "forms": [
+    "carried the purse straight to the teacher"
+   ],
+   "kind": "verb phrase",
+   "m": "honest",
+   "use": "carried the purse straight to the teacher",
+   "g": "f",
+   "sw": "Nora found a purse full of money on the playground, and she {{was honest}}.",
+   "sc": "Nora found a purse full of money on the playground. She ___.",
+   "b": "Nora|carried|the purse|straight to the teacher.",
+   "fam": "trait",
+   "idm": "was as honest as the day is long"
+  }
+ ],
+ "story": {
+  "sentences": [
+   "A big dog blocked the narrow path.",
+   "Then the other children backed away.",
+   "Finally, Hui Min stepped forward and held out her hand."
+  ],
+  "phrase": 1,
+  "reason": "The dog blocks the path, the others back away, then she steps up."
+ }
+}

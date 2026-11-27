@@ -24,6 +24,26 @@
    "last": 22,
    "source": "authored",
    "junior": true
+  },
+  {
+   "id": "show",
+   "name": "Show It",
+   "prefix": "V",
+   "first": 23,
+   "last": 28,
+   "source": "authored",
+   "shows": true
+  },
+  {
+   "id": "showjr",
+   "name": "Show Me",
+   "prefix": "J",
+   "first": 29,
+   "last": 31,
+   "source": "authored",
+   "junior": true,
+   "juniorOnly": true,
+   "shows": true
   }
  ],
  "groups": [
@@ -48,7 +68,16 @@
   "Looks and Feels",
   "Moving",
   "Speaking",
-  "Eating and Looking"
+  "Eating and Looking",
+  "Body Language",
+  "Face and Voice",
+  "Action",
+  "Senses",
+  "Setting and Weather",
+  "Small Details",
+  "My Body",
+  "What I Do",
+  "See and Hear"
  ],
  "allowed": {
   "Happiness": [
@@ -180,6 +209,60 @@
   "Eating and Looking": [
    "Moving",
    "Speaking"
+  ],
+  "Body Language": [
+   "Face and Voice",
+   "Action",
+   "Senses",
+   "Setting and Weather",
+   "Small Details"
+  ],
+  "Face and Voice": [
+   "Body Language",
+   "Action",
+   "Senses",
+   "Setting and Weather",
+   "Small Details"
+  ],
+  "Action": [
+   "Body Language",
+   "Face and Voice",
+   "Senses",
+   "Setting and Weather",
+   "Small Details"
+  ],
+  "Senses": [
+   "Body Language",
+   "Face and Voice",
+   "Action",
+   "Setting and Weather",
+   "Small Details"
+  ],
+  "Setting and Weather": [
+   "Body Language",
+   "Face and Voice",
+   "Action",
+   "Senses",
+   "Small Details"
+  ],
+  "Small Details": [
+   "Body Language",
+   "Face and Voice",
+   "Action",
+   "Senses",
+   "Setting and Weather"
+  ],
+  "My Body": [
+   "What I Do",
+   "See and Hear"
+  ],
+  "What I Do": [
+   "My Body",
+   "See and Hear"
+  ],
+  "See and Hear": [
+   "My Body",
+   "What I Do"
   ]
  },
  "items": [
@@ -7269,6 +7352,2953 @@
    "build": {
     "sentence": "Nora|spotted|from|the door."
    }
+  },
+  {
+   "id": "V1-01",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "clutched the light switch with a shaking hand",
+   "forms": [
+    "clutched the light switch with a shaking hand"
+   ],
+   "kind": "verb phrase",
+   "meaning": "scared",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "fearful",
+   "idm": "had {his} heart in {his} mouth",
+   "swap": {
+    "sentence": "A loud bang came from the empty kitchen while Mei was home alone, and she {{was scared}}.",
+    "plain": "was scared",
+    "use": "clutched the light switch with a shaking hand",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A loud bang came from the empty kitchen while Mei was home alone. She ___.",
+    "use": "clutched the light switch with a shaking hand"
+   },
+   "build": {
+    "sentence": "Mei|clutched|the light switch|with a shaking hand."
+   }
+  },
+  {
+   "id": "V1-02",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "slumped into the chair with drooping shoulders",
+   "forms": [
+    "slumped into the chair with drooping shoulders"
+   ],
+   "kind": "verb phrase",
+   "meaning": "sad",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "low",
+   "idm": "was down in the dumps",
+   "swap": {
+    "sentence": "Kai’s best friend had moved to another country on Saturday, and he {{was sad}}.",
+    "plain": "was sad",
+    "use": "slumped into the chair with drooping shoulders",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Kai’s best friend had moved to another country on Saturday. He ___.",
+    "use": "slumped into the chair with drooping shoulders"
+   },
+   "build": {
+    "sentence": "Kai|slumped|into the chair|with drooping shoulders."
+   }
+  },
+  {
+   "id": "V1-03",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "stamped across the room with clenched fists",
+   "forms": [
+    "stamped across the room with clenched fists"
+   ],
+   "kind": "verb phrase",
+   "meaning": "angry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "angry",
+   "idm": "saw red",
+   "swap": {
+    "sentence": "Priya’s brother ripped her drawing in half on purpose, and she {{was angry}}.",
+    "plain": "was angry",
+    "use": "stamped across the room with clenched fists",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Priya’s brother ripped her drawing in half on purpose. She ___.",
+    "use": "stamped across the room with clenched fists"
+   },
+   "build": {
+    "sentence": "Priya|stamped|across the room|with clenched fists."
+   }
+  },
+  {
+   "id": "V1-04",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "bounced on the spot all through lunch",
+   "forms": [
+    "bounced on the spot all through lunch"
+   ],
+   "kind": "verb phrase",
+   "meaning": "excited",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "happy",
+   "idm": "was bouncing off the walls",
+   "swap": {
+    "sentence": "Ravi’s class was going to the zoo the very next morning, and he {{was excited}}.",
+    "plain": "was excited",
+    "use": "bounced on the spot all through lunch",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ravi’s class was going to the zoo the very next morning. He ___.",
+    "use": "bounced on the spot all through lunch"
+   },
+   "build": {
+    "sentence": "Ravi|bounced|on the spot|all through lunch."
+   }
+  },
+  {
+   "id": "V1-05",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "leaned against the wall with drooping eyelids",
+   "forms": [
+    "leaned against the wall with drooping eyelids"
+   ],
+   "kind": "verb phrase",
+   "meaning": "tired",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "sleepy",
+   "idm": "was running on empty",
+   "swap": {
+    "sentence": "Aisyah had stayed up until midnight finishing her project, and she {{was tired}}.",
+    "plain": "was tired",
+    "use": "leaned against the wall with drooping eyelids",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Aisyah had stayed up until midnight finishing her project. She ___.",
+    "use": "leaned against the wall with drooping eyelids"
+   },
+   "build": {
+    "sentence": "Aisyah|leaned|against the wall|with drooping eyelids."
+   }
+  },
+  {
+   "id": "V1-06",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "gasped with both hands over her mouth",
+   "forms": [
+    "gasped with both hands over her mouth"
+   ],
+   "kind": "verb phrase",
+   "meaning": "surprised",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "surprised",
+   "idm": "was taken aback",
+   "swap": {
+    "sentence": "A cake with candles suddenly appeared when Hui Min opened the classroom door, and she {{was surprised}}.",
+    "plain": "was surprised",
+    "use": "gasped with both hands over {his} mouth",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A cake with candles suddenly appeared when Hui Min opened the classroom door. She ___.",
+    "use": "gasped with both hands over {his} mouth"
+   },
+   "build": {
+    "sentence": "Hui Min|gasped|with both hands|over her mouth."
+   }
+  },
+  {
+   "id": "V1-07",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "blew on his fingers and stamped his feet",
+   "forms": [
+    "blew on his fingers and stamped his feet"
+   ],
+   "kind": "verb phrase",
+   "meaning": "cold",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "cold",
+   "idm": "was chilled to the bone",
+   "swap": {
+    "sentence": "Farid waited at the bus stop in pouring rain without a jacket, and he {{was cold}}.",
+    "plain": "was cold",
+    "use": "blew on {his} fingers and stamped {his} feet",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Farid waited at the bus stop in pouring rain without a jacket. He ___.",
+    "use": "blew on {his} fingers and stamped {his} feet"
+   },
+   "build": {
+    "sentence": "Farid|blew|on his fingers|and stamped his feet."
+   }
+  },
+  {
+   "id": "V1-08",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "pressed a hand against her rumbling stomach",
+   "forms": [
+    "pressed a hand against her rumbling stomach"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hungry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "hungry",
+   "idm": "could eat a horse",
+   "swap": {
+    "sentence": "Zara had skipped breakfast and lunch was still an hour away, and she {{was hungry}}.",
+    "plain": "was hungry",
+    "use": "pressed a hand against {his} rumbling stomach",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Zara had skipped breakfast and lunch was still an hour away. She ___.",
+    "use": "pressed a hand against {his} rumbling stomach"
+   },
+   "build": {
+    "sentence": "Zara|pressed|a hand|against her rumbling stomach."
+   }
+  },
+  {
+   "id": "V1-09",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "leaned closer with his head tilted",
+   "forms": [
+    "leaned closer with his head tilted"
+   ],
+   "kind": "verb phrase",
+   "meaning": "curious",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "curious",
+   "idm": "was itching to find out",
+   "swap": {
+    "sentence": "Jun Hao spotted a mysterious box under the teacher’s desk, and he {{was curious}}.",
+    "plain": "was curious",
+    "use": "leaned closer with {his} head tilted",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Jun Hao spotted a mysterious box under the teacher’s desk. He ___.",
+    "use": "leaned closer with {his} head tilted"
+   },
+   "build": {
+    "sentence": "Jun Hao|leaned|closer|with his head tilted."
+   }
+  },
+  {
+   "id": "V1-10",
+   "zone": "show",
+   "level": 23,
+   "group": "Body Language",
+   "headword": "fanned her face with a floppy hat",
+   "forms": [
+    "fanned her face with a floppy hat"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hot",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "hot",
+   "idm": "was sweating buckets",
+   "swap": {
+    "sentence": "Su Lin had played football under the midday sun for an hour, and she {{was hot}}.",
+    "plain": "was hot",
+    "use": "fanned {his} face with a floppy hat",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Su Lin had played football under the midday sun for an hour. She ___.",
+    "use": "fanned {his} face with a floppy hat"
+   },
+   "build": {
+    "sentence": "Su Lin|fanned|her face|with a floppy hat."
+   }
+  },
+  {
+   "id": "V2-01",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "spoke in a tiny wobbly voice to the whole class",
+   "forms": [
+    "spoke in a tiny wobbly voice to the whole class"
+   ],
+   "kind": "verb phrase",
+   "meaning": "nervous",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "fearful",
+   "idm": "had butterflies in {his} stomach",
+   "swap": {
+    "sentence": "Dev’s name was called out for the class spelling quiz, and he {{was nervous}}.",
+    "plain": "was nervous",
+    "use": "spoke in a tiny wobbly voice to the whole class",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Dev’s name was called out for the class spelling quiz. He ___.",
+    "use": "spoke in a tiny wobbly voice to the whole class"
+   },
+   "build": {
+    "sentence": "Dev|spoke|in a tiny wobbly voice|to the whole class."
+   }
+  },
+  {
+   "id": "V2-02",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "beamed at the shiny trophy with a wide smile",
+   "forms": [
+    "beamed at the shiny trophy with a wide smile"
+   ],
+   "kind": "verb phrase",
+   "meaning": "proud",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "happy",
+   "idm": "was walking on air",
+   "swap": {
+    "sentence": "Alya’s painting won first prize at the school art show, and she {{felt proud}}.",
+    "plain": "felt proud",
+    "use": "beamed at the shiny trophy with a wide smile",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Alya’s painting won first prize at the school art show. She ___.",
+    "use": "beamed at the shiny trophy with a wide smile"
+   },
+   "build": {
+    "sentence": "Alya|beamed|at the shiny trophy|with a wide smile."
+   }
+  },
+  {
+   "id": "V2-03",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "glared at his sister through narrow eyes",
+   "forms": [
+    "glared at his sister through narrow eyes"
+   ],
+   "kind": "verb phrase",
+   "meaning": "angry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "angry",
+   "idm": "had steam coming out of {his} ears",
+   "swap": {
+    "sentence": "Ben’s little sister knocked over his tower of blocks again, and he {{was angry}}.",
+    "plain": "was angry",
+    "use": "glared at {his} sister through narrow eyes",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ben’s little sister knocked over his tower of blocks again. He ___.",
+    "use": "glared at {his} sister through narrow eyes"
+   },
+   "build": {
+    "sentence": "Ben|glared|at his sister|through narrow eyes."
+   }
+  },
+  {
+   "id": "V2-04",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "picked at her noodles with a quiet sigh",
+   "forms": [
+    "picked at her noodles with a quiet sigh"
+   ],
+   "kind": "verb phrase",
+   "meaning": "lonely",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "low",
+   "idm": "felt like a fish out of water",
+   "swap": {
+    "sentence": "Ella sat alone at the corner table in her new school canteen, and she {{felt lonely}}.",
+    "plain": "felt lonely",
+    "use": "picked at {his} noodles with a quiet sigh",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ella sat alone at the corner table in her new school canteen. She ___.",
+    "use": "picked at {his} noodles with a quiet sigh"
+   },
+   "build": {
+    "sentence": "Ella|picked|at her noodles|with a quiet sigh."
+   }
+  },
+  {
+   "id": "V2-05",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "yawned widely behind his hand",
+   "forms": [
+    "yawned widely behind his hand"
+   ],
+   "kind": "verb phrase",
+   "meaning": "bored",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "sleepy",
+   "idm": "was bored stiff",
+   "swap": {
+    "sentence": "The speaker at Daniel’s assembly had been talking for forty minutes, and he {{was bored}}.",
+    "plain": "was bored",
+    "use": "yawned widely behind {his} hand",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "The speaker at Daniel’s assembly had been talking for forty minutes. He ___.",
+    "use": "yawned widely behind {his} hand"
+   },
+   "build": {
+    "sentence": "Daniel|yawned|widely|behind his hand."
+   }
+  },
+  {
+   "id": "V2-06",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "gasped with wide eyes and an open mouth",
+   "forms": [
+    "gasped with wide eyes and an open mouth"
+   ],
+   "kind": "verb phrase",
+   "meaning": "surprised",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "surprised",
+   "idm": "could not believe {his} eyes",
+   "swap": {
+    "sentence": "Nora’s cousins from overseas turned up at her front door without warning, and she {{was surprised}}.",
+    "plain": "was surprised",
+    "use": "gasped with wide eyes and an open mouth",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Nora’s cousins from overseas turned up at her front door without warning. She ___.",
+    "use": "gasped with wide eyes and an open mouth"
+   },
+   "build": {
+    "sentence": "Nora|gasped|with wide eyes|and an open mouth."
+   }
+  },
+  {
+   "id": "V2-07",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "mumbled through blue lips and chattering teeth",
+   "forms": [
+    "mumbled through blue lips and chattering teeth"
+   ],
+   "kind": "verb phrase",
+   "meaning": "cold",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "cold",
+   "idm": "was frozen to the bone",
+   "swap": {
+    "sentence": "Raj stepped out of the swimming pool on a windy morning, and he {{was cold}}.",
+    "plain": "was cold",
+    "use": "mumbled through blue lips and chattering teeth",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Raj stepped out of the swimming pool on a windy morning. He ___.",
+    "use": "mumbled through blue lips and chattering teeth"
+   },
+   "build": {
+    "sentence": "Raj|mumbled|through blue lips|and chattering teeth."
+   }
+  },
+  {
+   "id": "V2-08",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "licked his lips with eager eyes",
+   "forms": [
+    "licked his lips with eager eyes"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hungry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "hungry",
+   "swap": {
+    "sentence": "Wei Jie had not eaten since the night before and breakfast was nearly ready, and he {{was hungry}}.",
+    "plain": "was hungry",
+    "use": "licked {his} lips with eager eyes",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Wei Jie had not eaten since the night before and breakfast was nearly ready. He ___.",
+    "use": "licked {his} lips with eager eyes"
+   },
+   "build": {
+    "sentence": "Wei Jie|licked|his lips|with eager eyes."
+   }
+  },
+  {
+   "id": "V2-09",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "tilted her head with raised eyebrows",
+   "forms": [
+    "tilted her head with raised eyebrows"
+   ],
+   "kind": "verb phrase",
+   "meaning": "curious",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "curious",
+   "idm": "was all ears",
+   "swap": {
+    "sentence": "Priya heard whispers coming from behind the staffroom door, and she {{was curious}}.",
+    "plain": "was curious",
+    "use": "tilted {his} head with raised eyebrows",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Priya heard whispers coming from behind the staffroom door. She ___.",
+    "use": "tilted {his} head with raised eyebrows"
+   },
+   "build": {
+    "sentence": "Priya|tilted|her head|with raised eyebrows."
+   }
+  },
+  {
+   "id": "V2-10",
+   "zone": "show",
+   "level": 24,
+   "group": "Face and Voice",
+   "headword": "panted for breath with a red shiny face",
+   "forms": [
+    "panted for breath with a red shiny face"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hot",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "hot",
+   "swap": {
+    "sentence": "Kai pedalled uphill under the afternoon sun, and he {{was hot}}.",
+    "plain": "was hot",
+    "use": "panted for breath with a red shiny face",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Kai pedalled uphill under the afternoon sun. He ___.",
+    "use": "panted for breath with a red shiny face"
+   },
+   "build": {
+    "sentence": "Kai|panted|for breath|with a red shiny face."
+   }
+  },
+  {
+   "id": "V3-01",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "ran down the lane without looking back",
+   "forms": [
+    "ran down the lane without looking back"
+   ],
+   "kind": "verb phrase",
+   "meaning": "scared",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "fearful",
+   "idm": "took to {his} heels",
+   "swap": {
+    "sentence": "Ravi heard heavy footsteps behind him in the empty car park, and he {{was scared}}.",
+    "plain": "was scared",
+    "use": "ran down the lane without looking back",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ravi heard heavy footsteps behind him in the empty car park. He ___.",
+    "use": "ran down the lane without looking back"
+   },
+   "build": {
+    "sentence": "Ravi|ran|down the lane|without looking back."
+   }
+  },
+  {
+   "id": "V3-02",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "buried her face in the pillow",
+   "forms": [
+    "buried her face in the pillow"
+   ],
+   "kind": "verb phrase",
+   "meaning": "sad",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "low",
+   "idm": "was in floods of tears",
+   "swap": {
+    "sentence": "Aisyah’s favourite toy was lost on the bus and never found, and she {{was sad}}.",
+    "plain": "was sad",
+    "use": "buried {his} face in the pillow",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Aisyah’s favourite toy was lost on the bus and never found. She ___.",
+    "use": "buried {his} face in the pillow"
+   },
+   "build": {
+    "sentence": "Aisyah|buried|her face|in the pillow."
+   }
+  },
+  {
+   "id": "V3-03",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "slammed the book onto the desk",
+   "forms": [
+    "slammed the book onto the desk"
+   ],
+   "kind": "verb phrase",
+   "meaning": "angry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "angry",
+   "idm": "blew {his} top",
+   "swap": {
+    "sentence": "Zara’s group partner had not done any of the project work, and she {{was angry}}.",
+    "plain": "was angry",
+    "use": "slammed the book onto the desk",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Zara’s group partner had not done any of the project work. She ___.",
+    "use": "slammed the book onto the desk"
+   },
+   "build": {
+    "sentence": "Zara|slammed|the book|onto the desk."
+   }
+  },
+  {
+   "id": "V3-04",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "raced to the field with a loud cheer",
+   "forms": [
+    "raced to the field with a loud cheer"
+   ],
+   "kind": "verb phrase",
+   "meaning": "excited",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "happy",
+   "idm": "was like a kid in a sweet shop",
+   "swap": {
+    "sentence": "Jun Hao heard the bell for the start of sports day, and he {{was excited}}.",
+    "plain": "was excited",
+    "use": "raced to the field with a loud cheer",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Jun Hao heard the bell for the start of sports day. He ___.",
+    "use": "raced to the field with a loud cheer"
+   },
+   "build": {
+    "sentence": "Jun Hao|raced|to the field|with a loud cheer."
+   }
+  },
+  {
+   "id": "V3-05",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "collapsed onto a bench with a long sigh",
+   "forms": [
+    "collapsed onto a bench with a long sigh"
+   ],
+   "kind": "verb phrase",
+   "meaning": "tired",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "sleepy",
+   "idm": "was out on {his} feet",
+   "swap": {
+    "sentence": "Su Lin had trekked up the steep trail for four hours with her heavy bag, and she {{was tired}}.",
+    "plain": "was tired",
+    "use": "collapsed onto a bench with a long sigh",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Su Lin had trekked up the steep trail for four hours with her heavy bag. She ___.",
+    "use": "collapsed onto a bench with a long sigh"
+   },
+   "build": {
+    "sentence": "Su Lin|collapsed|onto a bench|with a long sigh."
+   }
+  },
+  {
+   "id": "V3-06",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "jumped in his seat and dropped his pencil",
+   "forms": [
+    "jumped in his seat and dropped his pencil"
+   ],
+   "kind": "verb phrase",
+   "meaning": "surprised",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "surprised",
+   "idm": "nearly jumped out of {his} skin",
+   "swap": {
+    "sentence": "A balloon burst right behind Dev during quiet reading time, and he {{was surprised}}.",
+    "plain": "was surprised",
+    "use": "jumped in {his} seat and dropped {his} pencil",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A balloon burst right behind Dev during quiet reading time. He ___.",
+    "use": "jumped in {his} seat and dropped {his} pencil"
+   },
+   "build": {
+    "sentence": "Dev|jumped|in his seat|and dropped his pencil."
+   }
+  },
+  {
+   "id": "V3-07",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "rubbed her hands over a small heater",
+   "forms": [
+    "rubbed her hands over a small heater"
+   ],
+   "kind": "verb phrase",
+   "meaning": "cold",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "cold",
+   "swap": {
+    "sentence": "Ella came in from the snowy mountain path without her gloves, and she {{was cold}}.",
+    "plain": "was cold",
+    "use": "rubbed {his} hands over a small heater",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ella came in from the snowy mountain path without her gloves. She ___.",
+    "use": "rubbed {his} hands over a small heater"
+   },
+   "build": {
+    "sentence": "Ella|rubbed|her hands|over a small heater."
+   }
+  },
+  {
+   "id": "V3-08",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "wolfed down his noodles in three big bites",
+   "forms": [
+    "wolfed down his noodles in three big bites"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hungry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "hungry",
+   "swap": {
+    "sentence": "Raj had skipped lunch and now the food stall was finally open, and he {{was hungry}}.",
+    "plain": "was hungry",
+    "use": "wolfed down {his} noodles in three big bites",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Raj had skipped lunch and now the food stall was finally open. He ___.",
+    "use": "wolfed down {his} noodles in three big bites"
+   },
+   "build": {
+    "sentence": "Raj|wolfed|down his noodles|in three big bites."
+   }
+  },
+  {
+   "id": "V3-09",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "crept closer and tapped on the wood",
+   "forms": [
+    "crept closer and tapped on the wood"
+   ],
+   "kind": "verb phrase",
+   "meaning": "curious",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "curious",
+   "swap": {
+    "sentence": "Alya found a tiny door hidden behind the bookshelf in the library, and she {{was curious}}.",
+    "plain": "was curious",
+    "use": "crept closer and tapped on the wood",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Alya found a tiny door hidden behind the bookshelf in the library. She ___.",
+    "use": "crept closer and tapped on the wood"
+   },
+   "build": {
+    "sentence": "Alya|crept|closer|and tapped on the wood."
+   }
+  },
+  {
+   "id": "V3-10",
+   "zone": "show",
+   "level": 25,
+   "group": "Action",
+   "headword": "peeled off his jumper and fanned his face",
+   "forms": [
+    "peeled off his jumper and fanned his face"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hot",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "hot",
+   "swap": {
+    "sentence": "The fans broke in Ben’s classroom on the hottest day of the year, and he {{was hot}}.",
+    "plain": "was hot",
+    "use": "peeled off {his} jumper and fanned {his} face",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "The fans broke in Ben’s classroom on the hottest day of the year. He ___.",
+    "use": "peeled off {his} jumper and fanned {his} face"
+   },
+   "build": {
+    "sentence": "Ben|peeled|off his jumper|and fanned his face."
+   }
+  },
+  {
+   "id": "V4-01",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "heard the stairs creak outside her door",
+   "forms": [
+    "heard the stairs creak outside her door"
+   ],
+   "kind": "verb phrase",
+   "meaning": "scared",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "fearful",
+   "idm": "was scared stiff",
+   "sense": "hear",
+   "swap": {
+    "sentence": "Mei lay in bed in the dark while the house was silent, and she {{was scared}}.",
+    "plain": "was scared",
+    "use": "heard the stairs creak outside {his} door",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Mei lay in bed in the dark while the house was silent. She ___.",
+    "use": "heard the stairs creak outside {his} door"
+   },
+   "build": {
+    "sentence": "Mei|heard|the stairs creak|outside her door."
+   }
+  },
+  {
+   "id": "V4-02",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "watched the car shrink down the road",
+   "forms": [
+    "watched the car shrink down the road"
+   ],
+   "kind": "verb phrase",
+   "meaning": "sad",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "low",
+   "idm": "had a lump in {his} throat",
+   "sense": "see",
+   "swap": {
+    "sentence": "Kai’s best friend waved from the car window as it drove away for good, and he {{was sad}}.",
+    "plain": "was sad",
+    "use": "watched the car shrink down the road",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Kai’s best friend waved from the car window as it drove away for good. He ___.",
+    "use": "watched the car shrink down the road"
+   },
+   "build": {
+    "sentence": "Kai|watched|the car|shrink down the road."
+   }
+  },
+  {
+   "id": "V4-03",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "felt her nails dig into her palms",
+   "forms": [
+    "felt her nails dig into her palms"
+   ],
+   "kind": "verb phrase",
+   "meaning": "angry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "angry",
+   "idm": "was hopping mad",
+   "sense": "touch",
+   "swap": {
+    "sentence": "Priya’s team lost the final because of a cheating player, and she {{was angry}}.",
+    "plain": "was angry",
+    "use": "felt {his} nails dig into {his} palms",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Priya’s team lost the final because of a cheating player. She ___.",
+    "use": "felt {his} nails dig into {his} palms"
+   },
+   "build": {
+    "sentence": "Priya|felt|her nails|dig into her palms."
+   }
+  },
+  {
+   "id": "V4-04",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "heard the crowd roar his name",
+   "forms": [
+    "heard the crowd roar his name"
+   ],
+   "kind": "verb phrase",
+   "meaning": "proud",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "happy",
+   "idm": "was on top of the world",
+   "sense": "hear",
+   "swap": {
+    "sentence": "Ravi crossed the finishing line first at the school championship, and he {{felt proud}}.",
+    "plain": "felt proud",
+    "use": "heard the crowd roar {his} name",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ravi crossed the finishing line first at the school championship. He ___.",
+    "use": "heard the crowd roar {his} name"
+   },
+   "build": {
+    "sentence": "Ravi|heard|the crowd|roar his name."
+   }
+  },
+  {
+   "id": "V4-05",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "heard the teacher’s words blur into a hum",
+   "forms": [
+    "heard the teacher’s words blur into a hum"
+   ],
+   "kind": "verb phrase",
+   "meaning": "tired",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "sleepy",
+   "idm": "was dog-tired",
+   "sense": "hear",
+   "swap": {
+    "sentence": "Aisyah had been in lessons all day and the last class was nearly over, and she {{was tired}}.",
+    "plain": "was tired",
+    "use": "heard the teacher’s words blur into a hum",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Aisyah had been in lessons all day and the last class was nearly over. She ___.",
+    "use": "heard the teacher’s words blur into a hum"
+   },
+   "build": {
+    "sentence": "Aisyah|heard|the teacher’s words|blur into a hum."
+   }
+  },
+  {
+   "id": "V4-06",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "stared at the banner with eyes as wide as plates",
+   "forms": [
+    "stared at the banner with eyes as wide as plates"
+   ],
+   "kind": "verb phrase",
+   "meaning": "surprised",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "surprised",
+   "idm": "could not believe {his} eyes",
+   "sense": "see",
+   "swap": {
+    "sentence": "Zara walked into the hall and found a huge banner with her name on it, and she {{was surprised}}.",
+    "plain": "was surprised",
+    "use": "stared at the banner with eyes as wide as plates",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Zara walked into the hall and found a huge banner with her name on it. She ___.",
+    "use": "stared at the banner with eyes as wide as plates"
+   },
+   "build": {
+    "sentence": "Zara|stared|at the banner|with eyes as wide as plates."
+   }
+  },
+  {
+   "id": "V4-07",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "felt the icy wind bite through his thin shirt",
+   "forms": [
+    "felt the icy wind bite through his thin shirt"
+   ],
+   "kind": "verb phrase",
+   "meaning": "cold",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "cold",
+   "sense": "touch",
+   "swap": {
+    "sentence": "Farid stood on the hilltop in the snow without a coat, and he {{was cold}}.",
+    "plain": "was cold",
+    "use": "felt the icy wind bite through {his} thin shirt",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Farid stood on the hilltop in the snow without a coat. He ___.",
+    "use": "felt the icy wind bite through {his} thin shirt"
+   },
+   "build": {
+    "sentence": "Farid|felt|the icy wind|bite through his thin shirt."
+   }
+  },
+  {
+   "id": "V4-08",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "sniffed the sizzling satay drifting from the stall",
+   "forms": [
+    "sniffed the sizzling satay drifting from the stall"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hungry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "hungry",
+   "sense": "smell",
+   "swap": {
+    "sentence": "Wei Jie had not eaten since the morning and the market stalls were opening, and he {{was hungry}}.",
+    "plain": "was hungry",
+    "use": "sniffed the sizzling satay drifting from the stall",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Wei Jie had not eaten since the morning and the market stalls were opening. He ___.",
+    "use": "sniffed the sizzling satay drifting from the stall"
+   },
+   "build": {
+    "sentence": "Wei Jie|sniffed|the sizzling satay|drifting from the stall."
+   }
+  },
+  {
+   "id": "V4-09",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "peeked through the keyhole at the glowing light",
+   "forms": [
+    "peeked through the keyhole at the glowing light"
+   ],
+   "kind": "verb phrase",
+   "meaning": "curious",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "curious",
+   "sense": "see",
+   "swap": {
+    "sentence": "Nora noticed a strange glow under the attic door, and she {{was curious}}.",
+    "plain": "was curious",
+    "use": "peeked through the keyhole at the glowing light",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Nora noticed a strange glow under the attic door. She ___.",
+    "use": "peeked through the keyhole at the glowing light"
+   },
+   "build": {
+    "sentence": "Nora|peeked|through the keyhole|at the glowing light."
+   }
+  },
+  {
+   "id": "V4-10",
+   "zone": "show",
+   "level": 26,
+   "group": "Senses",
+   "headword": "tasted salty sweat on her upper lip",
+   "forms": [
+    "tasted salty sweat on her upper lip"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hot",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "hot",
+   "idm": "was sweating buckets",
+   "sense": "taste",
+   "swap": {
+    "sentence": "Su Lin had been running laps around the field for twenty minutes under the blazing sun, and she {{was hot}}.",
+    "plain": "was hot",
+    "use": "tasted salty sweat on {his} upper lip",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Su Lin had been running laps around the field for twenty minutes under the blazing sun. She ___.",
+    "use": "tasted salty sweat on {his} upper lip"
+   },
+   "build": {
+    "sentence": "Su Lin|tasted|salty sweat|on her upper lip."
+   }
+  },
+  {
+   "id": "V5-01",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "hurried through the fog with her eyes on every shadow",
+   "forms": [
+    "hurried through the fog with her eyes on every shadow"
+   ],
+   "kind": "verb phrase",
+   "meaning": "scared",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "fearful",
+   "idm": "was shaking in {his} shoes",
+   "swap": {
+    "sentence": "Mei walked home alone after dark through a silent foggy park, and she {{was scared}}.",
+    "plain": "was scared",
+    "use": "hurried through the fog with {his} eyes on every shadow",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Mei walked home alone after dark through a silent foggy park. She ___.",
+    "use": "hurried through the fog with {his} eyes on every shadow"
+   },
+   "build": {
+    "sentence": "Mei|hurried|through the fog|with her eyes on every shadow."
+   }
+  },
+  {
+   "id": "V5-02",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "traced the raindrops down the window glass",
+   "forms": [
+    "traced the raindrops down the window glass"
+   ],
+   "kind": "verb phrase",
+   "meaning": "sad",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "low",
+   "idm": "was feeling blue",
+   "swap": {
+    "sentence": "It rained on the last day of the holiday with Kai’s cousins, and he {{was sad}}.",
+    "plain": "was sad",
+    "use": "traced the raindrops down the window glass",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "It rained on the last day of the holiday with Kai’s cousins. He ___.",
+    "use": "traced the raindrops down the window glass"
+   },
+   "build": {
+    "sentence": "Kai|traced|the raindrops|down the window glass."
+   }
+  },
+  {
+   "id": "V5-03",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "glared at the black clouds with her lips pressed tight",
+   "forms": [
+    "glared at the black clouds with her lips pressed tight"
+   ],
+   "kind": "verb phrase",
+   "meaning": "angry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "angry",
+   "idm": "was fit to be tied",
+   "swap": {
+    "sentence": "Sudden rain ruined Zara’s picnic after she had spent all morning making sandwiches, and she {{was angry}}.",
+    "plain": "was angry",
+    "use": "glared at the black clouds with {his} lips pressed tight",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Sudden rain ruined Zara’s picnic after she had spent all morning making sandwiches. She ___.",
+    "use": "glared at the black clouds with {his} lips pressed tight"
+   },
+   "build": {
+    "sentence": "Zara|glared|at the black clouds|with her lips pressed tight."
+   }
+  },
+  {
+   "id": "V5-04",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "skipped across the warm sand with his arms flung wide",
+   "forms": [
+    "skipped across the warm sand with his arms flung wide"
+   ],
+   "kind": "verb phrase",
+   "meaning": "happy",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "happy",
+   "idm": "was on cloud nine",
+   "swap": {
+    "sentence": "The sun came out and the beach sparkled when Ravi arrived on the first day of the holidays, and he {{was happy}}.",
+    "plain": "was happy",
+    "use": "skipped across the warm sand with {his} arms flung wide",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "The sun came out and the beach sparkled when Ravi arrived on the first day of the holidays. He ___.",
+    "use": "skipped across the warm sand with {his} arms flung wide"
+   },
+   "build": {
+    "sentence": "Ravi|skipped|across the warm sand|with his arms flung wide."
+   }
+  },
+  {
+   "id": "V5-05",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "drummed his fingers on the windowsill",
+   "forms": [
+    "drummed his fingers on the windowsill"
+   ],
+   "kind": "verb phrase",
+   "meaning": "bored",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "sleepy",
+   "idm": "was climbing the walls",
+   "swap": {
+    "sentence": "It rained all afternoon and Daniel had already read every book in the house, and he {{was bored}}.",
+    "plain": "was bored",
+    "use": "drummed {his} fingers on the windowsill",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "It rained all afternoon and Daniel had already read every book in the house. He ___.",
+    "use": "drummed {his} fingers on the windowsill"
+   },
+   "build": {
+    "sentence": "Daniel|drummed|his fingers|on the windowsill."
+   }
+  },
+  {
+   "id": "V5-06",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "pointed at the sky with her mouth wide open",
+   "forms": [
+    "pointed at the sky with her mouth wide open"
+   ],
+   "kind": "verb phrase",
+   "meaning": "amazed",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "surprised",
+   "idm": "was lost for words",
+   "swap": {
+    "sentence": "Alya looked out of the window and found a rainbow across the whole sky, and she {{was amazed}}.",
+    "plain": "was amazed",
+    "use": "pointed at the sky with {his} mouth wide open",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Alya looked out of the window and found a rainbow across the whole sky. She ___.",
+    "use": "pointed at the sky with {his} mouth wide open"
+   },
+   "build": {
+    "sentence": "Alya|pointed|at the sky|with her mouth wide open."
+   }
+  },
+  {
+   "id": "V5-07",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "huddled in his blanket with his nose turning pink",
+   "forms": [
+    "huddled in his blanket with his nose turning pink"
+   ],
+   "kind": "verb phrase",
+   "meaning": "cold",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "cold",
+   "swap": {
+    "sentence": "An icy wind howled across the mountain camp where Jun Hao stood waiting, and he {{was cold}}.",
+    "plain": "was cold",
+    "use": "huddled in {his} blanket with {his} nose turning pink",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "An icy wind howled across the mountain camp where Jun Hao stood waiting. He ___.",
+    "use": "huddled in {his} blanket with {his} nose turning pink"
+   },
+   "build": {
+    "sentence": "Jun Hao|huddled|in his blanket|with his nose turning pink."
+   }
+  },
+  {
+   "id": "V5-08",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "gazed at the sizzling grill as her stomach growled",
+   "forms": [
+    "gazed at the sizzling grill as her stomach growled"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hungry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "hungry",
+   "swap": {
+    "sentence": "Thick smoke from the night market grill smelled of sizzling chicken as Priya walked past, and she {{was hungry}}.",
+    "plain": "was hungry",
+    "use": "gazed at the sizzling grill as {his} stomach growled",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Thick smoke from the night market grill smelled of sizzling chicken as Priya walked past. She ___.",
+    "use": "gazed at the sizzling grill as {his} stomach growled"
+   },
+   "build": {
+    "sentence": "Priya|gazed|at the sizzling grill|as her stomach growled."
+   }
+  },
+  {
+   "id": "V5-09",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "edged closer to peer through the gate",
+   "forms": [
+    "edged closer to peer through the gate"
+   ],
+   "kind": "verb phrase",
+   "meaning": "curious",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "curious",
+   "swap": {
+    "sentence": "A thick mist hid the old house at the end of Raj’s street, and he {{was curious}}.",
+    "plain": "was curious",
+    "use": "edged closer to peer through the gate",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A thick mist hid the old house at the end of Raj’s street. He ___.",
+    "use": "edged closer to peer through the gate"
+   },
+   "build": {
+    "sentence": "Raj|edged|closer|to peer through the gate."
+   }
+  },
+  {
+   "id": "V5-10",
+   "zone": "show",
+   "level": 27,
+   "group": "Setting and Weather",
+   "headword": "flapped a notebook in front of her red face",
+   "forms": [
+    "flapped a notebook in front of her red face"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hot",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "hot",
+   "swap": {
+    "sentence": "The sun was blazing, the playground had no shade and Ella had no water, and she {{was hot}}.",
+    "plain": "was hot",
+    "use": "flapped a notebook in front of {his} red face",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "The sun was blazing, the playground had no shade and Ella had no water. She ___.",
+    "use": "flapped a notebook in front of {his} red face"
+   },
+   "build": {
+    "sentence": "Ella|flapped|a notebook|in front of her red face."
+   }
+  },
+  {
+   "id": "V6-01",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "stepped forward and held out her hand",
+   "forms": [
+    "stepped forward and held out her hand"
+   ],
+   "kind": "verb phrase",
+   "meaning": "brave",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "trait",
+   "idm": "had nerves of steel",
+   "swap": {
+    "sentence": "A big dog blocked the narrow path while the other children backed away, and she {{was brave}}.",
+    "plain": "was brave",
+    "use": "stepped forward and held out {his} hand",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A big dog blocked the narrow path while the other children backed away. She ___.",
+    "use": "stepped forward and held out {his} hand"
+   },
+   "build": {
+    "sentence": "Hui Min|stepped|forward|and held out her hand."
+   }
+  },
+  {
+   "id": "V6-02",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "looked at the floor and said nothing",
+   "forms": [
+    "looked at the floor and said nothing"
+   ],
+   "kind": "verb phrase",
+   "meaning": "shy",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "trait",
+   "idm": "kept {his} head down",
+   "swap": {
+    "sentence": "Priya stood by the classroom door on her first day while everyone else chatted, and she {{was shy}}.",
+    "plain": "was shy",
+    "use": "looked at the floor and said nothing",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Priya stood by the classroom door on her first day while everyone else chatted. She ___.",
+    "use": "looked at the floor and said nothing"
+   },
+   "build": {
+    "sentence": "Priya|looked|at the floor|and said nothing."
+   }
+  },
+  {
+   "id": "V6-03",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "piled six biscuits onto his own plate",
+   "forms": [
+    "piled six biscuits onto his own plate"
+   ],
+   "kind": "verb phrase",
+   "meaning": "greedy",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "trait",
+   "idm": "had eyes bigger than {his} stomach",
+   "swap": {
+    "sentence": "A plate of ten biscuits was passed around the table where Ben sat with five friends, and he {{was greedy}}.",
+    "plain": "was greedy",
+    "use": "piled six biscuits onto {his} own plate",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A plate of ten biscuits was passed around the table where Ben sat with five friends. He ___.",
+    "use": "piled six biscuits onto {his} own plate"
+   },
+   "build": {
+    "sentence": "Ben|piled|six biscuits|onto his own plate."
+   }
+  },
+  {
+   "id": "V6-04",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "lounged against the wall with his hands in his pockets",
+   "forms": [
+    "lounged against the wall with his hands in his pockets"
+   ],
+   "kind": "verb phrase",
+   "meaning": "lazy",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "trait",
+   "idm": "would not lift a finger",
+   "swap": {
+    "sentence": "The whole class, including Dev, was tidying the hall after the concert, and he {{was lazy}}.",
+    "plain": "was lazy",
+    "use": "lounged against the wall with {his} hands in {his} pockets",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "The whole class, including Dev, was tidying the hall after the concert. He ___.",
+    "use": "lounged against the wall with {his} hands in {his} pockets"
+   },
+   "build": {
+    "sentence": "Dev|lounged|against the wall|with his hands in his pockets."
+   }
+  },
+  {
+   "id": "V6-05",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "bought him another one",
+   "forms": [
+    "bought him another one"
+   ],
+   "kind": "verb phrase",
+   "meaning": "kind",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "trait",
+   "idm": "had a heart of gold",
+   "swap": {
+    "sentence": "A little boy dropped his ice cream and started to cry in front of Ella, and she {{was kind}}.",
+    "plain": "was kind",
+    "use": "bought him another one",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A little boy dropped his ice cream and started to cry in front of Ella. She ___.",
+    "use": "bought him another one"
+   },
+   "build": {
+    "sentence": "Ella|bought|him|another one."
+   }
+  },
+  {
+   "id": "V6-06",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "dropped the empty can on the pavement",
+   "forms": [
+    "dropped the empty can on the pavement"
+   ],
+   "kind": "verb phrase",
+   "meaning": "careless",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "trait",
+   "idm": "did not give it a second thought",
+   "swap": {
+    "sentence": "Raj finished his drink at the park and the bin stood right beside him, and he {{was careless}}.",
+    "plain": "was careless",
+    "use": "dropped the empty can on the pavement",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Raj finished his drink at the park and the bin stood right beside him. He ___.",
+    "use": "dropped the empty can on the pavement"
+   },
+   "build": {
+    "sentence": "Raj|dropped|the empty can|on the pavement."
+   }
+  },
+  {
+   "id": "V6-07",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "ordered everyone to follow her plan",
+   "forms": [
+    "ordered everyone to follow her plan"
+   ],
+   "kind": "verb phrase",
+   "meaning": "bossy",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "trait",
+   "idm": "liked to call the shots",
+   "swap": {
+    "sentence": "Zara’s group had been asked to plan the class party together, and she {{was bossy}}.",
+    "plain": "was bossy",
+    "use": "ordered everyone to follow {his} plan",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Zara’s group had been asked to plan the class party together. She ___.",
+    "use": "ordered everyone to follow {his} plan"
+   },
+   "build": {
+    "sentence": "Zara|ordered|everyone|to follow her plan."
+   }
+  },
+  {
+   "id": "V6-08",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "arranged her pencils in a perfect row",
+   "forms": [
+    "arranged her pencils in a perfect row"
+   ],
+   "kind": "verb phrase",
+   "meaning": "tidy",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "trait",
+   "idm": "was as neat as a pin",
+   "swap": {
+    "sentence": "Aisyah sat at her desk before the first lesson began, and she {{was tidy}}.",
+    "plain": "was tidy",
+    "use": "arranged {his} pencils in a perfect row",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Aisyah sat at her desk before the first lesson began. She ___.",
+    "use": "arranged {his} pencils in a perfect row"
+   },
+   "build": {
+    "sentence": "Aisyah|arranged|her pencils|in a perfect row."
+   }
+  },
+  {
+   "id": "V6-09",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "waited calmly with his hands folded",
+   "forms": [
+    "waited calmly with his hands folded"
+   ],
+   "kind": "verb phrase",
+   "meaning": "patient",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "trait",
+   "idm": "had the patience of a saint",
+   "swap": {
+    "sentence": "The queue for the ice-cream stall had not moved for twenty minutes while Jun Hao stood in it, and he {{was patient}}.",
+    "plain": "was patient",
+    "use": "waited calmly with {his} hands folded",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "The queue for the ice-cream stall had not moved for twenty minutes while Jun Hao stood in it. He ___.",
+    "use": "waited calmly with {his} hands folded"
+   },
+   "build": {
+    "sentence": "Jun Hao|waited|calmly|with his hands folded."
+   }
+  },
+  {
+   "id": "V6-10",
+   "zone": "show",
+   "level": 28,
+   "group": "Small Details",
+   "headword": "carried the purse straight to the teacher",
+   "forms": [
+    "carried the purse straight to the teacher"
+   ],
+   "kind": "verb phrase",
+   "meaning": "honest",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "trait",
+   "idm": "was as honest as the day is long",
+   "swap": {
+    "sentence": "Nora found a purse full of money on the playground, and she {{was honest}}.",
+    "plain": "was honest",
+    "use": "carried the purse straight to the teacher",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Nora found a purse full of money on the playground. She ___.",
+    "use": "carried the purse straight to the teacher"
+   },
+   "build": {
+    "sentence": "Nora|carried|the purse|straight to the teacher."
+   }
+  },
+  {
+   "id": "J1-01",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "hid behind the door",
+   "forms": [
+    "hid behind the door"
+   ],
+   "kind": "verb phrase",
+   "meaning": "scared",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "fearful",
+   "swap": {
+    "sentence": "A big dog barked at Mei, and she {{was scared}}.",
+    "plain": "was scared",
+    "use": "hid behind the door",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A big dog barked at Mei. She ___.",
+    "use": "hid behind the door"
+   },
+   "build": {
+    "sentence": "Mei|hid|behind|the door."
+   }
+  },
+  {
+   "id": "J1-02",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "clapped his hands and smiled",
+   "forms": [
+    "clapped his hands and smiled"
+   ],
+   "kind": "verb phrase",
+   "meaning": "happy",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "happy",
+   "swap": {
+    "sentence": "Kai got a new toy, and he {{was happy}}.",
+    "plain": "was happy",
+    "use": "clapped {his} hands and smiled",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Kai got a new toy. He ___.",
+    "use": "clapped {his} hands and smiled"
+   },
+   "build": {
+    "sentence": "Kai|clapped|his hands|and smiled."
+   }
+  },
+  {
+   "id": "J1-03",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "stamped her feet and shouted",
+   "forms": [
+    "stamped her feet and shouted"
+   ],
+   "kind": "verb phrase",
+   "meaning": "angry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "angry",
+   "swap": {
+    "sentence": "Priya’s brother broke her toy, and she {{was angry}}.",
+    "plain": "was angry",
+    "use": "stamped {his} feet and shouted",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Priya’s brother broke her toy. She ___.",
+    "use": "stamped {his} feet and shouted"
+   },
+   "build": {
+    "sentence": "Priya|stamped|her feet|and shouted."
+   }
+  },
+  {
+   "id": "J1-04",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "hung his head and sighed",
+   "forms": [
+    "hung his head and sighed"
+   ],
+   "kind": "verb phrase",
+   "meaning": "sad",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "low",
+   "swap": {
+    "sentence": "Ravi’s friend moved away, and he {{was sad}}.",
+    "plain": "was sad",
+    "use": "hung {his} head and sighed",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ravi’s friend moved away. He ___.",
+    "use": "hung {his} head and sighed"
+   },
+   "build": {
+    "sentence": "Ravi|hung|his head|and sighed."
+   }
+  },
+  {
+   "id": "J1-05",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "yawned and rubbed her eyes",
+   "forms": [
+    "yawned and rubbed her eyes"
+   ],
+   "kind": "verb phrase",
+   "meaning": "tired",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "sleepy",
+   "swap": {
+    "sentence": "Aisyah had played all day, and she {{was tired}}.",
+    "plain": "was tired",
+    "use": "yawned and rubbed {his} eyes",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Aisyah had played all day. She ___.",
+    "use": "yawned and rubbed {his} eyes"
+   },
+   "build": {
+    "sentence": "Aisyah|yawned|and rubbed|her eyes."
+   }
+  },
+  {
+   "id": "J1-06",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "gasped and opened her mouth",
+   "forms": [
+    "gasped and opened her mouth"
+   ],
+   "kind": "verb phrase",
+   "meaning": "surprised",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "surprised",
+   "swap": {
+    "sentence": "Zara opened the door and found a puppy, and she {{was surprised}}.",
+    "plain": "was surprised",
+    "use": "gasped and opened {his} mouth",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Zara opened the door and found a puppy. She ___.",
+    "use": "gasped and opened {his} mouth"
+   },
+   "build": {
+    "sentence": "Zara|gasped|and opened|her mouth."
+   }
+  },
+  {
+   "id": "J1-07",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "shivered and rubbed his arms",
+   "forms": [
+    "shivered and rubbed his arms"
+   ],
+   "kind": "verb phrase",
+   "meaning": "cold",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "cold",
+   "swap": {
+    "sentence": "Farid had no coat in the icy wind, and he {{was cold}}.",
+    "plain": "was cold",
+    "use": "shivered and rubbed {his} arms",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Farid had no coat in the icy wind. He ___.",
+    "use": "shivered and rubbed {his} arms"
+   },
+   "build": {
+    "sentence": "Farid|shivered|and rubbed|his arms."
+   }
+  },
+  {
+   "id": "J1-08",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "patted his tummy and licked his lips",
+   "forms": [
+    "patted his tummy and licked his lips"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hungry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "hungry",
+   "swap": {
+    "sentence": "Ben had not eaten all morning, and he {{was hungry}}.",
+    "plain": "was hungry",
+    "use": "patted {his} tummy and licked {his} lips",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ben had not eaten all morning. He ___.",
+    "use": "patted {his} tummy and licked {his} lips"
+   },
+   "build": {
+    "sentence": "Ben|patted|his tummy|and licked his lips."
+   }
+  },
+  {
+   "id": "J1-09",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "fanned her face with her hand",
+   "forms": [
+    "fanned her face with her hand"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hot",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "hot",
+   "swap": {
+    "sentence": "Su Lin ran around in the noon sun, and she {{was hot}}.",
+    "plain": "was hot",
+    "use": "fanned {his} face with {his} hand",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Su Lin ran around in the noon sun. She ___.",
+    "use": "fanned {his} face with {his} hand"
+   },
+   "build": {
+    "sentence": "Su Lin|fanned|her face|with her hand."
+   }
+  },
+  {
+   "id": "J1-10",
+   "zone": "showjr",
+   "level": 29,
+   "group": "My Body",
+   "headword": "tilted his head and leaned in",
+   "forms": [
+    "tilted his head and leaned in"
+   ],
+   "kind": "verb phrase",
+   "meaning": "curious",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "curious",
+   "swap": {
+    "sentence": "Jun Hao saw a box on the desk, and he {{was curious}}.",
+    "plain": "was curious",
+    "use": "tilted {his} head and leaned in",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Jun Hao saw a box on the desk. He ___.",
+    "use": "tilted {his} head and leaned in"
+   },
+   "build": {
+    "sentence": "Jun Hao|tilted|his head|and leaned in."
+   }
+  },
+  {
+   "id": "J2-01",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "ran to his mum",
+   "forms": [
+    "ran to his mum"
+   ],
+   "kind": "verb phrase",
+   "meaning": "scared",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "fearful",
+   "swap": {
+    "sentence": "Ravi heard a loud noise in the dark, and he {{was scared}}.",
+    "plain": "was scared",
+    "use": "ran to {his} mum",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ravi heard a loud noise in the dark. He ___.",
+    "use": "ran to {his} mum"
+   },
+   "build": {
+    "sentence": "Ravi|ran|to|his mum."
+   }
+  },
+  {
+   "id": "J2-02",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "jumped up and cheered",
+   "forms": [
+    "jumped up and cheered"
+   ],
+   "kind": "verb phrase",
+   "meaning": "happy",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "happy",
+   "swap": {
+    "sentence": "Hui Min won the race, and she {{was happy}}.",
+    "plain": "was happy",
+    "use": "jumped up and cheered",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Hui Min won the race. She ___.",
+    "use": "jumped up and cheered"
+   },
+   "build": {
+    "sentence": "Hui Min|jumped|up|and cheered."
+   }
+  },
+  {
+   "id": "J2-03",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "grabbed the book back",
+   "forms": [
+    "grabbed the book back"
+   ],
+   "kind": "verb phrase",
+   "meaning": "angry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "angry",
+   "swap": {
+    "sentence": "Ben’s sister took his book, and he {{was angry}}.",
+    "plain": "was angry",
+    "use": "grabbed the book back",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ben’s sister took his book. He ___.",
+    "use": "grabbed the book back"
+   },
+   "build": {
+    "sentence": "Ben|grabbed|the book|back."
+   }
+  },
+  {
+   "id": "J2-04",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "hugged her pillow and cried",
+   "forms": [
+    "hugged her pillow and cried"
+   ],
+   "kind": "verb phrase",
+   "meaning": "sad",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "low",
+   "swap": {
+    "sentence": "Ella lost her best toy, and she {{was sad}}.",
+    "plain": "was sad",
+    "use": "hugged {his} pillow and cried",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ella lost her best toy. She ___.",
+    "use": "hugged {his} pillow and cried"
+   },
+   "build": {
+    "sentence": "Ella|hugged|her pillow|and cried."
+   }
+  },
+  {
+   "id": "J2-05",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "dropped onto the sofa",
+   "forms": [
+    "dropped onto the sofa"
+   ],
+   "kind": "verb phrase",
+   "meaning": "tired",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "sleepy",
+   "swap": {
+    "sentence": "Daniel walked a long way home, and he {{was tired}}.",
+    "plain": "was tired",
+    "use": "dropped onto the sofa",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Daniel walked a long way home. He ___.",
+    "use": "dropped onto the sofa"
+   },
+   "build": {
+    "sentence": "Daniel|dropped|onto|the sofa."
+   }
+  },
+  {
+   "id": "J2-06",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "dropped her bag and gasped",
+   "forms": [
+    "dropped her bag and gasped"
+   ],
+   "kind": "verb phrase",
+   "meaning": "surprised",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "surprised",
+   "swap": {
+    "sentence": "A puppy jumped out of Alya’s bag, and she {{was surprised}}.",
+    "plain": "was surprised",
+    "use": "dropped {his} bag and gasped",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A puppy jumped out of Alya’s bag. She ___.",
+    "use": "dropped {his} bag and gasped"
+   },
+   "build": {
+    "sentence": "Alya|dropped|her bag|and gasped."
+   }
+  },
+  {
+   "id": "J2-07",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "pulled his coat tight",
+   "forms": [
+    "pulled his coat tight"
+   ],
+   "kind": "verb phrase",
+   "meaning": "cold",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "cold",
+   "swap": {
+    "sentence": "Raj stood outside on a freezing day, and he {{was cold}}.",
+    "plain": "was cold",
+    "use": "pulled {his} coat tight",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Raj stood outside on a freezing day. He ___.",
+    "use": "pulled {his} coat tight"
+   },
+   "build": {
+    "sentence": "Raj|pulled|his coat|tight."
+   }
+  },
+  {
+   "id": "J2-08",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "gobbled her snack in a flash",
+   "forms": [
+    "gobbled her snack in a flash"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hungry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "hungry",
+   "swap": {
+    "sentence": "Nora had missed breakfast and lunch, and she {{was hungry}}.",
+    "plain": "was hungry",
+    "use": "gobbled {his} snack in a flash",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Nora had missed breakfast and lunch. She ___.",
+    "use": "gobbled {his} snack in a flash"
+   },
+   "build": {
+    "sentence": "Nora|gobbled|her snack|in a flash."
+   }
+  },
+  {
+   "id": "J2-09",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "took off his jumper",
+   "forms": [
+    "took off his jumper"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hot",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "hot",
+   "swap": {
+    "sentence": "Kai played in the noon sun, and he {{was hot}}.",
+    "plain": "was hot",
+    "use": "took off {his} jumper",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Kai played in the noon sun. He ___.",
+    "use": "took off {his} jumper"
+   },
+   "build": {
+    "sentence": "Kai|took|off|his jumper."
+   }
+  },
+  {
+   "id": "J2-10",
+   "zone": "showjr",
+   "level": 30,
+   "group": "What I Do",
+   "headword": "opened the lid to look inside",
+   "forms": [
+    "opened the lid to look inside"
+   ],
+   "kind": "verb phrase",
+   "meaning": "curious",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "curious",
+   "swap": {
+    "sentence": "Zara saw a small box on the table, and she {{was curious}}.",
+    "plain": "was curious",
+    "use": "opened the lid to look inside",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Zara saw a small box on the table. She ___.",
+    "use": "opened the lid to look inside"
+   },
+   "build": {
+    "sentence": "Zara|opened|the lid|to look inside."
+   }
+  },
+  {
+   "id": "J3-01",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "heard a loud bang",
+   "forms": [
+    "heard a loud bang"
+   ],
+   "kind": "verb phrase",
+   "meaning": "scared",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "fearful",
+   "sense": "hear",
+   "swap": {
+    "sentence": "Mei was in bed in the dark, and she {{was scared}}.",
+    "plain": "was scared",
+    "use": "heard a loud bang",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Mei was in bed in the dark. She ___.",
+    "use": "heard a loud bang"
+   },
+   "build": {
+    "sentence": "Mei|heard|a loud|bang."
+   }
+  },
+  {
+   "id": "J3-02",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "heard the crowd cheer",
+   "forms": [
+    "heard the crowd cheer"
+   ],
+   "kind": "verb phrase",
+   "meaning": "happy",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "happy",
+   "sense": "hear",
+   "swap": {
+    "sentence": "Kai’s team won the big game, and he {{was happy}}.",
+    "plain": "was happy",
+    "use": "heard the crowd cheer",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Kai’s team won the big game. He ___.",
+    "use": "heard the crowd cheer"
+   },
+   "build": {
+    "sentence": "Kai|heard|the crowd|cheer."
+   }
+  },
+  {
+   "id": "J3-03",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "felt her fists squeeze tight",
+   "forms": [
+    "felt her fists squeeze tight"
+   ],
+   "kind": "verb phrase",
+   "meaning": "angry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "angry",
+   "sense": "touch",
+   "swap": {
+    "sentence": "A friend told a lie about Priya, and she {{was angry}}.",
+    "plain": "was angry",
+    "use": "felt {his} fists squeeze tight",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A friend told a lie about Priya. She ___.",
+    "use": "felt {his} fists squeeze tight"
+   },
+   "build": {
+    "sentence": "Priya|felt|her fists|squeeze tight."
+   }
+  },
+  {
+   "id": "J3-04",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "watched the bus drive away",
+   "forms": [
+    "watched the bus drive away"
+   ],
+   "kind": "verb phrase",
+   "meaning": "sad",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "low",
+   "sense": "see",
+   "swap": {
+    "sentence": "Ella’s best friend waved goodbye from the bus, and she {{was sad}}.",
+    "plain": "was sad",
+    "use": "watched the bus drive away",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Ella’s best friend waved goodbye from the bus. She ___.",
+    "use": "watched the bus drive away"
+   },
+   "build": {
+    "sentence": "Ella|watched|the bus|drive away."
+   }
+  },
+  {
+   "id": "J3-05",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "felt his legs grow heavy",
+   "forms": [
+    "felt his legs grow heavy"
+   ],
+   "kind": "verb phrase",
+   "meaning": "tired",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "sleepy",
+   "sense": "touch",
+   "swap": {
+    "sentence": "Daniel played football for two hours, and he {{was tired}}.",
+    "plain": "was tired",
+    "use": "felt {his} legs grow heavy",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Daniel played football for two hours. He ___.",
+    "use": "felt {his} legs grow heavy"
+   },
+   "build": {
+    "sentence": "Daniel|felt|his legs|grow heavy."
+   }
+  },
+  {
+   "id": "J3-06",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "stared at the cake with wide eyes",
+   "forms": [
+    "stared at the cake with wide eyes"
+   ],
+   "kind": "verb phrase",
+   "meaning": "surprised",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "surprised",
+   "sense": "see",
+   "swap": {
+    "sentence": "Zara opened the door and found a party, and she {{was surprised}}.",
+    "plain": "was surprised",
+    "use": "stared at the cake with wide eyes",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Zara opened the door and found a party. She ___.",
+    "use": "stared at the cake with wide eyes"
+   },
+   "build": {
+    "sentence": "Zara|stared|at the cake|with wide eyes."
+   }
+  },
+  {
+   "id": "J3-07",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "felt the icy wind on his face",
+   "forms": [
+    "felt the icy wind on his face"
+   ],
+   "kind": "verb phrase",
+   "meaning": "cold",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "cold",
+   "sense": "touch",
+   "swap": {
+    "sentence": "Farid stood outside without a coat, and he {{was cold}}.",
+    "plain": "was cold",
+    "use": "felt the icy wind on {his} face",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Farid stood outside without a coat. He ___.",
+    "use": "felt the icy wind on {his} face"
+   },
+   "build": {
+    "sentence": "Farid|felt|the icy wind|on his face."
+   }
+  },
+  {
+   "id": "J3-08",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "sniffed the hot noodles with a smile",
+   "forms": [
+    "sniffed the hot noodles with a smile"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hungry",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "hungry",
+   "sense": "smell",
+   "swap": {
+    "sentence": "Chloe had not had breakfast, and she {{was hungry}}.",
+    "plain": "was hungry",
+    "use": "sniffed the hot noodles with a smile",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Chloe had not had breakfast. She ___.",
+    "use": "sniffed the hot noodles with a smile"
+   },
+   "build": {
+    "sentence": "Chloe|sniffed|the hot noodles|with a smile."
+   }
+  },
+  {
+   "id": "J3-09",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "felt sweat drip down her back",
+   "forms": [
+    "felt sweat drip down her back"
+   ],
+   "kind": "verb phrase",
+   "meaning": "hot",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "f",
+   "fam": "hot",
+   "sense": "touch",
+   "swap": {
+    "sentence": "Su Lin ran in the sun all day, and she {{was hot}}.",
+    "plain": "was hot",
+    "use": "felt sweat drip down {his} back",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "Su Lin ran in the sun all day. She ___.",
+    "use": "felt sweat drip down {his} back"
+   },
+   "build": {
+    "sentence": "Su Lin|felt|sweat|drip down her back."
+   }
+  },
+  {
+   "id": "J3-10",
+   "zone": "showjr",
+   "level": 31,
+   "group": "See and Hear",
+   "headword": "heard a tapping inside the box",
+   "forms": [
+    "heard a tapping inside the box"
+   ],
+   "kind": "verb phrase",
+   "meaning": "curious",
+   "source": {
+    "file": "authored"
+   },
+   "register": "writing",
+   "hold": false,
+   "g": "m",
+   "fam": "curious",
+   "sense": "hear",
+   "swap": {
+    "sentence": "A strange box sat near Jun Hao, and he {{was curious}}.",
+    "plain": "was curious",
+    "use": "heard a tapping inside the box",
+    "fitsGrammar": true
+   },
+   "scene": {
+    "text": "A strange box sat near Jun Hao. He ___.",
+    "use": "heard a tapping inside the box"
+   },
+   "build": {
+    "sentence": "Jun Hao|heard|a tapping|inside the box."
+   }
   }
  ],
  "stories": [
@@ -7513,6 +10543,105 @@
    ],
    "phraseId": "W6-01",
    "reason": "He runs home, sits down, then eats quickly."
+  },
+  {
+   "level": 23,
+   "id": "S23",
+   "sentences": [
+    "Mei was home alone on a quiet evening.",
+    "Then a loud bang came from the kitchen.",
+    "Finally, Mei clutched the light switch with a shaking hand."
+   ],
+   "phraseId": "V1-01",
+   "reason": "She is alone, hears a bang, then shows she is scared."
+  },
+  {
+   "level": 24,
+   "id": "S24",
+   "sentences": [
+    "Dev’s name was called out for the class spelling quiz.",
+    "Then he stood up in front of everyone.",
+    "Finally, Dev spoke in a tiny wobbly voice to the whole class."
+   ],
+   "phraseId": "V2-01",
+   "reason": "His name is called, he stands up, then his voice shows he is nervous."
+  },
+  {
+   "level": 25,
+   "id": "S25",
+   "sentences": [
+    "Ravi walked through the empty car park.",
+    "Then he heard heavy footsteps behind him.",
+    "Finally, Ravi ran down the lane without looking back."
+   ],
+   "phraseId": "V3-01",
+   "reason": "He walks, hears footsteps, then runs because he is scared."
+  },
+  {
+   "level": 26,
+   "id": "S26",
+   "sentences": [
+    "Mei lay in bed while the house was silent.",
+    "Soon something moved in the dark.",
+    "Finally, Mei heard the stairs creak outside her door."
+   ],
+   "phraseId": "V4-01",
+   "reason": "The house is quiet, something moves, then she hears the creak."
+  },
+  {
+   "level": 27,
+   "id": "S27",
+   "sentences": [
+    "Mei set off home through the foggy park.",
+    "Then the lamps went out one by one.",
+    "Finally, Mei hurried through the fog with her eyes on every shadow."
+   ],
+   "phraseId": "V5-01",
+   "reason": "She sets off, the lamps go out, then she hurries because she is scared."
+  },
+  {
+   "level": 28,
+   "id": "S28",
+   "sentences": [
+    "A big dog blocked the narrow path.",
+    "Then the other children backed away.",
+    "Finally, Hui Min stepped forward and held out her hand."
+   ],
+   "phraseId": "V6-01",
+   "reason": "The dog blocks the path, the others back away, then she steps up."
+  },
+  {
+   "level": 29,
+   "id": "S29",
+   "sentences": [
+    "Mei walked home from school.",
+    "Then a big dog barked at her.",
+    "Finally, Mei hid behind the door."
+   ],
+   "phraseId": "J1-01",
+   "reason": "Mei walks, a dog barks, then she hides."
+  },
+  {
+   "level": 30,
+   "id": "S30",
+   "sentences": [
+    "Hui Min ran in the school race.",
+    "Then she crossed the line first.",
+    "Finally, Hui Min jumped up and cheered."
+   ],
+   "phraseId": "J2-02",
+   "reason": "She runs, wins, then jumps up to cheer."
+  },
+  {
+   "level": 31,
+   "id": "S31",
+   "sentences": [
+    "Mei went to bed in the dark.",
+    "Soon the house was very quiet.",
+    "Finally, Mei heard a loud bang."
+   ],
+   "phraseId": "J3-01",
+   "reason": "She goes to bed, it gets quiet, then she hears a bang."
   }
  ],
  "less": [

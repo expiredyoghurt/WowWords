@@ -10,10 +10,18 @@
     match: ['Tap each pair.', 'match'],
     build: ['Tap the chunks in order.', 'build'],
     story: ['Tap the sentences in order.', 'story'],
-    less: ['Tap the extras. Keep one phrase.', 'less']
+    less: ['Tap the extras. Keep one phrase.', 'less'],
+    rungThree: ['Tell, idiom or show?', 'rung'],
+    rungTwo: ['Tell or show?', 'rung'],
+    senses: ['Which sense is it?', 'senses'],
+    showPlain: ['Tap the telling words.', 'swap'],
+    showPick: ['Pick the line that shows.', 'swap'],
+    showScene: ['Pick the line that shows.', 'scene']
   };
   function instructionFor(q, stage) {
-    if (q.kind === 'swap') return stage === 0 ? INSTRUCTIONS.swapPlain : INSTRUCTIONS.swapPick;
+    if (q.kind === 'swap') return q.shows ? (stage === 0 ? INSTRUCTIONS.showPlain : INSTRUCTIONS.showPick) : (stage === 0 ? INSTRUCTIONS.swapPlain : INSTRUCTIONS.swapPick);
+    if (q.kind === 'scene' && q.shows) return INSTRUCTIONS.showScene;
+    if (q.kind === 'rung') return q.labels.length === 3 ? INSTRUCTIONS.rungThree : INSTRUCTIONS.rungTwo;
     return INSTRUCTIONS[q.kind];
   }
 
@@ -182,8 +190,55 @@
     };
   }
 
+  /* Tell, idiom or show?: each sentence has its own row of label buttons. Tap one label for every sentence, then Check. */
+  function rung(q, hooks) {
+    var picks = q.rows.map(function () { return null; }), wrong = [], done = false, groups = [];
+    var box = h('div', { class: 'rungbox', role: 'group', 'aria-label': 'Sentences' });
+    /* The moment is written once on top; each row is only what the person does or is. */
+    var lead = /^([\s\S]*?), and (he|she) $/.exec(q.rows[0].before), ctx = lead ? lead[1] + '.' : '', pron = lead ? lead[2].charAt(0).toUpperCase() + lead[2].slice(1) + ' ' : '';
+    if (lead) box.appendChild(h('p', { class: 'rungctx' }, ctx));
+    q.rows.forEach(function (row, i) {
+      var btns = q.labels.map(function (lab) {
+        return h('button', { type: 'button', class: 'tile lab', 'data-label': lab, onclick: function () { if (done) return; picks[i] = picks[i] === lab ? null : lab; wrong = wrong.filter(function (w) { return w !== i; }); paint(); hooks.onChange(); } }, lab);
+      });
+      var line = h('p', { class: 'rungline' }, lead ? pron : row.before, h('mark', { class: 'ph' }, row.mid), row.after);
+      var card = h('div', { class: 'rungrow', 'data-i': i }, line, h('div', { class: 'tiles labels', role: 'group', 'aria-label': 'Label for sentence ' + (i + 1) }, btns));
+      groups.push({ card: card, btns: btns }); box.appendChild(card);
+    });
+    function paint() {
+      groups.forEach(function (g, i) {
+        g.card.classList.toggle('wrong', wrong.indexOf(i) >= 0);
+        g.btns.forEach(function (b) { var on = picks[i] === b.getAttribute('data-label'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      });
+    }
+    paint();
+    return {
+      el: h('div', { class: 'rungwrap' }, box),
+      response: function () { return picks.slice(); },
+      stage: function () { return 1; },
+      showRight: function () { done = true; picks = q.rows.map(function (r) { return r.label; }); wrong = []; paint(); groups.forEach(function (g) { g.card.classList.add('right'); g.btns.forEach(function (b) { b.disabled = true; }); }); },
+      showWrong: function (info) { wrong = info && info.wrong ? info.wrong.slice() : []; picks = picks.map(function (p, i) { return wrong.indexOf(i) >= 0 ? null : p; }); paint(); }
+    };
+  }
+
+  /* Which sense? A show sentence with the detail picked out, and three sense words. */
+  function senses(q, hooks) {
+    var chosen = null, done = false;
+    var tiles = phraseTiles(q, function (i) { if (done) return; chosen = i; paint(); hooks.onChange(); });
+    var line = h('p', { class: 'sentence' }, q.before, h('mark', { class: 'ph' }, q.detail), q.after);
+    function paint() { tiles.btns.forEach(function (b, i) { b.classList.toggle('on', i === chosen); b.setAttribute('aria-pressed', i === chosen ? 'true' : 'false'); }); }
+    paint();
+    return {
+      el: h('div', { class: 'senses' }, line, tiles.el),
+      response: function () { return chosen; },
+      stage: function () { return 1; },
+      showRight: function () { done = true; chosen = q.right; paint(); tiles.btns.forEach(function (b, i) { b.disabled = true; b.classList.toggle('right', i === q.right); }); },
+      showWrong: function () { var b = tiles.btns[chosen]; b.classList.add('wrong'); b.disabled = true; chosen = null; paint(); }
+    };
+  }
+
   function mount(q, hooks) {
-    return { swap: swap, scene: scene, build: sequence, story: sequence, match: match, less: less }[q.kind](q, hooks);
+    return { swap: swap, scene: scene, build: sequence, story: sequence, match: match, less: less, rung: rung, senses: senses }[q.kind](q, hooks);
   }
 
   D.act = { mount: mount, instructionFor: instructionFor, INSTRUCTIONS: INSTRUCTIONS };

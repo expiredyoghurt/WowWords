@@ -1,0 +1,160 @@
+{
+ "group": "Setting and Weather",
+ "items": [
+  {
+   "hw": "hurried through the fog with her eyes on every shadow",
+   "forms": [
+    "hurried through the fog with her eyes on every shadow"
+   ],
+   "kind": "verb phrase",
+   "m": "scared",
+   "use": "hurried through the fog with {his} eyes on every shadow",
+   "g": "f",
+   "sw": "Mei walked home alone after dark through a silent foggy park, and she {{was scared}}.",
+   "sc": "Mei walked home alone after dark through a silent foggy park. She ___.",
+   "b": "Mei|hurried|through the fog|with her eyes on every shadow.",
+   "fam": "fearful",
+   "idm": "was shaking in {his} shoes"
+  },
+  {
+   "hw": "traced the raindrops down the window glass",
+   "forms": [
+    "traced the raindrops down the window glass"
+   ],
+   "kind": "verb phrase",
+   "m": "sad",
+   "use": "traced the raindrops down the window glass",
+   "g": "m",
+   "sw": "It rained on the last day of the holiday with Kai’s cousins, and he {{was sad}}.",
+   "sc": "It rained on the last day of the holiday with Kai’s cousins. He ___.",
+   "b": "Kai|traced|the raindrops|down the window glass.",
+   "fam": "low",
+   "idm": "was feeling blue"
+  },
+  {
+   "hw": "glared at the black clouds with her lips pressed tight",
+   "forms": [
+    "glared at the black clouds with her lips pressed tight"
+   ],
+   "kind": "verb phrase",
+   "m": "angry",
+   "use": "glared at the black clouds with {his} lips pressed tight",
+   "g": "f",
+   "sw": "Sudden rain ruined Zara’s picnic after she had spent all morning making sandwiches, and she {{was angry}}.",
+   "sc": "Sudden rain ruined Zara’s picnic after she had spent all morning making sandwiches. She ___.",
+   "b": "Zara|glared|at the black clouds|with her lips pressed tight.",
+   "fam": "angry",
+   "idm": "was fit to be tied"
+  },
+  {
+   "hw": "skipped across the warm sand with his arms flung wide",
+   "forms": [
+    "skipped across the warm sand with his arms flung wide"
+   ],
+   "kind": "verb phrase",
+   "m": "happy",
+   "use": "skipped across the warm sand with {his} arms flung wide",
+   "g": "m",
+   "sw": "The sun came out and the beach sparkled when Ravi arrived on the first day of the holidays, and he {{was happy}}.",
+   "sc": "The sun came out and the beach sparkled when Ravi arrived on the first day of the holidays. He ___.",
+   "b": "Ravi|skipped|across the warm sand|with his arms flung wide.",
+   "fam": "happy",
+   "idm": "was on cloud nine"
+  },
+  {
+   "hw": "drummed his fingers on the windowsill",
+   "forms": [
+    "drummed his fingers on the windowsill"
+   ],
+   "kind": "verb phrase",
+   "m": "bored",
+   "use": "drummed {his} fingers on the windowsill",
+   "g": "m",
+   "sw": "It rained all afternoon and Daniel had already read every book in the house, and he {{was bored}}.",
+   "sc": "It rained all afternoon and Daniel had already read every book in the house. He ___.",
+   "b": "Daniel|drummed|his fingers|on the windowsill.",
+   "fam": "sleepy",
+   "idm": "was climbing the walls"
+  },
+  {
+   "hw": "pointed at the sky with her mouth wide open",
+   "forms": [
+    "pointed at the sky with her mouth wide open"
+   ],
+   "kind": "verb phrase",
+   "m": "amazed",
+   "use": "pointed at the sky with {his} mouth wide open",
+   "g": "f",
+   "sw": "Alya looked out of the window and found a rainbow across the whole sky, and she {{was amazed}}.",
+   "sc": "Alya looked out of the window and found a rainbow across the whole sky. She ___.",
+   "b": "Alya|pointed|at the sky|with her mouth wide open.",
+   "fam": "surprised",
+   "idm": "was lost for words"
+  },
+  {
+   "hw": "huddled in his blanket with his nose turning pink",
+   "forms": [
+    "huddled in his blanket with his nose turning pink"
+   ],
+   "kind": "verb phrase",
+   "m": "cold",
+   "use": "huddled in {his} blanket with {his} nose turning pink",
+   "g": "m",
+   "sw": "An icy wind howled across the mountain camp where Jun Hao stood waiting, and he {{was cold}}.",
+   "sc": "An icy wind howled across the mountain camp where Jun Hao stood waiting. He ___.",
+   "b": "Jun Hao|huddled|in his blanket|with his nose turning pink.",
+   "fam": "cold"
+  },
+  {
+   "hw": "gazed at the sizzling grill as her stomach growled",
+   "forms": [
+    "gazed at the sizzling grill as her stomach growled"
+   ],
+   "kind": "verb phrase",
+   "m": "hungry",
+   "use": "gazed at the sizzling grill as {his} stomach growled",
+   "g": "f",
+   "sw": "Thick smoke from the night market grill smelled of sizzling chicken as Priya walked past, and she {{was hungry}}.",
+   "sc": "Thick smoke from the night market grill smelled of sizzling chicken as Priya walked past. She ___.",
+   "b": "Priya|gazed|at the sizzling grill|as her stomach growled.",
+   "fam": "hungry"
+  },
+  {
+   "hw": "edged closer to peer through the gate",
+   "forms": [
+    "edged closer to peer through the gate"
+   ],
+   "kind": "verb phrase",
+   "m": "curious",
+   "use": "edged closer to peer through the gate",
+   "g": "m",
+   "sw": "A thick mist hid the old house at the end of Raj’s street, and he {{was curious}}.",
+   "sc": "A thick mist hid the old house at the end of Raj’s street. He ___.",
+   "b": "Raj|edged|closer|to peer through the gate.",
+   "fam": "curious"
+  },
+  {
+   "hw": "flapped a notebook in front of her red face",
+   "forms": [
+    "flapped a notebook in front of her red face"
+   ],
+   "kind": "verb phrase",
+   "m": "hot",
+   "use": "flapped a notebook in front of {his} red face",
+   "g": "f",
+   "sw": "The sun was blazing, the playground had no shade and Ella had no water, and she {{was hot}}.",
+   "sc": "The sun was blazing, the playground had no shade and Ella had no water. She ___.",
+   "b": "Ella|flapped|a notebook|in front of her red face.",
+   "fam": "hot"
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Mei set off home through the foggy park.",
+   "Then the lamps went out one by one.",
+   "Finally, Mei hurried through the fog with her eyes on every shadow."
+  ],
+  "phrase": 1,
+  "reason": "She sets off, the lamps go out, then she hurries because she is scared."
+ }
+}

@@ -283,3 +283,54 @@ body.junior .stone { transform: scale(1.1); }
 .rosette-big { width: 96px; height: 112px; }
 .badge-chip { display: inline-block; width: 40px; height: 46px; align-self: center; }
 body.junior .btn.zone { font-size: 1.05em; padding-left: 8px; padding-right: 8px; }
+
+/* Tell, idiom or show?: each sentence with its own row of labels. Which sense?: a sentence with the detail picked out. */
+.rungwrap { display: flex; flex-direction: column; }
+.rungbox { display: flex; flex-direction: column; gap: 14px; }
+.rungrow { background: #fff; border: 3px solid var(--ink); border-radius: 16px; padding: 10px 12px; }
+.rungrow.wrong { border-color: var(--bad, #d6453d); }
+.rungrow.right { background: var(--mint); }
+.rungline { margin: 0 0 8px; font-size: 22px; line-height: 1.5; }
+.rungline mark.ph, .senses mark.ph { background: var(--sun); color: var(--ink); font-weight: 700; padding: 0 4px; border-radius: 6px; }
+.tiles.labels { display: flex; flex-direction: row; flex-wrap: nowrap; gap: 12px; justify-content: center; }
+.tile.lab { width: auto; flex: 1 1 0; min-width: 0; font-size: 22px; padding: 10px 6px; min-height: 56px; }
+.senses .sentence { font-size: 28px; }
+.ladder { text-align: left; margin: 8px 0 0; }
+.ladder p.rung { margin: 6px 0; font-size: 22px; }
+body.junior .rungline { font-size: 26px; }
+@media (max-width: 560px) { .btn.zone { flex-basis: 40%; } }
+.rungctx { margin: 0 0 4px; font-size: 24px; line-height: 1.5; text-align: center; }
+
+/* v0.8: icon zone picker, Continue, the book friend, Check always in reach */
+.zones { display: grid; grid-template-columns: repeat(auto-fit, minmax(104px, 1fr)); gap: 12px; }
+.btn.zone { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 72px; padding: 8px 6px; flex-basis: auto; }
+.btn.zone .zicon { display: block; width: 32px; height: 32px; }
+.btn.zone .zicon svg { width: 100%; height: 100%; display: block; }
+.go-on { font-size: 26px; }
+.pet-btn { padding: 4px; overflow: hidden; }
+.pet-btn svg { width: 100%; height: 100%; display: block; }
+.pet-wrap { display: flex; justify-content: center; }
+.pet-wrap.big svg { width: min(52vw, 240px); height: auto; }
+.pet-wrap.small svg { width: 96px; height: auto; }
+.pet.still * { animation: none !important; }
+.pet-stage { font-weight: 700; font-size: 28px; }
+.petnews { background: var(--hl); border-radius: 20px; padding: 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.swatches { display: flex; gap: 16px; justify-content: center; }
+.swatch { width: 56px; height: 56px; border-radius: 50%; border: 4px solid var(--ink); cursor: pointer; }
+.swatch.on { box-shadow: 0 0 0 4px var(--sun), 0 0 0 7px var(--ink); }
+.swatch.sw0 { background: #4AA3FF; } .swatch.sw1 { background: #5FCB94; } .swatch.sw2 { background: #FF8FB1; } .swatch.sw3 { background: #FFB347; }
+.wardrobe { display: grid; grid-template-columns: repeat(auto-fit, minmax(104px, 1fr)); gap: 12px; }
+.btn.acc { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 6px; min-height: 96px; }
+.btn.acc svg { width: 40px; height: 40px; display: block; }
+.btn.acc.on { background: var(--sun); }
+.btn.acc.locked { opacity: .75; }
+.acc-name { font-size: 22px; line-height: 1.2; }
+.acc-need { font-size: 22px; line-height: 1.2; color: var(--grey-ink); }
+/* The bar with Check/Next stays on screen when the question is long. */
+/* Tall enough: the question scrolls inside its own area and Check/Next stays put. A short landscape screen scrolls the whole page as before. */
+@media (min-height: 520px) {
+  .screen.round { height: 100vh; height: 100dvh; min-height: 0; }
+  .screen.round .card { min-height: 0; overflow: hidden; }
+  .screen.round .task { flex: 1 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 2px; }
+  .screen.round .foot { flex: 0 0 auto; }
+}

@@ -72,12 +72,12 @@ export async function postRound(request, env, p) {
   const rid = clip(b.rid, 64);
   if (!/^[A-Za-z0-9-]{8,64}$/.test(rid)) throw new HttpError(400, 'Bad round.');
   const mode = b.mode === 'practise' ? 'practise' : 'level';
-  const level = mode === 'level' ? Math.max(1, Math.min(22, int(b.level, 1))) : 0;
+  const level = mode === 'level' ? Math.max(1, Math.min(31, int(b.level, 1))) : 0;
   const stars = mode === 'level' ? Math.max(1, Math.min(3, int(b.stars, 1))) : 0;
-  const KINDS = ['swap', 'match', 'scene', 'build', 'story', 'less'];
+  const KINDS = ['swap', 'match', 'scene', 'build', 'story', 'less', 'rung', 'senses'];
   const results = (Array.isArray(b.results) ? b.results : []).slice(0, 24)
     .map((r) => ({ id: clip(r && r.id, 12), level: int(r && r.level, 0), first: !!(r && r.first), revealed: !!(r && r.revealed), kind: KINDS.includes(r && r.kind) ? r.kind : 'swap' }))
-    .filter((r) => /^([FI][1-8]|W[1-6])-\d{2}$/.test(r.id) && r.level >= 1 && r.level <= 22);
+    .filter((r) => /^([FI][1-8]|W[1-6]|V[1-6]|J[1-3])-\d{2}$/.test(r.id) && r.level >= 1 && r.level <= 31);
   const now = Date.now();
   const first = results.filter((r) => r.first).length; // phrases got right first time
   const made = await env.DB

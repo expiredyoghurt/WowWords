@@ -1,12 +1,14 @@
-# Wow Words: content review (Feelings and Idioms and Words, 220 items)
+# Wow Words: content review (Feelings and Idioms and Words and Show It and Show Me, 310 items)
 
 Read this before any child sees the game. Anything marked **CHECK** is my doubt, not a fault the checker found.
 
-- 220 items in 22 levels. 14 are tagged **chatty** (bummed out, go ballistic, hissy fit, blow your top, the heebie-jeebies, buzz, pumped, eager beaver, pain in the neck, hit the sack, pipe down, wet blanket, make yourself scarce, pig out). They appear only inside dialogue and never as a wrong-answer tile.
+- 310 items in 31 levels. 14 are tagged **chatty** (bummed out, go ballistic, hissy fit, blow your top, the heebie-jeebies, buzz, pumped, eager beaver, pain in the neck, hit the sack, pipe down, wet blanket, make yourself scarce, pig out). They appear only inside dialogue and never as a wrong-answer tile.
 - 32 Less is more paragraphs (two a level). Judge one thing in each: does the bold phrase clearly fit the event, and do the struck-through ones sound over-the-top for an ordinary moment? The checker enforces the shape, not that judgement.
 - 46 items are single words (for example crestfallen, flabbergasted).
 - Every meaning and sentence is my own wording. The checker fails any 6-word run that appears in the PDFs (the phrase itself is excluded).
 - **Words zone (P2/P3):** I wrote these 60 words for this game. There is no source list behind them, so nothing checks them except the shape rules. Read them with a P2/P3 teacher’s eye: is each word right for the age, and is each plain wording something a child of that age would say?
+- **Show It (P4 to P6) and Show Me (P2/P3):** 90 details written for this game, with no source list. Each shows a feeling or a trait instead of telling it, in the sites you named: body language, face and voice, action, the five senses, setting and weather, small character details. Judge three things: (1) does the detail clearly show the feeling in its sentence, (2) could a child fairly think a wrong tile also fits (the game only offers wrong tiles from other feeling families, but body details overlap in life), (3) are the idioms in the Tell, idiom or show? rung real and right for the feeling. The checker enforces shape, not these.
+- **Show zones: the Tell / Idiom / Show ladder.** In Show It the idiom line is a stock phrase (for example “had her heart in her mouth”). Pupils meet it as the middle rung between telling the feeling and showing it. It is practice in noticing the three tools, not a rule that idioms are bad. Show Me has Tell and Show only.
 - **Idioms zone:** the idiom list was not among the extracted PDF text, so the checker verified those 80 headwords only against content/vocab_headwords.json, not against the original document. Re-attach the idiom guide if you want that verified.
 - Checker output on blocked words (these live in the phrases themselves):
   - F3-03: headword "burst a blood vessel" contains "blood" (a word on the blocked list). CHECK
@@ -1021,4 +1023,494 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Scene: Nora looked everywhere for her pencil. She **spotted** it under the desk.
   - Build: Nora / spotted / from / the door.
 - **Story order:** Daniel ran home after football. Then he sat down at the table. Finally, Daniel gobbled his lunch. (why: He runs home, sits down, then eats quickly.)
+
+# Zone: Show It
+
+## Show It level 1: Body Language
+
+- **clutched the light switch with a shaking hand** · *verb phrase* · shows someone who is “scared”
+  - Swap: A loud bang came from the empty kitchen while Mei was home alone, and she [was scared → clutched the light switch with a shaking hand].
+  - Scene: A loud bang came from the empty kitchen while Mei was home alone. She **clutched the light switch with a shaking hand**.
+  - Build: Mei / clutched / the light switch / with a shaking hand. CHECK: a shaking hand could also be cold. The wrong tiles never include a cold item, so a pupil is not asked to choose between them.
+  - Ladder: Tell “was scared” · Idiom “had her heart in her mouth” · Show “clutched the light switch with a shaking hand” · family: fearful
+- **slumped into the chair with drooping shoulders** · *verb phrase* · shows someone who is “sad”
+  - Swap: Kai’s best friend had moved to another country on Saturday, and he [was sad → slumped into the chair with drooping shoulders].
+  - Scene: Kai’s best friend had moved to another country on Saturday. He **slumped into the chair with drooping shoulders**.
+  - Build: Kai / slumped / into the chair / with drooping shoulders.
+  - Ladder: Tell “was sad” · Idiom “was down in the dumps” · Show “slumped into the chair with drooping shoulders” · family: low
+- **stamped across the room with clenched fists** · *verb phrase* · shows someone who is “angry”
+  - Swap: Priya’s brother ripped her drawing in half on purpose, and she [was angry → stamped across the room with clenched fists].
+  - Scene: Priya’s brother ripped her drawing in half on purpose. She **stamped across the room with clenched fists**.
+  - Build: Priya / stamped / across the room / with clenched fists.
+  - Ladder: Tell “was angry” · Idiom “saw red” · Show “stamped across the room with clenched fists” · family: angry
+- **bounced on the spot all through lunch** · *verb phrase* · shows someone who is “excited”
+  - Swap: Ravi’s class was going to the zoo the very next morning, and he [was excited → bounced on the spot all through lunch].
+  - Scene: Ravi’s class was going to the zoo the very next morning. He **bounced on the spot all through lunch**.
+  - Build: Ravi / bounced / on the spot / all through lunch.
+  - Ladder: Tell “was excited” · Idiom “was bouncing off the walls” · Show “bounced on the spot all through lunch” · family: happy
+- **leaned against the wall with drooping eyelids** · *verb phrase* · shows someone who is “tired”
+  - Swap: Aisyah had stayed up until midnight finishing her project, and she [was tired → leaned against the wall with drooping eyelids].
+  - Scene: Aisyah had stayed up until midnight finishing her project. She **leaned against the wall with drooping eyelids**.
+  - Build: Aisyah / leaned / against the wall / with drooping eyelids.
+  - Ladder: Tell “was tired” · Idiom “was running on empty” · Show “leaned against the wall with drooping eyelids” · family: sleepy
+- **gasped with both hands over her mouth** · *verb phrase* · shows someone who is “surprised”
+  - Swap: A cake with candles suddenly appeared when Hui Min opened the classroom door, and she [was surprised → gasped with both hands over her mouth].
+  - Scene: A cake with candles suddenly appeared when Hui Min opened the classroom door. She **gasped with both hands over her mouth**.
+  - Build: Hui Min / gasped / with both hands / over her mouth. CHECK: surprise and fear can look alike (hands over the mouth, a gasp). The context is a party, but read it against the fear items.
+  - Ladder: Tell “was surprised” · Idiom “was taken aback” · Show “gasped with both hands over her mouth” · family: surprised
+- **blew on his fingers and stamped his feet** · *verb phrase* · shows someone who is “cold”
+  - Swap: Farid waited at the bus stop in pouring rain without a jacket, and he [was cold → blew on his fingers and stamped his feet].
+  - Scene: Farid waited at the bus stop in pouring rain without a jacket. He **blew on his fingers and stamped his feet**.
+  - Build: Farid / blew / on his fingers / and stamped his feet.
+  - Ladder: Tell “was cold” · Idiom “was chilled to the bone” · Show “blew on his fingers and stamped his feet” · family: cold
+- **pressed a hand against her rumbling stomach** · *verb phrase* · shows someone who is “hungry”
+  - Swap: Zara had skipped breakfast and lunch was still an hour away, and she [was hungry → pressed a hand against her rumbling stomach].
+  - Scene: Zara had skipped breakfast and lunch was still an hour away. She **pressed a hand against her rumbling stomach**.
+  - Build: Zara / pressed / a hand / against her rumbling stomach.
+  - Ladder: Tell “was hungry” · Idiom “could eat a horse” · Show “pressed a hand against her rumbling stomach” · family: hungry
+- **leaned closer with his head tilted** · *verb phrase* · shows someone who is “curious”
+  - Swap: Jun Hao spotted a mysterious box under the teacher’s desk, and he [was curious → leaned closer with his head tilted].
+  - Scene: Jun Hao spotted a mysterious box under the teacher’s desk. He **leaned closer with his head tilted**.
+  - Build: Jun Hao / leaned / closer / with his head tilted.
+  - Ladder: Tell “was curious” · Idiom “was itching to find out” · Show “leaned closer with his head tilted” · family: curious
+- **fanned her face with a floppy hat** · *verb phrase* · shows someone who is “hot”
+  - Swap: Su Lin had played football under the midday sun for an hour, and she [was hot → fanned her face with a floppy hat].
+  - Scene: Su Lin had played football under the midday sun for an hour. She **fanned her face with a floppy hat**.
+  - Build: Su Lin / fanned / her face / with a floppy hat.
+  - Ladder: Tell “was hot” · Idiom “was sweating buckets” · Show “fanned her face with a floppy hat” · family: hot
+- **Story order:** Mei was home alone on a quiet evening. Then a loud bang came from the kitchen. Finally, Mei clutched the light switch with a shaking hand. (why: She is alone, hears a bang, then shows she is scared.)
+
+## Show It level 2: Face and Voice
+
+- **spoke in a tiny wobbly voice to the whole class** · *verb phrase* · shows someone who is “nervous”
+  - Swap: Dev’s name was called out for the class spelling quiz, and he [was nervous → spoke in a tiny wobbly voice to the whole class].
+  - Scene: Dev’s name was called out for the class spelling quiz. He **spoke in a tiny wobbly voice to the whole class**.
+  - Build: Dev / spoke / in a tiny wobbly voice / to the whole class.
+  - Ladder: Tell “was nervous” · Idiom “had butterflies in his stomach” · Show “spoke in a tiny wobbly voice to the whole class” · family: fearful
+- **beamed at the shiny trophy with a wide smile** · *verb phrase* · shows someone who is “proud”
+  - Swap: Alya’s painting won first prize at the school art show, and she [felt proud → beamed at the shiny trophy with a wide smile].
+  - Scene: Alya’s painting won first prize at the school art show. She **beamed at the shiny trophy with a wide smile**.
+  - Build: Alya / beamed / at the shiny trophy / with a wide smile.
+  - Ladder: Tell “felt proud” · Idiom “was walking on air” · Show “beamed at the shiny trophy with a wide smile” · family: happy
+- **glared at his sister through narrow eyes** · *verb phrase* · shows someone who is “angry”
+  - Swap: Ben’s little sister knocked over his tower of blocks again, and he [was angry → glared at his sister through narrow eyes].
+  - Scene: Ben’s little sister knocked over his tower of blocks again. He **glared at his sister through narrow eyes**.
+  - Build: Ben / glared / at his sister / through narrow eyes.
+  - Ladder: Tell “was angry” · Idiom “had steam coming out of his ears” · Show “glared at his sister through narrow eyes” · family: angry
+- **picked at her noodles with a quiet sigh** · *verb phrase* · shows someone who is “lonely”
+  - Swap: Ella sat alone at the corner table in her new school canteen, and she [felt lonely → picked at her noodles with a quiet sigh].
+  - Scene: Ella sat alone at the corner table in her new school canteen. She **picked at her noodles with a quiet sigh**.
+  - Build: Ella / picked / at her noodles / with a quiet sigh.
+  - Ladder: Tell “felt lonely” · Idiom “felt like a fish out of water” · Show “picked at her noodles with a quiet sigh” · family: low
+- **yawned widely behind his hand** · *verb phrase* · shows someone who is “bored”
+  - Swap: The speaker at Daniel’s assembly had been talking for forty minutes, and he [was bored → yawned widely behind his hand].
+  - Scene: The speaker at Daniel’s assembly had been talking for forty minutes. He **yawned widely behind his hand**.
+  - Build: Daniel / yawned / widely / behind his hand.
+  - Ladder: Tell “was bored” · Idiom “was bored stiff” · Show “yawned widely behind his hand” · family: sleepy
+- **gasped with wide eyes and an open mouth** · *verb phrase* · shows someone who is “surprised”
+  - Swap: Nora’s cousins from overseas turned up at her front door without warning, and she [was surprised → gasped with wide eyes and an open mouth].
+  - Scene: Nora’s cousins from overseas turned up at her front door without warning. She **gasped with wide eyes and an open mouth**.
+  - Build: Nora / gasped / with wide eyes / and an open mouth. CHECK: wide eyes and an open mouth also fit fear. The context is cousins at the door.
+  - Ladder: Tell “was surprised” · Idiom “could not believe her eyes” · Show “gasped with wide eyes and an open mouth” · family: surprised
+- **mumbled through blue lips and chattering teeth** · *verb phrase* · shows someone who is “cold”
+  - Swap: Raj stepped out of the swimming pool on a windy morning, and he [was cold → mumbled through blue lips and chattering teeth].
+  - Scene: Raj stepped out of the swimming pool on a windy morning. He **mumbled through blue lips and chattering teeth**.
+  - Build: Raj / mumbled / through blue lips / and chattering teeth.
+  - Ladder: Tell “was cold” · Idiom “was frozen to the bone” · Show “mumbled through blue lips and chattering teeth” · family: cold
+- **licked his lips with eager eyes** · *verb phrase* · shows someone who is “hungry”
+  - Swap: Wei Jie had not eaten since the night before and breakfast was nearly ready, and he [was hungry → licked his lips with eager eyes].
+  - Scene: Wei Jie had not eaten since the night before and breakfast was nearly ready. He **licked his lips with eager eyes**.
+  - Build: Wei Jie / licked / his lips / with eager eyes.
+  - Ladder: Tell “was hungry” · Show “licked his lips with eager eyes” · family: hungry
+- **tilted her head with raised eyebrows** · *verb phrase* · shows someone who is “curious”
+  - Swap: Priya heard whispers coming from behind the staffroom door, and she [was curious → tilted her head with raised eyebrows].
+  - Scene: Priya heard whispers coming from behind the staffroom door. She **tilted her head with raised eyebrows**.
+  - Build: Priya / tilted / her head / with raised eyebrows.
+  - Ladder: Tell “was curious” · Idiom “was all ears” · Show “tilted her head with raised eyebrows” · family: curious
+- **panted for breath with a red shiny face** · *verb phrase* · shows someone who is “hot”
+  - Swap: Kai pedalled uphill under the afternoon sun, and he [was hot → panted for breath with a red shiny face].
+  - Scene: Kai pedalled uphill under the afternoon sun. He **panted for breath with a red shiny face**.
+  - Build: Kai / panted / for breath / with a red shiny face.
+  - Ladder: Tell “was hot” · Show “panted for breath with a red shiny face” · family: hot
+- **Story order:** Dev’s name was called out for the class spelling quiz. Then he stood up in front of everyone. Finally, Dev spoke in a tiny wobbly voice to the whole class. (why: His name is called, he stands up, then his voice shows he is nervous.)
+
+## Show It level 3: Action
+
+- **ran down the lane without looking back** · *verb phrase* · shows someone who is “scared”
+  - Swap: Ravi heard heavy footsteps behind him in the empty car park, and he [was scared → ran down the lane without looking back].
+  - Scene: Ravi heard heavy footsteps behind him in the empty car park. He **ran down the lane without looking back**.
+  - Build: Ravi / ran / down the lane / without looking back.
+  - Ladder: Tell “was scared” · Idiom “took to his heels” · Show “ran down the lane without looking back” · family: fearful
+- **buried her face in the pillow** · *verb phrase* · shows someone who is “sad”
+  - Swap: Aisyah’s favourite toy was lost on the bus and never found, and she [was sad → buried her face in the pillow].
+  - Scene: Aisyah’s favourite toy was lost on the bus and never found. She **buried her face in the pillow**.
+  - Build: Aisyah / buried / her face / in the pillow.
+  - Ladder: Tell “was sad” · Idiom “was in floods of tears” · Show “buried her face in the pillow” · family: low
+- **slammed the book onto the desk** · *verb phrase* · shows someone who is “angry”
+  - Swap: Zara’s group partner had not done any of the project work, and she [was angry → slammed the book onto the desk].
+  - Scene: Zara’s group partner had not done any of the project work. She **slammed the book onto the desk**.
+  - Build: Zara / slammed / the book / onto the desk.
+  - Ladder: Tell “was angry” · Idiom “blew her top” · Show “slammed the book onto the desk” · family: angry
+- **raced to the field with a loud cheer** · *verb phrase* · shows someone who is “excited”
+  - Swap: Jun Hao heard the bell for the start of sports day, and he [was excited → raced to the field with a loud cheer].
+  - Scene: Jun Hao heard the bell for the start of sports day. He **raced to the field with a loud cheer**.
+  - Build: Jun Hao / raced / to the field / with a loud cheer.
+  - Ladder: Tell “was excited” · Idiom “was like a kid in a sweet shop” · Show “raced to the field with a loud cheer” · family: happy
+- **collapsed onto a bench with a long sigh** · *verb phrase* · shows someone who is “tired”
+  - Swap: Su Lin had trekked up the steep trail for four hours with her heavy bag, and she [was tired → collapsed onto a bench with a long sigh].
+  - Scene: Su Lin had trekked up the steep trail for four hours with her heavy bag. She **collapsed onto a bench with a long sigh**.
+  - Build: Su Lin / collapsed / onto a bench / with a long sigh.
+  - Ladder: Tell “was tired” · Idiom “was out on her feet” · Show “collapsed onto a bench with a long sigh” · family: sleepy
+- **jumped in his seat and dropped his pencil** · *verb phrase* · shows someone who is “surprised”
+  - Swap: A balloon burst right behind Dev during quiet reading time, and he [was surprised → jumped in his seat and dropped his pencil].
+  - Scene: A balloon burst right behind Dev during quiet reading time. He **jumped in his seat and dropped his pencil**.
+  - Build: Dev / jumped / in his seat / and dropped his pencil. CHECK: a balloon bursting startles. Is this surprise or fear for your pupils?
+  - Ladder: Tell “was surprised” · Idiom “nearly jumped out of his skin” · Show “jumped in his seat and dropped his pencil” · family: surprised
+- **rubbed her hands over a small heater** · *verb phrase* · shows someone who is “cold”
+  - Swap: Ella came in from the snowy mountain path without her gloves, and she [was cold → rubbed her hands over a small heater].
+  - Scene: Ella came in from the snowy mountain path without her gloves. She **rubbed her hands over a small heater**.
+  - Build: Ella / rubbed / her hands / over a small heater.
+  - Ladder: Tell “was cold” · Show “rubbed her hands over a small heater” · family: cold
+- **wolfed down his noodles in three big bites** · *verb phrase* · shows someone who is “hungry”
+  - Swap: Raj had skipped lunch and now the food stall was finally open, and he [was hungry → wolfed down his noodles in three big bites].
+  - Scene: Raj had skipped lunch and now the food stall was finally open. He **wolfed down his noodles in three big bites**.
+  - Build: Raj / wolfed / down his noodles / in three big bites.
+  - Ladder: Tell “was hungry” · Show “wolfed down his noodles in three big bites” · family: hungry
+- **crept closer and tapped on the wood** · *verb phrase* · shows someone who is “curious”
+  - Swap: Alya found a tiny door hidden behind the bookshelf in the library, and she [was curious → crept closer and tapped on the wood].
+  - Scene: Alya found a tiny door hidden behind the bookshelf in the library. She **crept closer and tapped on the wood**.
+  - Build: Alya / crept / closer / and tapped on the wood.
+  - Ladder: Tell “was curious” · Show “crept closer and tapped on the wood” · family: curious
+- **peeled off his jumper and fanned his face** · *verb phrase* · shows someone who is “hot”
+  - Swap: The fans broke in Ben’s classroom on the hottest day of the year, and he [was hot → peeled off his jumper and fanned his face].
+  - Scene: The fans broke in Ben’s classroom on the hottest day of the year. He **peeled off his jumper and fanned his face**.
+  - Build: Ben / peeled / off his jumper / and fanned his face.
+  - Ladder: Tell “was hot” · Show “peeled off his jumper and fanned his face” · family: hot
+- **Story order:** Ravi walked through the empty car park. Then he heard heavy footsteps behind him. Finally, Ravi ran down the lane without looking back. (why: He walks, hears footsteps, then runs because he is scared.)
+
+## Show It level 4: Senses
+
+- **heard the stairs creak outside her door** · *verb phrase* · shows someone who is “scared”
+  - Swap: Mei lay in bed in the dark while the house was silent, and she [was scared → heard the stairs creak outside her door].
+  - Scene: Mei lay in bed in the dark while the house was silent. She **heard the stairs creak outside her door**.
+  - Build: Mei / heard / the stairs creak / outside her door.
+  - Ladder: Tell “was scared” · Idiom “was scared stiff” · Show “heard the stairs creak outside her door” · sense: hear · family: fearful
+- **watched the car shrink down the road** · *verb phrase* · shows someone who is “sad”
+  - Swap: Kai’s best friend waved from the car window as it drove away for good, and he [was sad → watched the car shrink down the road].
+  - Scene: Kai’s best friend waved from the car window as it drove away for good. He **watched the car shrink down the road**.
+  - Build: Kai / watched / the car / shrink down the road.
+  - Ladder: Tell “was sad” · Idiom “had a lump in his throat” · Show “watched the car shrink down the road” · sense: see · family: low
+- **felt her nails dig into her palms** · *verb phrase* · shows someone who is “angry”
+  - Swap: Priya’s team lost the final because of a cheating player, and she [was angry → felt her nails dig into her palms].
+  - Scene: Priya’s team lost the final because of a cheating player. She **felt her nails dig into her palms**.
+  - Build: Priya / felt / her nails / dig into her palms. CHECK: sense is touch (nails into palms, a clenched fist). Is that clear to a P4 child?
+  - Ladder: Tell “was angry” · Idiom “was hopping mad” · Show “felt her nails dig into her palms” · sense: touch · family: angry
+- **heard the crowd roar his name** · *verb phrase* · shows someone who is “proud”
+  - Swap: Ravi crossed the finishing line first at the school championship, and he [felt proud → heard the crowd roar his name].
+  - Scene: Ravi crossed the finishing line first at the school championship. He **heard the crowd roar his name**.
+  - Build: Ravi / heard / the crowd / roar his name.
+  - Ladder: Tell “felt proud” · Idiom “was on top of the world” · Show “heard the crowd roar his name” · sense: hear · family: happy
+- **heard the teacher’s words blur into a hum** · *verb phrase* · shows someone who is “tired”
+  - Swap: Aisyah had been in lessons all day and the last class was nearly over, and she [was tired → heard the teacher’s words blur into a hum].
+  - Scene: Aisyah had been in lessons all day and the last class was nearly over. She **heard the teacher’s words blur into a hum**.
+  - Build: Aisyah / heard / the teacher’s words / blur into a hum.
+  - Ladder: Tell “was tired” · Idiom “was dog-tired” · Show “heard the teacher’s words blur into a hum” · sense: hear · family: sleepy
+- **stared at the banner with eyes as wide as plates** · *verb phrase* · shows someone who is “surprised”
+  - Swap: Zara walked into the hall and found a huge banner with her name on it, and she [was surprised → stared at the banner with eyes as wide as plates].
+  - Scene: Zara walked into the hall and found a huge banner with her name on it. She **stared at the banner with eyes as wide as plates**.
+  - Build: Zara / stared / at the banner / with eyes as wide as plates.
+  - Ladder: Tell “was surprised” · Idiom “could not believe her eyes” · Show “stared at the banner with eyes as wide as plates” · sense: see · family: surprised
+- **felt the icy wind bite through his thin shirt** · *verb phrase* · shows someone who is “cold”
+  - Swap: Farid stood on the hilltop in the snow without a coat, and he [was cold → felt the icy wind bite through his thin shirt].
+  - Scene: Farid stood on the hilltop in the snow without a coat. He **felt the icy wind bite through his thin shirt**.
+  - Build: Farid / felt / the icy wind / bite through his thin shirt.
+  - Ladder: Tell “was cold” · Show “felt the icy wind bite through his thin shirt” · sense: touch · family: cold
+- **sniffed the sizzling satay drifting from the stall** · *verb phrase* · shows someone who is “hungry”
+  - Swap: Wei Jie had not eaten since the morning and the market stalls were opening, and he [was hungry → sniffed the sizzling satay drifting from the stall].
+  - Scene: Wei Jie had not eaten since the morning and the market stalls were opening. He **sniffed the sizzling satay drifting from the stall**.
+  - Build: Wei Jie / sniffed / the sizzling satay / drifting from the stall.
+  - Ladder: Tell “was hungry” · Show “sniffed the sizzling satay drifting from the stall” · sense: smell · family: hungry
+- **peeked through the keyhole at the glowing light** · *verb phrase* · shows someone who is “curious”
+  - Swap: Nora noticed a strange glow under the attic door, and she [was curious → peeked through the keyhole at the glowing light].
+  - Scene: Nora noticed a strange glow under the attic door. She **peeked through the keyhole at the glowing light**.
+  - Build: Nora / peeked / through the keyhole / at the glowing light.
+  - Ladder: Tell “was curious” · Show “peeked through the keyhole at the glowing light” · sense: see · family: curious
+- **tasted salty sweat on her upper lip** · *verb phrase* · shows someone who is “hot”
+  - Swap: Su Lin had been running laps around the field for twenty minutes under the blazing sun, and she [was hot → tasted salty sweat on her upper lip].
+  - Scene: Su Lin had been running laps around the field for twenty minutes under the blazing sun. She **tasted salty sweat on her upper lip**.
+  - Build: Su Lin / tasted / salty sweat / on her upper lip. CHECK: sense is taste (salty sweat). Not every child will pick taste first.
+  - Ladder: Tell “was hot” · Idiom “was sweating buckets” · Show “tasted salty sweat on her upper lip” · sense: taste · family: hot
+- **Story order:** Mei lay in bed while the house was silent. Soon something moved in the dark. Finally, Mei heard the stairs creak outside her door. (why: The house is quiet, something moves, then she hears the creak.)
+
+## Show It level 5: Setting and Weather
+
+- **hurried through the fog with her eyes on every shadow** · *verb phrase* · shows someone who is “scared”
+  - Swap: Mei walked home alone after dark through a silent foggy park, and she [was scared → hurried through the fog with her eyes on every shadow].
+  - Scene: Mei walked home alone after dark through a silent foggy park. She **hurried through the fog with her eyes on every shadow**.
+  - Build: Mei / hurried / through the fog / with her eyes on every shadow.
+  - Ladder: Tell “was scared” · Idiom “was shaking in her shoes” · Show “hurried through the fog with her eyes on every shadow” · family: fearful
+- **traced the raindrops down the window glass** · *verb phrase* · shows someone who is “sad”
+  - Swap: It rained on the last day of the holiday with Kai’s cousins, and he [was sad → traced the raindrops down the window glass].
+  - Scene: It rained on the last day of the holiday with Kai’s cousins. He **traced the raindrops down the window glass**.
+  - Build: Kai / traced / the raindrops / down the window glass.
+  - Ladder: Tell “was sad” · Idiom “was feeling blue” · Show “traced the raindrops down the window glass” · family: low
+- **glared at the black clouds with her lips pressed tight** · *verb phrase* · shows someone who is “angry”
+  - Swap: Sudden rain ruined Zara’s picnic after she had spent all morning making sandwiches, and she [was angry → glared at the black clouds with her lips pressed tight].
+  - Scene: Sudden rain ruined Zara’s picnic after she had spent all morning making sandwiches. She **glared at the black clouds with her lips pressed tight**.
+  - Build: Zara / glared / at the black clouds / with her lips pressed tight.
+  - Ladder: Tell “was angry” · Idiom “was fit to be tied” · Show “glared at the black clouds with her lips pressed tight” · family: angry
+- **skipped across the warm sand with his arms flung wide** · *verb phrase* · shows someone who is “happy”
+  - Swap: The sun came out and the beach sparkled when Ravi arrived on the first day of the holidays, and he [was happy → skipped across the warm sand with his arms flung wide].
+  - Scene: The sun came out and the beach sparkled when Ravi arrived on the first day of the holidays. He **skipped across the warm sand with his arms flung wide**.
+  - Build: Ravi / skipped / across the warm sand / with his arms flung wide.
+  - Ladder: Tell “was happy” · Idiom “was on cloud nine” · Show “skipped across the warm sand with his arms flung wide” · family: happy
+- **drummed his fingers on the windowsill** · *verb phrase* · shows someone who is “bored”
+  - Swap: It rained all afternoon and Daniel had already read every book in the house, and he [was bored → drummed his fingers on the windowsill].
+  - Scene: It rained all afternoon and Daniel had already read every book in the house. He **drummed his fingers on the windowsill**.
+  - Build: Daniel / drummed / his fingers / on the windowsill.
+  - Ladder: Tell “was bored” · Idiom “was climbing the walls” · Show “drummed his fingers on the windowsill” · family: sleepy
+- **pointed at the sky with her mouth wide open** · *verb phrase* · shows someone who is “amazed”
+  - Swap: Alya looked out of the window and found a rainbow across the whole sky, and she [was amazed → pointed at the sky with her mouth wide open].
+  - Scene: Alya looked out of the window and found a rainbow across the whole sky. She **pointed at the sky with her mouth wide open**.
+  - Build: Alya / pointed / at the sky / with her mouth wide open. CHECK: amazed (a rainbow) is the surprise family here, not fear.
+  - Ladder: Tell “was amazed” · Idiom “was lost for words” · Show “pointed at the sky with her mouth wide open” · family: surprised
+- **huddled in his blanket with his nose turning pink** · *verb phrase* · shows someone who is “cold”
+  - Swap: An icy wind howled across the mountain camp where Jun Hao stood waiting, and he [was cold → huddled in his blanket with his nose turning pink].
+  - Scene: An icy wind howled across the mountain camp where Jun Hao stood waiting. He **huddled in his blanket with his nose turning pink**.
+  - Build: Jun Hao / huddled / in his blanket / with his nose turning pink.
+  - Ladder: Tell “was cold” · Show “huddled in his blanket with his nose turning pink” · family: cold
+- **gazed at the sizzling grill as her stomach growled** · *verb phrase* · shows someone who is “hungry”
+  - Swap: Thick smoke from the night market grill smelled of sizzling chicken as Priya walked past, and she [was hungry → gazed at the sizzling grill as her stomach growled].
+  - Scene: Thick smoke from the night market grill smelled of sizzling chicken as Priya walked past. She **gazed at the sizzling grill as her stomach growled**.
+  - Build: Priya / gazed / at the sizzling grill / as her stomach growled.
+  - Ladder: Tell “was hungry” · Show “gazed at the sizzling grill as her stomach growled” · family: hungry
+- **edged closer to peer through the gate** · *verb phrase* · shows someone who is “curious”
+  - Swap: A thick mist hid the old house at the end of Raj’s street, and he [was curious → edged closer to peer through the gate].
+  - Scene: A thick mist hid the old house at the end of Raj’s street. He **edged closer to peer through the gate**.
+  - Build: Raj / edged / closer / to peer through the gate.
+  - Ladder: Tell “was curious” · Show “edged closer to peer through the gate” · family: curious
+- **flapped a notebook in front of her red face** · *verb phrase* · shows someone who is “hot”
+  - Swap: The sun was blazing, the playground had no shade and Ella had no water, and she [was hot → flapped a notebook in front of her red face].
+  - Scene: The sun was blazing, the playground had no shade and Ella had no water. She **flapped a notebook in front of her red face**.
+  - Build: Ella / flapped / a notebook / in front of her red face.
+  - Ladder: Tell “was hot” · Show “flapped a notebook in front of her red face” · family: hot
+- **Story order:** Mei set off home through the foggy park. Then the lamps went out one by one. Finally, Mei hurried through the fog with her eyes on every shadow. (why: She sets off, the lamps go out, then she hurries because she is scared.)
+
+## Show It level 6: Small Details
+
+- **stepped forward and held out her hand** · *verb phrase* · shows someone who is “brave”
+  - Swap: A big dog blocked the narrow path while the other children backed away, and she [was brave → stepped forward and held out her hand].
+  - Scene: A big dog blocked the narrow path while the other children backed away. She **stepped forward and held out her hand**.
+  - Build: Hui Min / stepped / forward / and held out her hand. CHECK: the context does not name the character (a dog blocks a path). The scene says “She ___.” and the story names her Hui Min.
+  - Ladder: Tell “was brave” · Idiom “had nerves of steel” · Show “stepped forward and held out her hand” · family: trait
+- **looked at the floor and said nothing** · *verb phrase* · shows someone who is “shy”
+  - Swap: Priya stood by the classroom door on her first day while everyone else chatted, and she [was shy → looked at the floor and said nothing].
+  - Scene: Priya stood by the classroom door on her first day while everyone else chatted. She **looked at the floor and said nothing**.
+  - Build: Priya / looked / at the floor / and said nothing.
+  - Ladder: Tell “was shy” · Idiom “kept her head down” · Show “looked at the floor and said nothing” · family: trait
+- **piled six biscuits onto his own plate** · *verb phrase* · shows someone who is “greedy”
+  - Swap: A plate of ten biscuits was passed around the table where Ben sat with five friends, and he [was greedy → piled six biscuits onto his own plate].
+  - Scene: A plate of ten biscuits was passed around the table where Ben sat with five friends. He **piled six biscuits onto his own plate**.
+  - Build: Ben / piled / six biscuits / onto his own plate.
+  - Ladder: Tell “was greedy” · Idiom “had eyes bigger than his stomach” · Show “piled six biscuits onto his own plate” · family: trait
+- **lounged against the wall with his hands in his pockets** · *verb phrase* · shows someone who is “lazy”
+  - Swap: The whole class, including Dev, was tidying the hall after the concert, and he [was lazy → lounged against the wall with his hands in his pockets].
+  - Scene: The whole class, including Dev, was tidying the hall after the concert. He **lounged against the wall with his hands in his pockets**.
+  - Build: Dev / lounged / against the wall / with his hands in his pockets.
+  - Ladder: Tell “was lazy” · Idiom “would not lift a finger” · Show “lounged against the wall with his hands in his pockets” · family: trait
+- **bought him another one** · *verb phrase* · shows someone who is “kind”
+  - Swap: A little boy dropped his ice cream and started to cry in front of Ella, and she [was kind → bought him another one].
+  - Scene: A little boy dropped his ice cream and started to cry in front of Ella. She **bought him another one**.
+  - Build: Ella / bought / him / another one. CHECK: “bought him another one” is the kind detail. The build has a one-word chunk “him”.
+  - Ladder: Tell “was kind” · Idiom “had a heart of gold” · Show “bought him another one” · family: trait
+- **dropped the empty can on the pavement** · *verb phrase* · shows someone who is “careless”
+  - Swap: Raj finished his drink at the park and the bin stood right beside him, and he [was careless → dropped the empty can on the pavement].
+  - Scene: Raj finished his drink at the park and the bin stood right beside him. He **dropped the empty can on the pavement**.
+  - Build: Raj / dropped / the empty can / on the pavement. CHECK: dropping a can on the pavement. Careless, but you may prefer a different example.
+  - Ladder: Tell “was careless” · Idiom “did not give it a second thought” · Show “dropped the empty can on the pavement” · family: trait
+- **ordered everyone to follow her plan** · *verb phrase* · shows someone who is “bossy”
+  - Swap: Zara’s group had been asked to plan the class party together, and she [was bossy → ordered everyone to follow her plan].
+  - Scene: Zara’s group had been asked to plan the class party together. She **ordered everyone to follow her plan**.
+  - Build: Zara / ordered / everyone / to follow her plan.
+  - Ladder: Tell “was bossy” · Idiom “liked to call the shots” · Show “ordered everyone to follow her plan” · family: trait
+- **arranged her pencils in a perfect row** · *verb phrase* · shows someone who is “tidy”
+  - Swap: Aisyah sat at her desk before the first lesson began, and she [was tidy → arranged her pencils in a perfect row].
+  - Scene: Aisyah sat at her desk before the first lesson began. She **arranged her pencils in a perfect row**.
+  - Build: Aisyah / arranged / her pencils / in a perfect row.
+  - Ladder: Tell “was tidy” · Idiom “was as neat as a pin” · Show “arranged her pencils in a perfect row” · family: trait
+- **waited calmly with his hands folded** · *verb phrase* · shows someone who is “patient”
+  - Swap: The queue for the ice-cream stall had not moved for twenty minutes while Jun Hao stood in it, and he [was patient → waited calmly with his hands folded].
+  - Scene: The queue for the ice-cream stall had not moved for twenty minutes while Jun Hao stood in it. He **waited calmly with his hands folded**.
+  - Build: Jun Hao / waited / calmly / with his hands folded.
+  - Ladder: Tell “was patient” · Idiom “had the patience of a saint” · Show “waited calmly with his hands folded” · family: trait
+- **carried the purse straight to the teacher** · *verb phrase* · shows someone who is “honest”
+  - Swap: Nora found a purse full of money on the playground, and she [was honest → carried the purse straight to the teacher].
+  - Scene: Nora found a purse full of money on the playground. She **carried the purse straight to the teacher**.
+  - Build: Nora / carried / the purse / straight to the teacher. CHECK: “honest” leans on money in a purse. Fine?
+  - Ladder: Tell “was honest” · Idiom “was as honest as the day is long” · Show “carried the purse straight to the teacher” · family: trait
+- **Story order:** A big dog blocked the narrow path. Then the other children backed away. Finally, Hui Min stepped forward and held out her hand. (why: The dog blocks the path, the others back away, then she steps up.)
+
+# Zone: Show Me
+
+## Show Me level 1: My Body
+
+- **hid behind the door** · *verb phrase* · shows someone who is “scared”
+  - Swap: A big dog barked at Mei, and she [was scared → hid behind the door].
+  - Scene: A big dog barked at Mei. She **hid behind the door**.
+  - Build: Mei / hid / behind / the door.
+  - Ladder: Tell “was scared” · Show “hid behind the door” · family: fearful
+- **clapped his hands and smiled** · *verb phrase* · shows someone who is “happy”
+  - Swap: Kai got a new toy, and he [was happy → clapped his hands and smiled].
+  - Scene: Kai got a new toy. He **clapped his hands and smiled**.
+  - Build: Kai / clapped / his hands / and smiled.
+  - Ladder: Tell “was happy” · Show “clapped his hands and smiled” · family: happy
+- **stamped her feet and shouted** · *verb phrase* · shows someone who is “angry”
+  - Swap: Priya’s brother broke her toy, and she [was angry → stamped her feet and shouted].
+  - Scene: Priya’s brother broke her toy. She **stamped her feet and shouted**.
+  - Build: Priya / stamped / her feet / and shouted.
+  - Ladder: Tell “was angry” · Show “stamped her feet and shouted” · family: angry
+- **hung his head and sighed** · *verb phrase* · shows someone who is “sad”
+  - Swap: Ravi’s friend moved away, and he [was sad → hung his head and sighed].
+  - Scene: Ravi’s friend moved away. He **hung his head and sighed**.
+  - Build: Ravi / hung / his head / and sighed.
+  - Ladder: Tell “was sad” · Show “hung his head and sighed” · family: low
+- **yawned and rubbed her eyes** · *verb phrase* · shows someone who is “tired”
+  - Swap: Aisyah had played all day, and she [was tired → yawned and rubbed her eyes].
+  - Scene: Aisyah had played all day. She **yawned and rubbed her eyes**.
+  - Build: Aisyah / yawned / and rubbed / her eyes.
+  - Ladder: Tell “was tired” · Show “yawned and rubbed her eyes” · family: sleepy
+- **gasped and opened her mouth** · *verb phrase* · shows someone who is “surprised”
+  - Swap: Zara opened the door and found a puppy, and she [was surprised → gasped and opened her mouth].
+  - Scene: Zara opened the door and found a puppy. She **gasped and opened her mouth**.
+  - Build: Zara / gasped / and opened / her mouth.
+  - Ladder: Tell “was surprised” · Show “gasped and opened her mouth” · family: surprised
+- **shivered and rubbed his arms** · *verb phrase* · shows someone who is “cold”
+  - Swap: Farid had no coat in the icy wind, and he [was cold → shivered and rubbed his arms].
+  - Scene: Farid had no coat in the icy wind. He **shivered and rubbed his arms**.
+  - Build: Farid / shivered / and rubbed / his arms.
+  - Ladder: Tell “was cold” · Show “shivered and rubbed his arms” · family: cold
+- **patted his tummy and licked his lips** · *verb phrase* · shows someone who is “hungry”
+  - Swap: Ben had not eaten all morning, and he [was hungry → patted his tummy and licked his lips].
+  - Scene: Ben had not eaten all morning. He **patted his tummy and licked his lips**.
+  - Build: Ben / patted / his tummy / and licked his lips. CHECK: patting a tummy and licking lips. Hungry, not greedy.
+  - Ladder: Tell “was hungry” · Show “patted his tummy and licked his lips” · family: hungry
+- **fanned her face with her hand** · *verb phrase* · shows someone who is “hot”
+  - Swap: Su Lin ran around in the noon sun, and she [was hot → fanned her face with her hand].
+  - Scene: Su Lin ran around in the noon sun. She **fanned her face with her hand**.
+  - Build: Su Lin / fanned / her face / with her hand.
+  - Ladder: Tell “was hot” · Show “fanned her face with her hand” · family: hot
+- **tilted his head and leaned in** · *verb phrase* · shows someone who is “curious”
+  - Swap: Jun Hao saw a box on the desk, and he [was curious → tilted his head and leaned in].
+  - Scene: Jun Hao saw a box on the desk. He **tilted his head and leaned in**.
+  - Build: Jun Hao / tilted / his head / and leaned in.
+  - Ladder: Tell “was curious” · Show “tilted his head and leaned in” · family: curious
+- **Story order:** Mei walked home from school. Then a big dog barked at her. Finally, Mei hid behind the door. (why: Mei walks, a dog barks, then she hides.)
+
+## Show Me level 2: What I Do
+
+- **ran to his mum** · *verb phrase* · shows someone who is “scared”
+  - Swap: Ravi heard a loud noise in the dark, and he [was scared → ran to his mum].
+  - Scene: Ravi heard a loud noise in the dark. He **ran to his mum**.
+  - Build: Ravi / ran / to / his mum.
+  - Ladder: Tell “was scared” · Show “ran to his mum” · family: fearful
+- **jumped up and cheered** · *verb phrase* · shows someone who is “happy”
+  - Swap: Hui Min won the race, and she [was happy → jumped up and cheered].
+  - Scene: Hui Min won the race. She **jumped up and cheered**.
+  - Build: Hui Min / jumped / up / and cheered.
+  - Ladder: Tell “was happy” · Show “jumped up and cheered” · family: happy
+- **grabbed the book back** · *verb phrase* · shows someone who is “angry”
+  - Swap: Ben’s sister took his book, and he [was angry → grabbed the book back].
+  - Scene: Ben’s sister took his book. He **grabbed the book back**.
+  - Build: Ben / grabbed / the book / back.
+  - Ladder: Tell “was angry” · Show “grabbed the book back” · family: angry
+- **hugged her pillow and cried** · *verb phrase* · shows someone who is “sad”
+  - Swap: Ella lost her best toy, and she [was sad → hugged her pillow and cried].
+  - Scene: Ella lost her best toy. She **hugged her pillow and cried**.
+  - Build: Ella / hugged / her pillow / and cried.
+  - Ladder: Tell “was sad” · Show “hugged her pillow and cried” · family: low
+- **dropped onto the sofa** · *verb phrase* · shows someone who is “tired”
+  - Swap: Daniel walked a long way home, and he [was tired → dropped onto the sofa].
+  - Scene: Daniel walked a long way home. He **dropped onto the sofa**.
+  - Build: Daniel / dropped / onto / the sofa.
+  - Ladder: Tell “was tired” · Show “dropped onto the sofa” · family: sleepy
+- **dropped her bag and gasped** · *verb phrase* · shows someone who is “surprised”
+  - Swap: A puppy jumped out of Alya’s bag, and she [was surprised → dropped her bag and gasped].
+  - Scene: A puppy jumped out of Alya’s bag. She **dropped her bag and gasped**.
+  - Build: Alya / dropped / her bag / and gasped.
+  - Ladder: Tell “was surprised” · Show “dropped her bag and gasped” · family: surprised
+- **pulled his coat tight** · *verb phrase* · shows someone who is “cold”
+  - Swap: Raj stood outside on a freezing day, and he [was cold → pulled his coat tight].
+  - Scene: Raj stood outside on a freezing day. He **pulled his coat tight**.
+  - Build: Raj / pulled / his coat / tight.
+  - Ladder: Tell “was cold” · Show “pulled his coat tight” · family: cold
+- **gobbled her snack in a flash** · *verb phrase* · shows someone who is “hungry”
+  - Swap: Nora had missed breakfast and lunch, and she [was hungry → gobbled her snack in a flash].
+  - Scene: Nora had missed breakfast and lunch. She **gobbled her snack in a flash**.
+  - Build: Nora / gobbled / her snack / in a flash.
+  - Ladder: Tell “was hungry” · Show “gobbled her snack in a flash” · family: hungry
+- **took off his jumper** · *verb phrase* · shows someone who is “hot”
+  - Swap: Kai played in the noon sun, and he [was hot → took off his jumper].
+  - Scene: Kai played in the noon sun. He **took off his jumper**.
+  - Build: Kai / took / off / his jumper.
+  - Ladder: Tell “was hot” · Show “took off his jumper” · family: hot
+- **opened the lid to look inside** · *verb phrase* · shows someone who is “curious”
+  - Swap: Zara saw a small box on the table, and she [was curious → opened the lid to look inside].
+  - Scene: Zara saw a small box on the table. She **opened the lid to look inside**.
+  - Build: Zara / opened / the lid / to look inside.
+  - Ladder: Tell “was curious” · Show “opened the lid to look inside” · family: curious
+- **Story order:** Hui Min ran in the school race. Then she crossed the line first. Finally, Hui Min jumped up and cheered. (why: She runs, wins, then jumps up to cheer.)
+
+## Show Me level 3: See and Hear
+
+- **heard a loud bang** · *verb phrase* · shows someone who is “scared”
+  - Swap: Mei was in bed in the dark, and she [was scared → heard a loud bang].
+  - Scene: Mei was in bed in the dark. She **heard a loud bang**.
+  - Build: Mei / heard / a loud / bang.
+  - Ladder: Tell “was scared” · Show “heard a loud bang” · sense: hear · family: fearful
+- **heard the crowd cheer** · *verb phrase* · shows someone who is “happy”
+  - Swap: Kai’s team won the big game, and he [was happy → heard the crowd cheer].
+  - Scene: Kai’s team won the big game. He **heard the crowd cheer**.
+  - Build: Kai / heard / the crowd / cheer.
+  - Ladder: Tell “was happy” · Show “heard the crowd cheer” · sense: hear · family: happy
+- **felt her fists squeeze tight** · *verb phrase* · shows someone who is “angry”
+  - Swap: A friend told a lie about Priya, and she [was angry → felt her fists squeeze tight].
+  - Scene: A friend told a lie about Priya. She **felt her fists squeeze tight**.
+  - Build: Priya / felt / her fists / squeeze tight.
+  - Ladder: Tell “was angry” · Show “felt her fists squeeze tight” · sense: touch · family: angry
+- **watched the bus drive away** · *verb phrase* · shows someone who is “sad”
+  - Swap: Ella’s best friend waved goodbye from the bus, and she [was sad → watched the bus drive away].
+  - Scene: Ella’s best friend waved goodbye from the bus. She **watched the bus drive away**.
+  - Build: Ella / watched / the bus / drive away.
+  - Ladder: Tell “was sad” · Show “watched the bus drive away” · sense: see · family: low
+- **felt his legs grow heavy** · *verb phrase* · shows someone who is “tired”
+  - Swap: Daniel played football for two hours, and he [was tired → felt his legs grow heavy].
+  - Scene: Daniel played football for two hours. He **felt his legs grow heavy**.
+  - Build: Daniel / felt / his legs / grow heavy. CHECK: “felt his legs grow heavy” is touch for a child, but also tiredness.
+  - Ladder: Tell “was tired” · Show “felt his legs grow heavy” · sense: touch · family: sleepy
+- **stared at the cake with wide eyes** · *verb phrase* · shows someone who is “surprised”
+  - Swap: Zara opened the door and found a party, and she [was surprised → stared at the cake with wide eyes].
+  - Scene: Zara opened the door and found a party. She **stared at the cake with wide eyes**.
+  - Build: Zara / stared / at the cake / with wide eyes.
+  - Ladder: Tell “was surprised” · Show “stared at the cake with wide eyes” · sense: see · family: surprised
+- **felt the icy wind on his face** · *verb phrase* · shows someone who is “cold”
+  - Swap: Farid stood outside without a coat, and he [was cold → felt the icy wind on his face].
+  - Scene: Farid stood outside without a coat. He **felt the icy wind on his face**.
+  - Build: Farid / felt / the icy wind / on his face.
+  - Ladder: Tell “was cold” · Show “felt the icy wind on his face” · sense: touch · family: cold
+- **sniffed the hot noodles with a smile** · *verb phrase* · shows someone who is “hungry”
+  - Swap: Chloe had not had breakfast, and she [was hungry → sniffed the hot noodles with a smile].
+  - Scene: Chloe had not had breakfast. She **sniffed the hot noodles with a smile**.
+  - Build: Chloe / sniffed / the hot noodles / with a smile.
+  - Ladder: Tell “was hungry” · Show “sniffed the hot noodles with a smile” · sense: smell · family: hungry
+- **felt sweat drip down her back** · *verb phrase* · shows someone who is “hot”
+  - Swap: Su Lin ran in the sun all day, and she [was hot → felt sweat drip down her back].
+  - Scene: Su Lin ran in the sun all day. She **felt sweat drip down her back**.
+  - Build: Su Lin / felt / sweat / drip down her back.
+  - Ladder: Tell “was hot” · Show “felt sweat drip down her back” · sense: touch · family: hot
+- **heard a tapping inside the box** · *verb phrase* · shows someone who is “curious”
+  - Swap: A strange box sat near Jun Hao, and he [was curious → heard a tapping inside the box].
+  - Scene: A strange box sat near Jun Hao. He **heard a tapping inside the box**.
+  - Build: Jun Hao / heard / a tapping / inside the box.
+  - Ladder: Tell “was curious” · Show “heard a tapping inside the box” · sense: hear · family: curious
+- **Story order:** Mei went to bed in the dark. Soon the house was very quiet. Finally, Mei heard a loud bang. (why: She goes to bed, it gets quiet, then she hears a bang.)
 

@@ -1,4 +1,4 @@
-// Expands the authored level files (content/levels/L1.json .. L16.json) into content/items.json and public/js/items-data.js.
+// Expands the authored level files (content/levels/L1.json .. L31.json) into content/items.json and public/js/items-data.js.
 // Authoring format is short; this script writes the full schema the game and the checker read.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -24,6 +24,7 @@ export function expand() {
         id, zone: zone.id, level, group: group, headword: a.hw, forms: a.forms, kind: a.kind,
         meaning: a.m, source: { file: zone.source, no: a.n }, ...(a.srcText ? { srcText: a.srcText } : {}),
         register: a.reg || 'writing', hold: false, g: a.g,
+        ...(a.fam ? { fam: a.fam } : {}), ...(a.idm ? { idm: a.idm } : {}), ...(a.sense ? { sense: a.sense } : {}),
         swap: { sentence: a.sw, plain, use: a.use, fitsGrammar: true },
         scene: { text: a.sc, use: a.use },
         build: { sentence: a.b }

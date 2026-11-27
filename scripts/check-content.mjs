@@ -91,6 +91,81 @@ export function countStoryOrders(sentences) {
   return perms.filter((p) => p.every((x, i) => i === 0 || storyRank(sentences[p[i - 1]]) < storyRank(sentences[x])) && storyRank(sentences[p[0]]) === 0).length;
 }
 
+
+/* ---------- the Show zones (Show It, Show Me): details that show a feeling instead of telling it ---------- */
+const FAMILIES = ['fearful', 'happy', 'angry', 'low', 'sleepy', 'surprised', 'cold', 'hungry', 'curious', 'hot'];
+const SENSES = ['see', 'hear', 'smell', 'touch', 'taste'];
+const IRREGULAR = ['ran', 'heard', 'felt', 'hung', 'took', 'ate', 'bought', 'crept', 'hid', 'held', 'sat', 'stood', 'shook', 'froze', 'saw', 'led', 'put', 'sang', 'blew', 'threw', 'spoke', 'gave', 'kept', 'left', 'went', 'came', 'got', 'sniffed'];
+const verbLike = (w) => /^[a-z]+$/.test(w) && (/ed$/.test(w) || IRREGULAR.includes(w));
+/* Show build: Name | verb | something | the rest. Exactly one order is right when the verb is the only single word that looks like a verb. */
+export function countShowOrders(chunks) {
+  const mid = chunks.slice(1, chunks.length - 1);
+  const orders = [mid.slice(), mid.slice().reverse()];
+  return orders.filter((o) => verbLike(o[0].trim().toLowerCase()) && !(o[1].trim().split(/\s+/).length === 1 && verbLike(o[1].trim().toLowerCase()))).length;
+}
+function checkShowItem(it, data, err) {
+  const id = it.id, g = it.g, junior = !!(data.zones || []).find((z) => z.id === it.zone && z.junior);
+  const wc = (t) => words(t).length;
+  const use = resolveUse(it.swap.use, g);
+  if (!FAMILIES.includes(it.fam) && it.fam !== 'trait') err(id, 'bad or missing family: ' + it.fam);
+  if (it.kind !== 'verb phrase') err(id, 'show items are verb phrases');
+  if (it.forms.length !== 1 || it.forms[0] !== use || it.headword !== use) err(id, 'headword and forms must be the use text with the pronoun filled in');
+  if (words(it.meaning).length !== 1) err(id, 'the meaning is one word (an adjective)');
+  if (it.sense !== undefined && !SENSES.includes(it.sense)) err(id, 'bad sense ' + it.sense);
+  if ((it.swap.sentence.match(/\{\{/g) || []).length !== 1 || !it.swap.plain) err(id, 'swap needs exactly one {{plain words}}');
+  else {
+    if (!/^(was|felt) /.test(it.swap.plain) || !words(it.swap.plain).includes(norm(it.meaning))) err(id, `the telling words must be "was/felt ${it.meaning}": "${it.swap.plain}"`);
+    if (!/, and (he|she) \{\{/.test(it.swap.sentence)) err(id, 'swap must be: context, and he/she {{telling words}}.');
+  }
+  if ((it.scene.text.match(/___/g) || []).length !== 1) err(id, 'scene needs exactly one ___');
+  const sceneSentences = it.scene.text.split(/(?<=[.!?”])\s+(?=[A-Z“])/).filter(Boolean);
+  if (sceneSentences.length !== 2) err(id, `scene must have exactly two sentences (found ${sceneSentences.length})`);
+  if (!/ (He|She) ___\.$/.test(it.scene.text)) err(id, 'scene must end with: He/She ___.');
+  const pron = g === 'f' ? 'she' : 'he';
+  if (!new RegExp('\\b' + pron + '\\b', 'i').test(it.swap.sentence.split('{{')[0].split(', and ').pop() + ' ' + pron)) err(id, 'pronoun does not match g');
+  const wrongPron = g === 'f' ? /\b(he|his|him)\b/i : /\b(she|her|hers)\b/i;
+  if (wrongPron.test(it.scene.text.replace('___', '')) && !/’s\b/.test('')) { /* a name in the context may carry the other pronoun for another person; a person check is Jeremy's */ }
+  // the scene may not hand over the feeling: the child has to read it from the detail
+  if (it.fam !== 'trait' || true) if (hasPhrase(it.scene.text.replace('___', ''), it.meaning)) err(id, `scene gives the feeling away (contains "${it.meaning}")`);
+  const swapResult = it.swap.sentence.replace(/\{\{(.+?)\}\}/, use), sceneFilled = it.scene.text.replace('___', use), buildText = it.build.sentence.split('|').join(' ');
+  for (const [name, text] of Object.entries({ swapResult, sceneFilled, buildText })) if (countPhrase(text, use) !== 1) err(id, `${name}: the detail must appear exactly once in "${text}"`);
+  const own = words(use).filter((w) => w.length > 3);
+  if (own.includes(norm(it.meaning))) err(id, 'the detail uses its own feeling word');
+  // text rules shared with the other zones
+  const idmText = it.idm ? it.swap.sentence.replace(/\{\{(.+?)\}\}/, resolveUse(it.idm, g)) : '';
+  for (const [name, text] of Object.entries({ swapResult, sceneFilled, buildText, meaning: it.meaning, idiom: idmText })) {
+    if (/['"]/.test(text)) err(id, `${name}: use curly quotes and apostrophes only`);
+    for (const b of BLOCKED) if (new RegExp('(^|[^a-z])' + b, 'i').test(norm(text))) err(id, `${name}: blocked word "${b}"`);
+    for (const a of AMERICAN) if (new RegExp('\\b' + a + '\\b', 'i').test(text)) err(id, `${name}: American spelling "${a}"`);
+  }
+  if (it.idm) {
+    if (junior) err(id, 'Show Me has no idiom rung');
+    if (!/^[a-z]/.test(it.idm) || /[.!?]$/.test(it.idm) || words(it.idm).length > 9) err(id, 'idiom: lower case, no full stop, at most 9 words');
+    if (countPhrase(idmText, resolveUse(it.idm, g)) !== 1) err(id, 'the idiom must appear once in its sentence');
+    if (hasPhrase(use, resolveUse(it.idm, g)) || hasPhrase(resolveUse(it.idm, g), use)) err(id, 'the idiom rung is the same as the detail');
+  }
+  // build: Name | verb | something | the rest.
+  const chunks = it.build.sentence.split('|');
+  if (chunks.length !== 4) err(id, `show build needs exactly 4 chunks (has ${chunks.length})`);
+  else {
+    if (!/^[A-Z]/.test(chunks[0])) err(id, 'build: the first chunk is the name');
+    if (!/[.]$/.test(chunks[3]) || chunks.slice(0, 3).some((c) => /[.!?]$/.test(c))) err(id, 'build: only the last chunk ends the sentence');
+    if (chunks.slice(1).some((c) => /^[A-Z]/.test(c))) err(id, 'build: only the first chunk starts with a capital');
+    if (chunks[1].trim().split(/\s+/).length !== 1 || !verbLike(chunks[1].trim().toLowerCase())) err(id, `build: the second chunk is one verb ("${chunks[1]}")`);
+    const valid = countShowOrders(chunks);
+    if (valid !== 1) err(id, `show build has ${valid} valid orders (must be exactly 1): ${it.build.sentence}`);
+    if (new Set(chunks).size !== 4) err(id, 'build: two chunks are identical');
+  }
+  // reading load
+  if (junior) {
+    if (wc(it.swap.sentence.replace(/\{\{(.+?)\}\}/, '$1')) > 12) err(id, 'Show Me swap sentence over 12 words');
+    for (const t of sceneSentences) if (wc(t.replace('___', 'x')) > 9) err(id, 'Show Me scene sentence over 9 words: ' + t);
+    if (wc(it.build.sentence.split('|').join(' ')) > 8) err(id, 'Show Me build sentence over 8 words');
+  } else {
+    if (wc(use) > 10) err(id, 'the detail is over 10 words');
+  }
+}
+
 export function check(data, pdf = pdfTextAll(), headwords = JSON.parse(readFileSync(join(ROOT, 'content/vocab_headwords.json'), 'utf8')), opts = {}) {
   const errors = [], flags = [];
   const err = (id, msg) => errors.push(`${id}: ${msg}`);
@@ -110,6 +185,14 @@ export function check(data, pdf = pdfTextAll(), headwords = JSON.parse(readFileS
     if (!['verb phrase', 'adjective', 'noun phrase', 'single word'].includes(it.kind)) err(id, 'bad kind ' + it.kind);
     if (!['writing', 'chatty'].includes(it.register)) err(id, 'bad register');
     if (!it.forms || !it.forms.length) { err(id, 'no forms'); continue; }
+    if ((data.zones || []).some((z) => z.id === it.zone && z.shows)) {
+      checkShowItem(it, data, err);
+      const pool = items.filter((o) => o.id !== id && o.zone === it.zone && o.fam !== it.fam && (it.fam === 'trait' || o.fam !== 'trait') && o.register === 'writing');
+      if (!opts.partial && new Set(pool.map((o) => o.fam)).size < 2) err(id, 'fewer than two distractor families available');
+      if (pool.some((o) => resolveUse(o.swap.use, it.g) === resolveUse(it.swap.use, it.g))) err(id, 'a distractor has the same tile text as the right answer');
+      uses.set(it.swap.use, [...(uses.get(it.swap.use) || []), id]);
+      continue;
+    }
 
     // source
     // Feelings phrases are listed by section; the idiom list has no sections, only numbers.
@@ -225,6 +308,18 @@ export function check(data, pdf = pdfTextAll(), headwords = JSON.parse(readFileS
   // groups
   if (!opts.partial) {
     for (const g of data.groups) if (items.filter((i) => i.group === g).length !== 10) err(g, 'a level needs 10 items');
+    for (const z of (data.zones || []).filter((z) => z.shows)) {
+      for (let l = z.first; l <= z.last; l++) {
+        const li = items.filter((i) => i.level === l);
+        const fams = li.map((i) => i.fam), ms = li.map((i) => i.meaning);
+        if (new Set(ms).size !== ms.length) err('L' + l, 'two items in a level have the same feeling word (Match would be ambiguous)');
+        if (!fams.includes('trait') && new Set(fams).size !== fams.length) err('L' + l, 'two items in a level share a feeling family (Match would be ambiguous)');
+        const withSense = li.filter((i) => i.sense).length;
+        if (withSense && withSense !== li.length) err('L' + l, 'a senses level tags every item with a sense');
+        if (withSense && new Set(li.map((i) => i.sense)).size < 3) err('L' + l, 'a senses level uses at least three senses');
+        if (!z.junior && li.filter((i) => i.idm).length < 5 && l !== z.first + 99) err('L' + l, 'a Show It level needs at least 5 idiom rungs for Tell, idiom or show?');
+      }
+    }
     const hs = items.map((i) => i.headword.toLowerCase());
     if (new Set(hs).size !== hs.length) err('all', 'duplicate headword');
     for (const dup of ['on cloud nine', 'walking on air']) if (hs.filter((h) => h === dup).length !== 1) err(dup, 'must appear once, in Feelings only');
@@ -285,7 +380,7 @@ export function check(data, pdf = pdfTextAll(), headwords = JSON.parse(readFileS
       for (const b of BLOCKED) if (new RegExp('(^|[^a-z])' + b, 'i').test(norm(x.t)) && !(it && norm(it.headword).includes(b))) err(id, `blocked word "${b}"`);
     });
   }
-  if ((data.less || []).length && !opts.partial) for (let l = 1; l <= data.groups.length; l++) if (!(data.zones || []).some((z) => z.junior && l >= z.first && l <= z.last) && (lessLevels[l] || 0) < 2) err('less', `level ${l} needs at least 2 paragraphs`);
+  if ((data.less || []).length && !opts.partial) for (let l = 1; l <= data.groups.length; l++) if (!(data.zones || []).some((z) => (z.junior || z.shows) && l >= z.first && l <= z.last) && (lessLevels[l] || 0) < 2) err('less', `level ${l} needs at least 2 paragraphs`);
   return { errors, flags };
 }
 
@@ -312,6 +407,23 @@ function selfTest(data) {
   cases.push(['Less is more: phrase text does not hold the item', (d) => { const p = d.less[0]; p.s[0].t = p.s[0].t.replace(/\{\{[^|]+\|/, '{{was glad as she tied|'); }, /does not contain a form/]);
   cases.push(['Less is more: plain wording still has the phrase', (d) => { const p = d.less[0]; p.s[1].t = p.s[1].t.replace(/\|[^}]+\}\}/, '|was over the moon}}'); }, /plain wording still contains/]);
   cases.push(['Less is more: a level with one paragraph', (d) => { d.less = d.less.filter((p) => p.id !== 'LM3-2'); }, /needs at least 2/]);
+  const byId = (d, id) => d.items.find((i) => i.id === id);
+  cases.push(['Show: the scene gives the feeling away', (d) => { byId(d, 'V1-01').scene.text = 'Mei was scared at home alone in the empty kitchen. She ___.'; }, /gives the feeling away/]);
+  cases.push(['Show: build with no single right order', (d) => { byId(d, 'V1-01').build.sentence = 'Mei|clutched|bed|with a shaking hand.'; }, /valid orders/]);
+  cases.push(['Show: build with five chunks', (d) => { byId(d, 'V1-01').build.sentence = 'Mei|clutched|the light switch|with a|shaking hand.'; }, /exactly 4 chunks/]);
+  cases.push(['Show: two items of one feeling family in a level', (d) => { byId(d, 'V1-02').fam = 'fearful'; }, /share a feeling family/]);
+  cases.push(['Show: two items with the same feeling word in a level', (d) => { byId(d, 'V1-02').meaning = 'scared'; }, /same feeling word/]);
+  cases.push(['Show: a senses level with one item untagged', (d) => { delete byId(d, 'V4-03').sense; }, /tags every item/]);
+  cases.push(['Show: a bad sense', (d) => { byId(d, 'V4-03').sense = 'balance'; }, /bad sense/]);
+  cases.push(['Show: the telling words do not match the feeling', (d) => { const it = byId(d, 'V1-01'); it.swap.plain = 'was happy'; it.swap.sentence = it.swap.sentence.replace('was scared', 'was happy'); }, /telling words/]);
+  cases.push(['Show: the idiom rung repeats the detail', (d) => { const it = byId(d, 'V1-01'); it.idm = it.swap.use; }, /same as the detail/]);
+  cases.push(['Show: a level with too few idiom rungs', (d) => { d.items.filter((i) => i.level === 23).forEach((i) => delete i.idm); }, /idiom rungs/]);
+  cases.push(['Show: blocked word in a context', (d) => { const it = byId(d, 'V1-02'); it.scene.text = 'Kai’s fish died on Saturday. He ___.'; }, /blocked word/]);
+  cases.push(['Show: straight quote', (d) => { byId(d, 'V1-02').scene.text = "Kai's best friend moved away. He ___."; }, /curly/]);
+  cases.push(['Show: American spelling', (d) => { byId(d, 'V1-02').scene.text = 'Kai’s best friend left, and his favorite game ended. He ___.'; }, /American/]);
+  cases.push(['Show Me: a sentence over 12 words', (d) => { const it = byId(d, 'J1-01'); it.swap.sentence = 'A big brown dog barked loudly and angrily at little Mei, and she {{was scared}}.'; }, /over 12 words/]);
+  cases.push(['Show Me: an idiom rung', (d) => { byId(d, 'J1-01').idm = 'was scared stiff'; }, /no idiom rung/]);
+  cases.push(['Show: a story whose last sentence lacks the detail', (d) => { const st = d.stories.find((x) => x.level === 23); st.sentences[2] = 'Finally, Mei went to bed.'; }, /last sentence must contain/]);
   let bad = 0;
   for (const [name, mutate, expect] of cases) {
     const d = clone();

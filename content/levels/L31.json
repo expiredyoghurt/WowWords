@@ -1,0 +1,164 @@
+{
+ "group": "See and Hear",
+ "items": [
+  {
+   "hw": "heard a loud bang",
+   "forms": [
+    "heard a loud bang"
+   ],
+   "kind": "verb phrase",
+   "m": "scared",
+   "use": "heard a loud bang",
+   "g": "f",
+   "sw": "Mei was in bed in the dark, and she {{was scared}}.",
+   "sc": "Mei was in bed in the dark. She ___.",
+   "b": "Mei|heard|a loud|bang.",
+   "fam": "fearful",
+   "sense": "hear"
+  },
+  {
+   "hw": "heard the crowd cheer",
+   "forms": [
+    "heard the crowd cheer"
+   ],
+   "kind": "verb phrase",
+   "m": "happy",
+   "use": "heard the crowd cheer",
+   "g": "m",
+   "sw": "Kai’s team won the big game, and he {{was happy}}.",
+   "sc": "Kai’s team won the big game. He ___.",
+   "b": "Kai|heard|the crowd|cheer.",
+   "fam": "happy",
+   "sense": "hear"
+  },
+  {
+   "hw": "felt her fists squeeze tight",
+   "forms": [
+    "felt her fists squeeze tight"
+   ],
+   "kind": "verb phrase",
+   "m": "angry",
+   "use": "felt {his} fists squeeze tight",
+   "g": "f",
+   "sw": "A friend told a lie about Priya, and she {{was angry}}.",
+   "sc": "A friend told a lie about Priya. She ___.",
+   "b": "Priya|felt|her fists|squeeze tight.",
+   "fam": "angry",
+   "sense": "touch"
+  },
+  {
+   "hw": "watched the bus drive away",
+   "forms": [
+    "watched the bus drive away"
+   ],
+   "kind": "verb phrase",
+   "m": "sad",
+   "use": "watched the bus drive away",
+   "g": "f",
+   "sw": "Ella’s best friend waved goodbye from the bus, and she {{was sad}}.",
+   "sc": "Ella’s best friend waved goodbye from the bus. She ___.",
+   "b": "Ella|watched|the bus|drive away.",
+   "fam": "low",
+   "sense": "see"
+  },
+  {
+   "hw": "felt his legs grow heavy",
+   "forms": [
+    "felt his legs grow heavy"
+   ],
+   "kind": "verb phrase",
+   "m": "tired",
+   "use": "felt {his} legs grow heavy",
+   "g": "m",
+   "sw": "Daniel played football for two hours, and he {{was tired}}.",
+   "sc": "Daniel played football for two hours. He ___.",
+   "b": "Daniel|felt|his legs|grow heavy.",
+   "fam": "sleepy",
+   "sense": "touch"
+  },
+  {
+   "hw": "stared at the cake with wide eyes",
+   "forms": [
+    "stared at the cake with wide eyes"
+   ],
+   "kind": "verb phrase",
+   "m": "surprised",
+   "use": "stared at the cake with wide eyes",
+   "g": "f",
+   "sw": "Zara opened the door and found a party, and she {{was surprised}}.",
+   "sc": "Zara opened the door and found a party. She ___.",
+   "b": "Zara|stared|at the cake|with wide eyes.",
+   "fam": "surprised",
+   "sense": "see"
+  },
+  {
+   "hw": "felt the icy wind on his face",
+   "forms": [
+    "felt the icy wind on his face"
+   ],
+   "kind": "verb phrase",
+   "m": "cold",
+   "use": "felt the icy wind on {his} face",
+   "g": "m",
+   "sw": "Farid stood outside without a coat, and he {{was cold}}.",
+   "sc": "Farid stood outside without a coat. He ___.",
+   "b": "Farid|felt|the icy wind|on his face.",
+   "fam": "cold",
+   "sense": "touch"
+  },
+  {
+   "hw": "sniffed the hot noodles with a smile",
+   "forms": [
+    "sniffed the hot noodles with a smile"
+   ],
+   "kind": "verb phrase",
+   "m": "hungry",
+   "use": "sniffed the hot noodles with a smile",
+   "g": "f",
+   "sw": "Chloe had not had breakfast, and she {{was hungry}}.",
+   "sc": "Chloe had not had breakfast. She ___.",
+   "b": "Chloe|sniffed|the hot noodles|with a smile.",
+   "fam": "hungry",
+   "sense": "smell"
+  },
+  {
+   "hw": "felt sweat drip down her back",
+   "forms": [
+    "felt sweat drip down her back"
+   ],
+   "kind": "verb phrase",
+   "m": "hot",
+   "use": "felt sweat drip down {his} back",
+   "g": "f",
+   "sw": "Su Lin ran in the sun all day, and she {{was hot}}.",
+   "sc": "Su Lin ran in the sun all day. She ___.",
+   "b": "Su Lin|felt|sweat|drip down her back.",
+   "fam": "hot",
+   "sense": "touch"
+  },
+  {
+   "hw": "heard a tapping inside the box",
+   "forms": [
+    "heard a tapping inside the box"
+   ],
+   "kind": "verb phrase",
+   "m": "curious",
+   "use": "heard a tapping inside the box",
+   "g": "m",
+   "sw": "A strange box sat near Jun Hao, and he {{was curious}}.",
+   "sc": "A strange box sat near Jun Hao. He ___.",
+   "b": "Jun Hao|heard|a tapping|inside the box.",
+   "fam": "curious",
+   "sense": "hear"
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Mei went to bed in the dark.",
+   "Soon the house was very quiet.",
+   "Finally, Mei heard a loud bang."
+  ],
+  "phrase": 1,
+  "reason": "She goes to bed, it gets quiet, then she hears a bang."
+ }
+}

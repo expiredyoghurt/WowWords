@@ -1,0 +1,164 @@
+{
+ "group": "Body Language",
+ "items": [
+  {
+   "hw": "clutched the light switch with a shaking hand",
+   "forms": [
+    "clutched the light switch with a shaking hand"
+   ],
+   "kind": "verb phrase",
+   "m": "scared",
+   "use": "clutched the light switch with a shaking hand",
+   "g": "f",
+   "sw": "A loud bang came from the empty kitchen while Mei was home alone, and she {{was scared}}.",
+   "sc": "A loud bang came from the empty kitchen while Mei was home alone. She ___.",
+   "b": "Mei|clutched|the light switch|with a shaking hand.",
+   "fam": "fearful",
+   "idm": "had {his} heart in {his} mouth"
+  },
+  {
+   "hw": "slumped into the chair with drooping shoulders",
+   "forms": [
+    "slumped into the chair with drooping shoulders"
+   ],
+   "kind": "verb phrase",
+   "m": "sad",
+   "use": "slumped into the chair with drooping shoulders",
+   "g": "m",
+   "sw": "Kai’s best friend had moved to another country on Saturday, and he {{was sad}}.",
+   "sc": "Kai’s best friend had moved to another country on Saturday. He ___.",
+   "b": "Kai|slumped|into the chair|with drooping shoulders.",
+   "fam": "low",
+   "idm": "was down in the dumps"
+  },
+  {
+   "hw": "stamped across the room with clenched fists",
+   "forms": [
+    "stamped across the room with clenched fists"
+   ],
+   "kind": "verb phrase",
+   "m": "angry",
+   "use": "stamped across the room with clenched fists",
+   "g": "f",
+   "sw": "Priya’s brother ripped her drawing in half on purpose, and she {{was angry}}.",
+   "sc": "Priya’s brother ripped her drawing in half on purpose. She ___.",
+   "b": "Priya|stamped|across the room|with clenched fists.",
+   "fam": "angry",
+   "idm": "saw red"
+  },
+  {
+   "hw": "bounced on the spot all through lunch",
+   "forms": [
+    "bounced on the spot all through lunch"
+   ],
+   "kind": "verb phrase",
+   "m": "excited",
+   "use": "bounced on the spot all through lunch",
+   "g": "m",
+   "sw": "Ravi’s class was going to the zoo the very next morning, and he {{was excited}}.",
+   "sc": "Ravi’s class was going to the zoo the very next morning. He ___.",
+   "b": "Ravi|bounced|on the spot|all through lunch.",
+   "fam": "happy",
+   "idm": "was bouncing off the walls"
+  },
+  {
+   "hw": "leaned against the wall with drooping eyelids",
+   "forms": [
+    "leaned against the wall with drooping eyelids"
+   ],
+   "kind": "verb phrase",
+   "m": "tired",
+   "use": "leaned against the wall with drooping eyelids",
+   "g": "f",
+   "sw": "Aisyah had stayed up until midnight finishing her project, and she {{was tired}}.",
+   "sc": "Aisyah had stayed up until midnight finishing her project. She ___.",
+   "b": "Aisyah|leaned|against the wall|with drooping eyelids.",
+   "fam": "sleepy",
+   "idm": "was running on empty"
+  },
+  {
+   "hw": "gasped with both hands over her mouth",
+   "forms": [
+    "gasped with both hands over her mouth"
+   ],
+   "kind": "verb phrase",
+   "m": "surprised",
+   "use": "gasped with both hands over {his} mouth",
+   "g": "f",
+   "sw": "A cake with candles suddenly appeared when Hui Min opened the classroom door, and she {{was surprised}}.",
+   "sc": "A cake with candles suddenly appeared when Hui Min opened the classroom door. She ___.",
+   "b": "Hui Min|gasped|with both hands|over her mouth.",
+   "fam": "surprised",
+   "idm": "was taken aback"
+  },
+  {
+   "hw": "blew on his fingers and stamped his feet",
+   "forms": [
+    "blew on his fingers and stamped his feet"
+   ],
+   "kind": "verb phrase",
+   "m": "cold",
+   "use": "blew on {his} fingers and stamped {his} feet",
+   "g": "m",
+   "sw": "Farid waited at the bus stop in pouring rain without a jacket, and he {{was cold}}.",
+   "sc": "Farid waited at the bus stop in pouring rain without a jacket. He ___.",
+   "b": "Farid|blew|on his fingers|and stamped his feet.",
+   "fam": "cold",
+   "idm": "was chilled to the bone"
+  },
+  {
+   "hw": "pressed a hand against her rumbling stomach",
+   "forms": [
+    "pressed a hand against her rumbling stomach"
+   ],
+   "kind": "verb phrase",
+   "m": "hungry",
+   "use": "pressed a hand against {his} rumbling stomach",
+   "g": "f",
+   "sw": "Zara had skipped breakfast and lunch was still an hour away, and she {{was hungry}}.",
+   "sc": "Zara had skipped breakfast and lunch was still an hour away. She ___.",
+   "b": "Zara|pressed|a hand|against her rumbling stomach.",
+   "fam": "hungry",
+   "idm": "could eat a horse"
+  },
+  {
+   "hw": "leaned closer with his head tilted",
+   "forms": [
+    "leaned closer with his head tilted"
+   ],
+   "kind": "verb phrase",
+   "m": "curious",
+   "use": "leaned closer with {his} head tilted",
+   "g": "m",
+   "sw": "Jun Hao spotted a mysterious box under the teacher’s desk, and he {{was curious}}.",
+   "sc": "Jun Hao spotted a mysterious box under the teacher’s desk. He ___.",
+   "b": "Jun Hao|leaned|closer|with his head tilted.",
+   "fam": "curious",
+   "idm": "was itching to find out"
+  },
+  {
+   "hw": "fanned her face with a floppy hat",
+   "forms": [
+    "fanned her face with a floppy hat"
+   ],
+   "kind": "verb phrase",
+   "m": "hot",
+   "use": "fanned {his} face with a floppy hat",
+   "g": "f",
+   "sw": "Su Lin had played football under the midday sun for an hour, and she {{was hot}}.",
+   "sc": "Su Lin had played football under the midday sun for an hour. She ___.",
+   "b": "Su Lin|fanned|her face|with a floppy hat.",
+   "fam": "hot",
+   "idm": "was sweating buckets"
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Mei was home alone on a quiet evening.",
+   "Then a loud bang came from the kitchen.",
+   "Finally, Mei clutched the light switch with a shaking hand."
+  ],
+  "phrase": 1,
+  "reason": "She is alone, hears a bang, then shows she is scared."
+ }
+}

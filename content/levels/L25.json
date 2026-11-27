@@ -1,0 +1,160 @@
+{
+ "group": "Action",
+ "items": [
+  {
+   "hw": "ran down the lane without looking back",
+   "forms": [
+    "ran down the lane without looking back"
+   ],
+   "kind": "verb phrase",
+   "m": "scared",
+   "use": "ran down the lane without looking back",
+   "g": "m",
+   "sw": "Ravi heard heavy footsteps behind him in the empty car park, and he {{was scared}}.",
+   "sc": "Ravi heard heavy footsteps behind him in the empty car park. He ___.",
+   "b": "Ravi|ran|down the lane|without looking back.",
+   "fam": "fearful",
+   "idm": "took to {his} heels"
+  },
+  {
+   "hw": "buried her face in the pillow",
+   "forms": [
+    "buried her face in the pillow"
+   ],
+   "kind": "verb phrase",
+   "m": "sad",
+   "use": "buried {his} face in the pillow",
+   "g": "f",
+   "sw": "Aisyah’s favourite toy was lost on the bus and never found, and she {{was sad}}.",
+   "sc": "Aisyah’s favourite toy was lost on the bus and never found. She ___.",
+   "b": "Aisyah|buried|her face|in the pillow.",
+   "fam": "low",
+   "idm": "was in floods of tears"
+  },
+  {
+   "hw": "slammed the book onto the desk",
+   "forms": [
+    "slammed the book onto the desk"
+   ],
+   "kind": "verb phrase",
+   "m": "angry",
+   "use": "slammed the book onto the desk",
+   "g": "f",
+   "sw": "Zara’s group partner had not done any of the project work, and she {{was angry}}.",
+   "sc": "Zara’s group partner had not done any of the project work. She ___.",
+   "b": "Zara|slammed|the book|onto the desk.",
+   "fam": "angry",
+   "idm": "blew {his} top"
+  },
+  {
+   "hw": "raced to the field with a loud cheer",
+   "forms": [
+    "raced to the field with a loud cheer"
+   ],
+   "kind": "verb phrase",
+   "m": "excited",
+   "use": "raced to the field with a loud cheer",
+   "g": "m",
+   "sw": "Jun Hao heard the bell for the start of sports day, and he {{was excited}}.",
+   "sc": "Jun Hao heard the bell for the start of sports day. He ___.",
+   "b": "Jun Hao|raced|to the field|with a loud cheer.",
+   "fam": "happy",
+   "idm": "was like a kid in a sweet shop"
+  },
+  {
+   "hw": "collapsed onto a bench with a long sigh",
+   "forms": [
+    "collapsed onto a bench with a long sigh"
+   ],
+   "kind": "verb phrase",
+   "m": "tired",
+   "use": "collapsed onto a bench with a long sigh",
+   "g": "f",
+   "sw": "Su Lin had trekked up the steep trail for four hours with her heavy bag, and she {{was tired}}.",
+   "sc": "Su Lin had trekked up the steep trail for four hours with her heavy bag. She ___.",
+   "b": "Su Lin|collapsed|onto a bench|with a long sigh.",
+   "fam": "sleepy",
+   "idm": "was out on {his} feet"
+  },
+  {
+   "hw": "jumped in his seat and dropped his pencil",
+   "forms": [
+    "jumped in his seat and dropped his pencil"
+   ],
+   "kind": "verb phrase",
+   "m": "surprised",
+   "use": "jumped in {his} seat and dropped {his} pencil",
+   "g": "m",
+   "sw": "A balloon burst right behind Dev during quiet reading time, and he {{was surprised}}.",
+   "sc": "A balloon burst right behind Dev during quiet reading time. He ___.",
+   "b": "Dev|jumped|in his seat|and dropped his pencil.",
+   "fam": "surprised",
+   "idm": "nearly jumped out of {his} skin"
+  },
+  {
+   "hw": "rubbed her hands over a small heater",
+   "forms": [
+    "rubbed her hands over a small heater"
+   ],
+   "kind": "verb phrase",
+   "m": "cold",
+   "use": "rubbed {his} hands over a small heater",
+   "g": "f",
+   "sw": "Ella came in from the snowy mountain path without her gloves, and she {{was cold}}.",
+   "sc": "Ella came in from the snowy mountain path without her gloves. She ___.",
+   "b": "Ella|rubbed|her hands|over a small heater.",
+   "fam": "cold"
+  },
+  {
+   "hw": "wolfed down his noodles in three big bites",
+   "forms": [
+    "wolfed down his noodles in three big bites"
+   ],
+   "kind": "verb phrase",
+   "m": "hungry",
+   "use": "wolfed down {his} noodles in three big bites",
+   "g": "m",
+   "sw": "Raj had skipped lunch and now the food stall was finally open, and he {{was hungry}}.",
+   "sc": "Raj had skipped lunch and now the food stall was finally open. He ___.",
+   "b": "Raj|wolfed|down his noodles|in three big bites.",
+   "fam": "hungry"
+  },
+  {
+   "hw": "crept closer and tapped on the wood",
+   "forms": [
+    "crept closer and tapped on the wood"
+   ],
+   "kind": "verb phrase",
+   "m": "curious",
+   "use": "crept closer and tapped on the wood",
+   "g": "f",
+   "sw": "Alya found a tiny door hidden behind the bookshelf in the library, and she {{was curious}}.",
+   "sc": "Alya found a tiny door hidden behind the bookshelf in the library. She ___.",
+   "b": "Alya|crept|closer|and tapped on the wood.",
+   "fam": "curious"
+  },
+  {
+   "hw": "peeled off his jumper and fanned his face",
+   "forms": [
+    "peeled off his jumper and fanned his face"
+   ],
+   "kind": "verb phrase",
+   "m": "hot",
+   "use": "peeled off {his} jumper and fanned {his} face",
+   "g": "m",
+   "sw": "The fans broke in Ben’s classroom on the hottest day of the year, and he {{was hot}}.",
+   "sc": "The fans broke in Ben’s classroom on the hottest day of the year. He ___.",
+   "b": "Ben|peeled|off his jumper|and fanned his face.",
+   "fam": "hot"
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Ravi walked through the empty car park.",
+   "Then he heard heavy footsteps behind him.",
+   "Finally, Ravi ran down the lane without looking back."
+  ],
+  "phrase": 1,
+  "reason": "He walks, hears footsteps, then runs because he is scared."
+ }
+}

@@ -9,12 +9,15 @@ import { HttpError, json, readJson, clientIp, rateLimited, clip } from './util.j
 export const MAX_CLASSES_PER_TEACHER = 30;
 export const MAX_PUPILS_PER_CLASS = 80;
 
-// Levels 1 to 8 are the Feelings zone (one feeling each); levels 9 to 16 are the Idioms zone.
+// Levels 1 to 8 are the Feelings zone (one feeling each); 9 to 16 Idioms; 17 to 22 Words; 23 to 28 Show It; 29 to 31 Show Me.
 export const LEVEL_NAMES = {
   1: 'Happy', 2: 'Sad', 3: 'Angry', 4: 'Scared', 5: 'Surprised', 6: 'Excited', 7: 'Hurt', 8: 'Tired',
   9: 'Easy and Excellent', 10: 'Hard Work', 11: 'Secrets and Talk', 12: 'Tempers', 13: 'Friends and Fairness', 14: 'Chances and Plans', 15: 'Knowing and Learning', 16: 'Everyday Life',
-  17: 'Size and Things', 18: 'Feeling Words', 19: 'Looks and Feels', 20: 'Moving', 21: 'Speaking', 22: 'Eating and Looking'
+  17: 'Size and Things', 18: 'Feeling Words', 19: 'Looks and Feels', 20: 'Moving', 21: 'Speaking', 22: 'Eating and Looking',
+  23: 'Body Language', 24: 'Face and Voice', 25: 'Action', 26: 'Senses', 27: 'Setting and Weather', 28: 'Small Details',
+  29: 'My Body', 30: 'What I Do', 31: 'See and Hear'
 };
+const isJuniorLevel = (k) => (k >= 17 && k <= 22) || k >= 29; // Words and Show Me are the P2/P3 zones
 const TOP_MISSES = 3; // the phrases a pupil misses most
 
 export async function teacherLogin(request, env) {
@@ -201,11 +204,11 @@ async function classTable(env, classId) {
     return { id: p.id, name: p.name, levels, lastPlayed: l ? l.last : null, rounds: l ? l.rounds : 0, topMisses: top, ahead };
   });
   const cells = (heat.results || []).map((r) => ({ id: r.item_id, attempts: r.attempts, misses: r.misses || 0, pupils: r.pupils || 0 }));
-  // A junior class shows the Words levels (17 to 22), every other class shows Feelings and Idioms (1 to 16); either adds any other level a pupil has played, since all zones can be played.
+  // A junior class shows the Words and Show Me levels (17 to 22, 29 to 31), every other class shows Feelings, Idioms and Show It (1 to 16, 23 to 28); either adds any other level a pupil has played, since all zones can be played.
   const played = new Set();
   for (const r of rows) for (const k of Object.keys(r.levels)) played.add(+k);
   const levels = {};
-  for (const [k, v] of Object.entries(LEVEL_NAMES)) if ((+k >= 17) === junior || played.has(+k)) levels[k] = v;
+  for (const [k, v] of Object.entries(LEVEL_NAMES)) if (isJuniorLevel(+k) === junior || played.has(+k)) levels[k] = v;
   return json({ junior, levels, rows, heat: cells });
 }
 

@@ -4,8 +4,8 @@
   'use strict';
   var D = window.WW, U = D.u;
   var CLASS_KEY = 'ww.class', OUTBOX_KEY = 'ww.outbox';
-  var LEVELS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22], ACTIVITIES = ['swap', 'match', 'scene', 'build', 'story', 'less'];
-  var ITEM_ID = /^([FI][1-8]|W[1-6])-\d{2}$/;
+  var LEVELS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31], ACTIVITIES = ['swap', 'match', 'scene', 'build', 'story', 'less', 'rung', 'senses'];
+  var ITEM_ID = /^([FI][1-8]|W[1-6]|V[1-6]|J[1-3])-\d{2}$/;
   var session = null, flushing = false;
 
   function read(key, fallback) {
@@ -18,14 +18,24 @@
 
   /* Same logic as src/progress.js on the server (a test checks they agree). */
   function sanitize(raw) {
-    var d = raw && typeof raw === 'object' ? raw : {}, out = { v: 1, levels: {}, cards: {}, missed: {}, seen: {}, wisely: {}, rounds: 0 };
+    var d = raw && typeof raw === 'object' ? raw : {}, out = { v: 1, levels: {}, cards: {}, missed: {}, seen: {}, wisely: {}, rounds: 0, pet: { c: 0, w: '', set: false } };
     LEVELS.forEach(function (l) { var v = d.levels && d.levels[l]; if (v && v.done) out.levels[l] = { done: true, stars: Math.max(1, cap(v.stars, 3)) }; });
     Object.keys(d.cards && typeof d.cards === 'object' ? d.cards : {}).forEach(function (k) { if (ITEM_ID.test(k) && d.cards[k]) out.cards[k] = 1; });
     Object.keys(d.missed && typeof d.missed === 'object' ? d.missed : {}).forEach(function (k) { if (ITEM_ID.test(k) && cap(d.missed[k], 999)) out.missed[k] = cap(d.missed[k], 999); });
     ACTIVITIES.forEach(function (a) { if (d.seen && d.seen[a]) out.seen[a] = true; });
     [2, 5].forEach(function (l) { if (d.wisely && d.wisely[l]) out.wisely[l] = true; });
     out.rounds = cap(d.rounds, 99999);
+    out.pet = cleanPet(d.pet, out.cards);
     return out;
+  }
+  var ZONE_OF_PREFIX = { F: 'feelings', I: 'idioms', W: 'words', V: 'show', J: 'showjr' };
+  var ACCESSORY_AT = { heart: ['feelings', 24], bubble: ['idioms', 24], wings: ['words', 18], glasses: ['show', 18], lantern: ['showjr', 9] };
+  function cleanPet(raw, cards) {
+    var d = raw && typeof raw === 'object' ? raw : {}, pet = { c: cap(d.c, 3), w: '', set: !!d.set }, zc = {};
+    Object.keys(cards).forEach(function (id) { var z = ZONE_OF_PREFIX[id.charAt(0)]; if (z) zc[z] = (zc[z] || 0) + 1; });
+    var rule = ACCESSORY_AT[d.w];
+    if (rule && (zc[rule[0]] || 0) >= rule[1]) pet.w = d.w;
+    return pet;
   }
   function union(a, b) { var o = {}; Object.keys(a).concat(Object.keys(b)).forEach(function (k) { o[k] = 1; }); return Object.keys(o); }
   function merge(a, b) {
@@ -36,6 +46,7 @@
     ACTIVITIES.forEach(function (k) { if (x.seen[k] || y.seen[k]) out.seen[k] = true; });
     [2, 5].forEach(function (l) { if (x.wisely[l] || y.wisely[l]) out.wisely[l] = true; });
     out.rounds = Math.max(x.rounds, y.rounds);
+    out.pet = cleanPet(y.pet.set ? y.pet : x.pet, out.cards);
     return out;
   }
 

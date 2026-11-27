@@ -3,7 +3,7 @@
   'use strict';
   var D = window.WW, h = D.u.h, U = D.u, E = D.engine, A = D.art, ACT = D.act;
   var DATA = window.WW_DATA, ix = E.index(DATA);
-  var VERSION = '0.6.0';
+  var VERSION = '0.8.0';
   var root = null, R = null, holdTimer = null;
   var HOLD_MS = window.WW_HOLD_MS || 3000;
   var ZKEY = 'ww.zone', zoneId = null;
@@ -13,9 +13,13 @@
     5: 'Surprised has many sudden phrases.', 6: 'Excited has many bouncy phrases.', 7: 'Hurt has many sharp phrases.', 8: 'Tired has many sleepy phrases.',
     9: 'Easy and Excellent has many shining phrases.', 10: 'Hard Work has many busy phrases.', 11: 'Secrets and Talk has many whispering phrases.', 12: 'Tempers has many stormy phrases.',
     17: 'Size and Things has many describing words.', 18: 'Feeling Words has many strong feelings.', 19: 'Looks and Feels has many sense words.', 20: 'Moving has many action words.', 21: 'Speaking has many talking words.', 22: 'Eating and Looking has many busy words.',
+    23: 'Hands, feet and shoulders can show a feeling.', 24: 'Faces and voices can show a feeling.', 25: 'What a person does can show a feeling.', 26: 'Eyes, ears, nose, skin and tongue can show a feeling.', 27: 'Weather and places can show a feeling.', 28: 'A small detail can show what a person is like.',
+    29: 'My body can show a feeling.', 30: 'What I do can show a feeling.', 31: 'What I see and hear can show a feeling.',
     13: 'Friends and Fairness has many friendly phrases.', 14: 'Chances and Plans has many lucky phrases.', 15: 'Knowing and Learning has many clever phrases.', 16: 'Everyday Life has many handy phrases.'
   };
-  var LEARN2 = 'Swap plain words for one that fits.';
+  var LEARN2 = 'Swap plain words for one that fits.', LEARN2_SHOW = 'Show it. Do not just tell it.';
+  function zoneOfItem(it) { return E.zoneOf(it.level); }
+  function showsItem(it) { return !!zoneOfItem(it).shows; }
   var WISELY = 'One good phrase is plenty. Pick it with care, only where it fits. Chatty phrases belong in speech.';
 
   function prog() { return U.load(); }
@@ -56,8 +60,14 @@
   function homeBtn(to) { return h('button', { type: 'button', class: 'btn icon home', 'aria-label': 'Home', onclick: function () { R = null; (to || goHome)(); } }, A.icon('home')); }
   function topbar(opts) {
     opts = opts || {};
-    return h('header', { class: 'topbar' }, opts.home ? homeBtn(opts.homeTo) : h('span', { class: 'spacer' }), opts.mid || h('span', { class: 'spacer' }), opts.help ? helpBtn(opts.help) : null, opts.motion ? motionBtn() : null, muteBtn());
+    return h('header', { class: 'topbar' }, opts.home ? homeBtn(opts.homeTo) : opts.pet ? petBtn() : h('span', { class: 'spacer' }), opts.mid || h('span', { class: 'spacer' }), opts.help ? helpBtn(opts.help) : null, opts.motion ? motionBtn() : null, muteBtn());
   }
+  /* The book friend on its own button, top left of Home. Still (no animation) when calm mode is on. */
+  function petPicture(big) {
+    var c = E.companion(prog());
+    return A.companion({ c: c.colour, stage: c.stage, w: c.worn, gold: c.gold, pose: big ? 'wave' : 'still' });
+  }
+  function petBtn() { return h('button', { type: 'button', class: 'btn icon pet-btn', 'aria-label': 'My book friend', onclick: function () { U.play('tap'); companionScreen(goHome); } }, petPicture(false)); }
   function btn(label, kind, onclick, extra) { return h('button', Object.assign({ type: 'button', class: 'btn ' + kind, onclick: onclick }, extra || {}), label); }
   function stars(n, small) {
     var w = h('span', { class: 'stars' + (small ? ' small' : ''), role: 'img', 'aria-label': n + ' of 3 stars' });
@@ -152,7 +162,7 @@
     if (E.visibleZones().length < 2) return null;
     return h('div', { class: 'zones', role: 'group', 'aria-label': 'Pick a zone' }, E.visibleZones().map(function (z) {
       var on = z.id === zone.id;
-      return h('button', { type: 'button', class: 'btn zone' + (on ? ' on' : ''), 'aria-pressed': on ? 'true' : 'false', 'data-zone': z.id, onclick: function () { U.play('tap'); setZone(z); goHome(); } }, z.name);
+      return h('button', { type: 'button', class: 'btn zone' + (on ? ' on' : ''), 'aria-pressed': on ? 'true' : 'false', 'data-zone': z.id, onclick: function () { U.play('tap'); setZone(z); goHome(); } }, h('span', { class: 'zicon', 'aria-hidden': 'true' }, A.icon('z' + z.id)), z.name);
     }));
   }
   function goHome() {
@@ -171,9 +181,11 @@
     var who = D.net.pupil();
     var badge = D.net.junior() && E.wordsComplete(p) ? h('span', { class: 'badge-chip', role: 'img', 'aria-label': E.BADGE_NAME + ' badge' }, A.rosette()) : null;
     var chip = who ? h('button', { type: 'button', class: 'btn chip', 'aria-label': 'Not ' + who.name + '? Tap to change.', onclick: signOutToWelcome }, h('span', { class: 'chip-name' }, who.name)) : null;
-    show('home', topbar({ mid: chip, motion: true }), [
-      badge, zonePicker(zone), instruction('Tap a stone.', 'tap'), path,
-      h('div', { class: 'foot row' }, btn('Practise', 'primary', function () { U.play('tap'); startRound('practise', 0); }), btn('Phrase Book', 'secondary', function () { U.play('tap'); book(); }), btn('About', 'secondary', function () { U.play('tap'); about(goHome); }))
+    var go = E.continueLevel(p, zone);
+    var contBtn = go ? btn('Continue', 'primary go-on', function () { U.play('tap'); if (p.levels[go] && p.levels[go].done) startRound('level', go); else learn(go); }, { 'aria-label': 'Continue: level ' + zlevel(go) + ', ' + nameOf(go), id: 'continue' }) : null;
+    show('home', topbar({ mid: chip, motion: true, pet: true }), [
+      badge, zonePicker(zone), contBtn, instruction('Tap a stone.', 'tap'), path,
+      h('div', { class: 'foot' }, h('div', { class: 'foot row' }, btn('Practise', contBtn ? 'secondary' : 'primary', function () { U.play('tap'); startRound('practise', 0); }), btn('Phrase Book', 'secondary', function () { U.play('tap'); book(); }), btn('About', 'secondary', function () { U.play('tap'); about(goHome); })))
     ]);
   }
 
@@ -187,11 +199,11 @@
   function learn(l) {
     setZone(E.zoneOf(l));
     var go = function () { U.play('tap'); startRound('level', l); };
-    var text = LEARN[l] + ' ' + LEARN2;
+    var l2 = E.zoneOf(l).shows ? LEARN2_SHOW : LEARN2, text = LEARN[l] + ' ' + l2;
     show('learn', topbar({ home: true }), [
       h('div', { class: 'title-row' }, h('div', { class: 'mascot-wrap', 'aria-hidden': 'true' }, A.mascot('point')), h('h1', { class: 'title' }, 'Level ' + zlevel(l) + ': ' + nameOf(l))),
       learnExample(l),
-      h('div', { class: 'instruction learn-lines' }, speakBtn(text), h('div', {}, h('p', { class: 'itext' }, LEARN[l]), h('p', { class: 'itext' }, LEARN2))),
+      h('div', { class: 'instruction learn-lines' }, speakBtn(text), h('div', {}, h('p', { class: 'itext' }, LEARN[l]), h('p', { class: 'itext' }, l2))),
       h('div', { class: 'foot' }, btn('Play', 'primary', go))
     ]);
   }
@@ -209,7 +221,7 @@
     return w;
   }
   function meaningLine(ids) {
-    return ids.map(function (id) { var it = ix.byId[id]; return h('span', { class: 'fb-answer' }, h('b', {}, it.headword), ' means ', it.meaning + '.'); });
+    return ids.map(function (id) { var it = ix.byId[id]; return h('span', { class: 'fb-answer' }, h('b', {}, it.headword), showsItem(it) ? ' shows that someone is ' : ' means ', it.meaning + '.'); });
   }
 
   function renderQuestion() {
@@ -251,7 +263,8 @@
     function check() {
       if (R.resolved) return;
       var ok, info = null, resp = act.response();
-      if (q.kind === 'swap' || q.kind === 'scene') { if (resp == null) return nudge(); ok = E.checkTile(q, resp) === 'ok'; }
+      if (q.kind === 'swap' || q.kind === 'scene' || q.kind === 'senses') { if (resp == null) return nudge(); ok = E.checkTile(q, resp) === 'ok'; }
+      else if (q.kind === 'rung') { info = E.checkRung(q, resp); if (info.status === 'incomplete') return nudge(); ok = info.status === 'ok'; }
       else if (q.kind === 'less') { info = E.checkLess(q, resp); if (info.status === 'incomplete') return nudge(); ok = info.status === 'ok'; }
       else { info = E.checkSeq(q, resp); if (info.status === 'incomplete') return nudge(); ok = info.status === 'ok'; }
       var out = E.attempt(q, ok);
@@ -260,12 +273,12 @@
         var hnt = E.hint(ix, q, resp);
         act.showWrong(info); U.play('wrong');
         if (hnt && hnt.type === 'prefix' && act.showHint) act.showHint(hnt);
-        setFeedback('wrong', 'Nearly! Try again.', hnt && hnt.type === 'meaning' ? [h('span', { class: 'fb-answer hint' }, h('b', {}, 'Hint: '), 'it means ' + hnt.text + '.')] : hnt && hnt.type === 'prefix' ? [h('span', { class: 'fb-answer hint' }, h('b', {}, 'Hint: '), 'the start is in place.')] : []);
+        setFeedback('wrong', 'Nearly! Try again.', hnt && hnt.type === 'meaning' ? [h('span', { class: 'fb-answer hint' }, h('b', {}, 'Hint: '), (q.shows ? 'look for someone who is ' : 'it means ') + hnt.text + '.')] : hnt && hnt.type === 'note' ? [h('span', { class: 'fb-answer hint' }, h('b', {}, 'Hint: '), hnt.text)] : hnt && hnt.type === 'prefix' ? [h('span', { class: 'fb-answer hint' }, h('b', {}, 'Hint: '), 'the start is in place.')] : []);
         if (q.kind === 'swap') setInstruction(1);
       }
       else {
         act.showRight();
-        var ans = q.kind === 'less' ? h('span', { class: 'fb-answer' }, q.sentences[q.keep].before + q.sentences[q.keep].phrase + q.sentences[q.keep].after) : q.kind === 'swap' ? h('span', { class: 'fb-answer' }, q.before + q.tiles[q.right].text + q.after) : q.kind === 'scene' ? h('span', { class: 'fb-answer' }, q.before + q.tiles[q.right].text + q.after) : h('span', { class: 'fb-answer' }, (q.kind === 'story' ? q.answer : q.chunks).join(' '));
+        var ans = q.kind === 'less' ? h('span', { class: 'fb-answer' }, q.sentences[q.keep].before + q.sentences[q.keep].phrase + q.sentences[q.keep].after) : q.kind === 'swap' ? h('span', { class: 'fb-answer' }, q.before + q.tiles[q.right].text + q.after) : q.kind === 'scene' ? h('span', { class: 'fb-answer' }, q.before + q.tiles[q.right].text + q.after) : q.kind === 'rung' ? h('span', { class: 'fb-answer' }, 'Top to bottom: ' + q.rows.map(function (r) { return r.label; }).join(', ') + '.') : q.kind === 'senses' ? h('span', { class: 'fb-answer' }, q.before + q.detail + q.after + ' It uses ' + q.tiles[q.right].text.toLowerCase() + '.') : h('span', { class: 'fb-answer' }, (q.kind === 'story' ? q.answer : q.chunks).join(' '));
         setFeedback('look', 'Look:', [ans].concat(meaningLine(q.itemIds))); resolve();
       }
     }
@@ -291,6 +304,8 @@
     D.app._act = act;
     show('round', top, [insEl, h('div', { class: 'task ' + q.kind }, act.el), fb, foot]);
     if (D.net.junior()) U.speak(qSpeech(q));
+    R.helped = R.helped || {};
+    if (!p.seen[q.kind] && !R.helped[q.kind] && !window.WW_NO_HOWTO) { R.helped[q.kind] = true; openHelp(q.kind, true); }
     var reset = function () { if (idleTimer || !R || !R.resolved) scheduleIdle(); };
     root.firstChild.addEventListener('pointerdown', reset); root.firstChild.addEventListener('keydown', reset); root.firstChild.addEventListener('click', reset);
     scheduleIdle();
@@ -303,12 +318,16 @@
     scene: [['Read the sentence.', 'blank'], ['Pick the phrase that fits.', 'tile'], ['Tap Check.', 'check']],
     build: [['Tap the first chunk.', 'chunk1'], ['Tap the rest in order.', 'chunks'], ['Tap Check.', 'check']],
     story: [['Read each sentence.', 'lines'], ['Tap them in order.', 'chunks'], ['Tap Check.', 'check']],
-    less: [['Tap the extra phrases.', 'rowout'], ['Keep the best one.', 'rowkeep'], ['Tap Check.', 'check']]
+    less: [['Tap the extra phrases.', 'rowout'], ['Keep the best one.', 'rowkeep'], ['Tap Check.', 'check']],
+    rung: [['Read each sentence.', 'lines'], ['Tap Tell, Idiom or Show.', 'labels'], ['Tap Check.', 'check']],
+    senses: [['Read the sentence.', 'blank'], ['Tap the sense.', 'tile3'], ['Tap Check.', 'check']]
   };
   function mockFor(kind) {
     var t = function (txt, cls) { return h('span', { class: 'mt ' + (cls || '') }, txt); };
     switch (kind) {
       case 'plain': return h('span', { class: 'mock' }, 'Mei was ', t('happy', 'u'), '.');
+      case 'labels': return h('span', { class: 'mock' }, t('Tell', 'on'), ' ', t('Idiom', ''), ' ', t('Show', ''));
+      case 'tile3': return h('span', { class: 'mock' }, t('Sound', 'on'));
       case 'tile': return h('span', { class: 'mock' }, t('over the moon', 'on'));
       case 'tile2': return h('span', { class: 'mock' }, t('over the moon', 'on'), ' ', A.icon('match'), ' ', t('very glad', 'on'));
       case 'pairs': return h('span', { class: 'mock' }, t('✓ ✓ ✓ ✓', 'ok'));
@@ -328,10 +347,10 @@
       if (on) { el.setAttribute('inert', ''); el.setAttribute('aria-hidden', 'true'); } else { el.removeAttribute('inert'); el.removeAttribute('aria-hidden'); }
     });
   }
-  function openHelp(kind) {
+  function openHelp(kind, auto) {
     var steps = HELP[kind], spoken = steps.map(function (x) { return x[0]; }).join(' ');
     var prev = document.activeElement, screen = root.firstChild;
-    var close = function () { setInert(screen, false); if (dlg.parentNode) dlg.parentNode.removeChild(dlg); U.stopSpeaking(); document.removeEventListener('keydown', onKey); if (R) scheduleIdle(); try { if (prev) prev.focus(); } catch (e) { /* ignore */ } };
+    var close = function () { if (auto) { var pp = prog(); if (!pp.seen[kind]) { pp.seen[kind] = true; U.save(); } } setInert(screen, false); if (dlg.parentNode) dlg.parentNode.removeChild(dlg); U.stopSpeaking(); document.removeEventListener('keydown', onKey); if (R) scheduleIdle(); try { if (prev) prev.focus(); } catch (e) { /* ignore */ } };
     var onKey = function (e) { if (e.key === 'Escape') close(); };
     var list = h('ol', { class: 'demo' });
     steps.forEach(function (st, i) {
@@ -346,6 +365,7 @@
     screen.appendChild(dlg); setInert(screen, true); U.refreshSpeakers(); stopIdle();
     try { dlg.querySelector('#help-close').focus(); } catch (e) { /* ignore */ }
     D.app._closeHelp = close;
+    if (auto && D.net.junior()) U.speak(spoken);
   }
 
   /* ---------- The glow: after a pause with no taps, the thing to tap pulses ---------- */
@@ -357,8 +377,8 @@
     idleTimer = setTimeout(function () {
       if (!R || !R.q || R.resolved || document.querySelector('.overlay')) return;
       var q = R.q, resp = D.app._act && D.app._act.response ? D.app._act.response() : null;
-      var ready = q.kind === 'match' ? false : q.kind === 'swap' || q.kind === 'scene' ? resp != null : q.kind === 'less' ? resp.length >= 2 : resp.length >= (q.kind === 'story' ? q.answer : q.chunks).length;
-      var sel = ready ? '#primary' : q.kind === 'swap' ? (document.querySelector('.tiles').hidden ? '.plain' : '.tile.phrase:not(:disabled)') : q.kind === 'scene' ? '.tile.phrase:not(:disabled)'
+      var ready = q.kind === 'match' ? false : q.kind === 'rung' ? resp.every(function (x) { return x != null; }) : q.kind === 'swap' || q.kind === 'scene' || q.kind === 'senses' ? resp != null : q.kind === 'less' ? resp.length >= 2 : resp.length >= (q.kind === 'story' ? q.answer : q.chunks).length;
+      var sel = ready ? '#primary' : q.kind === 'swap' ? (document.querySelector('.tiles').hidden ? '.plain' : '.tile.phrase:not(:disabled)')   : q.kind === 'scene' || q.kind === 'senses' ? '.tile.phrase:not(:disabled)' : q.kind === 'rung' ? '.rungrow .tile.lab:not(:disabled)'
         : q.kind === 'match' ? '.col.phrases .tile:not(:disabled)' : q.kind === 'less' ? '.less .tile:not(:disabled)' : '.tray .tile:not(:disabled)';
       var els = document.querySelectorAll(sel);
       for (var i = 0; i < els.length; i++) els[i].classList.add('glow');
@@ -373,7 +393,7 @@
   /* ---------- Round end ---------- */
   function endRound() {
     var p = prog(), round = R.round, mode = R.mode, level = R.level;
-    var hadBadge = D.net.junior() && E.wordsComplete(p);
+    var hadBadge = D.net.junior() && E.wordsComplete(p), petBefore = E.companion(p);
     var out = E.applyRound(p, round), nextLevel = mode === 'level' ? E.nextInZone(level) : 0, unlockedNext = !!nextLevel && p.levels[level].stars >= 1;
     U.save();
     if (D.net.signedIn()) {
@@ -384,6 +404,9 @@
     R = null;
     var newBadge = D.net.junior() && !hadBadge && E.wordsComplete(p);
     if (newBadge) E.setActiveZones(E.juniorZones(p));
+    var petAfter = E.companion(p), petNews = [];
+    if (petAfter.stage > petBefore.stage) petNews.push('Your book friend is now a ' + petAfter.stageName + '!');
+    petAfter.acc.forEach(function (a, i) { if (a.unlocked && !petBefore.acc[i].unlocked) petNews.push('New: ' + a.name + '!'); });
     U.play('star'); if (out.newCards.length) setTimeout(function () { U.play('card'); }, 500);
     var chips = h('div', { class: 'chips', role: 'list', 'aria-label': 'New cards' });
     out.newCards.forEach(function (id) { chips.appendChild(h('span', { class: 'chip-card', role: 'listitem' }, ix.byId[id].headword)); });
@@ -394,6 +417,7 @@
       out.newCards.length ? h('div', { class: 'newcards' }, h('p', { class: 'msg' }, out.newCards.length === 1 ? '1 new card!' : out.newCards.length + ' new cards!'), chips) : h('p', { class: 'msg' }, 'No new cards.'),
       out.wisely ? h('div', { class: 'wisely', role: 'note' }, h('h2', { class: 'wise-title' }, 'Use it wisely'), h('div', { class: 'instruction' }, speakBtn(WISELY), h('p', { class: 'itext' }, WISELY))) : null,
       unlockedNext && out.stars >= 1 && !(p.levels[nextLevel]) ? h('p', { class: 'msg unlock' }, 'New level!') : null,
+      petNews.length ? h('div', { class: 'petnews', role: 'note' }, h('div', { class: 'pet-wrap small', 'aria-hidden': 'true' }, petPicture(true)), h('div', { class: 'instruction' }, speakBtn(petNews.join(' ')), h('div', {}, petNews.map(function (t) { return h('p', { class: 'itext' }, t); })))) : null,
       newBadge ? h('div', { class: 'trail', role: 'note' }, h('div', { class: 'rosette-big', 'aria-hidden': 'true' }, A.rosette()), h('h2', { class: 'wise-title' }, E.BADGE_NAME + '!'), h('div', { class: 'instruction' }, speakBtn(TRAIL), h('p', { class: 'itext' }, TRAIL))) : null,
       instruction('Tap Home.', 'tap'),
       h('div', { class: 'foot row' }, btn('Home', 'primary', goHome), btn('Phrase Book', 'secondary', book))
@@ -402,17 +426,50 @@
 
   /* ---------- Phrase Book ---------- */
   function cardView(id, back) {
-    var it = ix.byId[id], speech = it.headword + '. ' + it.meaning + '. ' + plainModel(it);
+    var it = ix.byId[id], speech = it.headword + '. ' + (showsItem(it) ? 'Shows someone who is ' : '') + it.meaning + '. ' + plainModel(it);
     show('cardview', topbar({ home: true }), [
       h('div', { class: 'big-card' },
         h('span', { class: 'big-face', 'aria-hidden': 'true' }, A.face(it.group)),
         h('h1', { class: 'phrase' }, it.headword),
         it.register === 'chatty' ? h('span', { class: 'chatty-tag' }, 'Chatty') : null,
-        h('p', { class: 'means' }, h('b', {}, 'Means: '), it.meaning),
+        showsItem(it) ? h('p', { class: 'means' }, h('b', {}, 'Shows: '), 'someone who is ' + it.meaning) : h('p', { class: 'means' }, h('b', {}, 'Means: '), it.meaning),
         h('p', { class: 'model' }, modelSentence(it)),
+        showsItem(it) ? ladder(it) : null,
         h('div', { class: 'speak-row' }, speakBtn(speech), h('span', { class: 'speak-label' }, 'Read aloud'))),
       h('div', { class: 'foot' }, btn('Back', 'primary', back || book))
     ]);
+  }
+  /* ---------- My book friend: stage, colour and accessories ---------- */
+  function companionScreen(back) {
+    var p = prog(), c = E.companion(p);
+    var save = function () { U.save(); if (D.net.signedIn()) D.net.syncProgress(); companionScreen(back); };
+    var status = c.next ? c.next.need + (c.next.need === 1 ? ' more card' : ' more cards') + ' to grow into a ' + c.next.name + '.' : 'Fully grown!';
+    var speech = 'My book friend. A ' + c.stageName + '. ' + status;
+    var swatches = h('div', { class: 'swatches', role: 'group', 'aria-label': 'Colour' }, E.PET_COLOURS.map(function (name, i) {
+      return h('button', { type: 'button', class: 'swatch sw' + i + (c.colour === i ? ' on' : ''), 'aria-label': name, 'aria-pressed': c.colour === i ? 'true' : 'false', onclick: function () { U.play('tap'); E.setPet(p, { c: i }); save(); } });
+    }));
+    var wardrobe = h('div', { class: 'wardrobe', role: 'group', 'aria-label': 'Accessories' }, c.acc.map(function (a) {
+      var worn = c.worn === a.id;
+      return h('button', {
+        type: 'button', class: 'btn acc' + (worn ? ' on' : '') + (a.unlocked ? '' : ' locked'), 'data-acc': a.id, 'aria-pressed': a.unlocked ? (worn ? 'true' : 'false') : null, 'aria-disabled': a.unlocked ? null : 'true',
+        'aria-label': a.unlocked ? a.name + (worn ? ', on' : '') : a.name + ', locked. ' + a.need + ' more ' + a.zoneName + ' cards.',
+        onclick: function () { if (!a.unlocked) { U.play('tap'); return; } U.play('tap'); E.setPet(p, { w: worn ? '' : a.id }); save(); }
+      }, a.unlocked ? A.accessoryIcon(a.id, a.gold) : A.icon('lock'), h('span', { class: 'acc-name' }, a.name), a.unlocked ? null : h('span', { class: 'acc-need' }, a.need + ' more ' + a.zoneName));
+    }));
+    show('pet', topbar({ home: true, homeTo: back }), [
+      h('h1', { class: 'title' }, 'My book friend'),
+      h('div', { class: 'pet-wrap big', 'aria-hidden': 'true' }, petPicture(true)),
+      h('div', { class: 'instruction' }, speakBtn(speech), h('div', {}, h('p', { class: 'itext pet-stage' }, c.stageName), h('p', { class: 'itext' }, c.cards + ' cards. ' + status))),
+      swatches, wardrobe,
+      h('div', { class: 'foot' }, btn('Home', 'primary', back || goHome))
+    ]);
+  }
+  /* Tell, idiom, show: the same moment three ways, on the card of a Show phrase. */
+  function ladder(it) {
+    var m = /^([\s\S]*?)\{\{(.+?)\}\}([\s\S]*)$/.exec(it.swap.sentence), rows = [['Tell', m[2]]];
+    if (it.idm && !E.zoneOf(it.level).junior) rows.push(['Idiom', E.resolveUse(it.idm, it.g)]);
+    rows.push(['Show', E.tileText(it)]);
+    return h('div', { class: 'ladder' }, rows.map(function (r) { return h('p', { class: 'rung' }, h('b', {}, r[0] + ': '), r[1]); }));
   }
   function book() {
     var p = prog(), have = 0, wrap = h('div', { class: 'book' });
@@ -461,7 +518,7 @@
   }
 
   /* Junior mode (a class setting): Words zone only, every sentence read aloud, bigger buttons. */
-  var TRAIL = 'You finished every Words level. Feelings and Idioms are open now.';
+  var TRAIL = 'You finished every Words level. Feelings, Idioms and Show It are open now.';
   function applyJunior() {
     var j = D.net.junior();
     E.setActiveZones(j ? E.juniorZones(prog()) : null);
@@ -474,6 +531,8 @@
     if (q.kind === 'story') return 'Put the story in order.';
     if (q.kind === 'build') return 'Put the pieces in order to make a sentence.';
     if (q.kind === 'match') return 'Match each word to its meaning.';
+    if (q.kind === 'rung') return q.labels.length === 3 ? 'Is each sentence a tell, an idiom or a show?' : 'Is each sentence a tell or a show?';
+    if (q.kind === 'senses') return q.before + q.detail + q.after + ' Which sense is it?';
     return '';
   }
   function start() {

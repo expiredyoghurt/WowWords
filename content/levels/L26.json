@@ -1,0 +1,171 @@
+{
+ "group": "Senses",
+ "items": [
+  {
+   "hw": "heard the stairs creak outside her door",
+   "forms": [
+    "heard the stairs creak outside her door"
+   ],
+   "kind": "verb phrase",
+   "m": "scared",
+   "use": "heard the stairs creak outside {his} door",
+   "g": "f",
+   "sw": "Mei lay in bed in the dark while the house was silent, and she {{was scared}}.",
+   "sc": "Mei lay in bed in the dark while the house was silent. She ___.",
+   "b": "Mei|heard|the stairs creak|outside her door.",
+   "fam": "fearful",
+   "idm": "was scared stiff",
+   "sense": "hear"
+  },
+  {
+   "hw": "watched the car shrink down the road",
+   "forms": [
+    "watched the car shrink down the road"
+   ],
+   "kind": "verb phrase",
+   "m": "sad",
+   "use": "watched the car shrink down the road",
+   "g": "m",
+   "sw": "Kai’s best friend waved from the car window as it drove away for good, and he {{was sad}}.",
+   "sc": "Kai’s best friend waved from the car window as it drove away for good. He ___.",
+   "b": "Kai|watched|the car|shrink down the road.",
+   "fam": "low",
+   "idm": "had a lump in {his} throat",
+   "sense": "see"
+  },
+  {
+   "hw": "felt her nails dig into her palms",
+   "forms": [
+    "felt her nails dig into her palms"
+   ],
+   "kind": "verb phrase",
+   "m": "angry",
+   "use": "felt {his} nails dig into {his} palms",
+   "g": "f",
+   "sw": "Priya’s team lost the final because of a cheating player, and she {{was angry}}.",
+   "sc": "Priya’s team lost the final because of a cheating player. She ___.",
+   "b": "Priya|felt|her nails|dig into her palms.",
+   "fam": "angry",
+   "idm": "was hopping mad",
+   "sense": "touch"
+  },
+  {
+   "hw": "heard the crowd roar his name",
+   "forms": [
+    "heard the crowd roar his name"
+   ],
+   "kind": "verb phrase",
+   "m": "proud",
+   "use": "heard the crowd roar {his} name",
+   "g": "m",
+   "sw": "Ravi crossed the finishing line first at the school championship, and he {{felt proud}}.",
+   "sc": "Ravi crossed the finishing line first at the school championship. He ___.",
+   "b": "Ravi|heard|the crowd|roar his name.",
+   "fam": "happy",
+   "idm": "was on top of the world",
+   "sense": "hear"
+  },
+  {
+   "hw": "heard the teacher’s words blur into a hum",
+   "forms": [
+    "heard the teacher’s words blur into a hum"
+   ],
+   "kind": "verb phrase",
+   "m": "tired",
+   "use": "heard the teacher’s words blur into a hum",
+   "g": "f",
+   "sw": "Aisyah had been in lessons all day and the last class was nearly over, and she {{was tired}}.",
+   "sc": "Aisyah had been in lessons all day and the last class was nearly over. She ___.",
+   "b": "Aisyah|heard|the teacher’s words|blur into a hum.",
+   "fam": "sleepy",
+   "idm": "was dog-tired",
+   "sense": "hear"
+  },
+  {
+   "hw": "stared at the banner with eyes as wide as plates",
+   "forms": [
+    "stared at the banner with eyes as wide as plates"
+   ],
+   "kind": "verb phrase",
+   "m": "surprised",
+   "use": "stared at the banner with eyes as wide as plates",
+   "g": "f",
+   "sw": "Zara walked into the hall and found a huge banner with her name on it, and she {{was surprised}}.",
+   "sc": "Zara walked into the hall and found a huge banner with her name on it. She ___.",
+   "b": "Zara|stared|at the banner|with eyes as wide as plates.",
+   "fam": "surprised",
+   "idm": "could not believe {his} eyes",
+   "sense": "see"
+  },
+  {
+   "hw": "felt the icy wind bite through his thin shirt",
+   "forms": [
+    "felt the icy wind bite through his thin shirt"
+   ],
+   "kind": "verb phrase",
+   "m": "cold",
+   "use": "felt the icy wind bite through {his} thin shirt",
+   "g": "m",
+   "sw": "Farid stood on the hilltop in the snow without a coat, and he {{was cold}}.",
+   "sc": "Farid stood on the hilltop in the snow without a coat. He ___.",
+   "b": "Farid|felt|the icy wind|bite through his thin shirt.",
+   "fam": "cold",
+   "sense": "touch"
+  },
+  {
+   "hw": "sniffed the sizzling satay drifting from the stall",
+   "forms": [
+    "sniffed the sizzling satay drifting from the stall"
+   ],
+   "kind": "verb phrase",
+   "m": "hungry",
+   "use": "sniffed the sizzling satay drifting from the stall",
+   "g": "m",
+   "sw": "Wei Jie had not eaten since the morning and the market stalls were opening, and he {{was hungry}}.",
+   "sc": "Wei Jie had not eaten since the morning and the market stalls were opening. He ___.",
+   "b": "Wei Jie|sniffed|the sizzling satay|drifting from the stall.",
+   "fam": "hungry",
+   "sense": "smell"
+  },
+  {
+   "hw": "peeked through the keyhole at the glowing light",
+   "forms": [
+    "peeked through the keyhole at the glowing light"
+   ],
+   "kind": "verb phrase",
+   "m": "curious",
+   "use": "peeked through the keyhole at the glowing light",
+   "g": "f",
+   "sw": "Nora noticed a strange glow under the attic door, and she {{was curious}}.",
+   "sc": "Nora noticed a strange glow under the attic door. She ___.",
+   "b": "Nora|peeked|through the keyhole|at the glowing light.",
+   "fam": "curious",
+   "sense": "see"
+  },
+  {
+   "hw": "tasted salty sweat on her upper lip",
+   "forms": [
+    "tasted salty sweat on her upper lip"
+   ],
+   "kind": "verb phrase",
+   "m": "hot",
+   "use": "tasted salty sweat on {his} upper lip",
+   "g": "f",
+   "sw": "Su Lin had been running laps around the field for twenty minutes under the blazing sun, and she {{was hot}}.",
+   "sc": "Su Lin had been running laps around the field for twenty minutes under the blazing sun. She ___.",
+   "b": "Su Lin|tasted|salty sweat|on her upper lip.",
+   "fam": "hot",
+   "idm": "was sweating buckets",
+   "sense": "taste"
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Mei lay in bed while the house was silent.",
+   "Soon something moved in the dark.",
+   "Finally, Mei heard the stairs creak outside her door."
+  ],
+  "phrase": 1,
+  "reason": "The house is quiet, something moves, then she hears the creak."
+ }
+}

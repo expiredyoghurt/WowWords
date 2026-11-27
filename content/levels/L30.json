@@ -1,0 +1,154 @@
+{
+ "group": "What I Do",
+ "items": [
+  {
+   "hw": "ran to his mum",
+   "forms": [
+    "ran to his mum"
+   ],
+   "kind": "verb phrase",
+   "m": "scared",
+   "use": "ran to {his} mum",
+   "g": "m",
+   "sw": "Ravi heard a loud noise in the dark, and he {{was scared}}.",
+   "sc": "Ravi heard a loud noise in the dark. He ___.",
+   "b": "Ravi|ran|to|his mum.",
+   "fam": "fearful"
+  },
+  {
+   "hw": "jumped up and cheered",
+   "forms": [
+    "jumped up and cheered"
+   ],
+   "kind": "verb phrase",
+   "m": "happy",
+   "use": "jumped up and cheered",
+   "g": "f",
+   "sw": "Hui Min won the race, and she {{was happy}}.",
+   "sc": "Hui Min won the race. She ___.",
+   "b": "Hui Min|jumped|up|and cheered.",
+   "fam": "happy"
+  },
+  {
+   "hw": "grabbed the book back",
+   "forms": [
+    "grabbed the book back"
+   ],
+   "kind": "verb phrase",
+   "m": "angry",
+   "use": "grabbed the book back",
+   "g": "m",
+   "sw": "Ben’s sister took his book, and he {{was angry}}.",
+   "sc": "Ben’s sister took his book. He ___.",
+   "b": "Ben|grabbed|the book|back.",
+   "fam": "angry"
+  },
+  {
+   "hw": "hugged her pillow and cried",
+   "forms": [
+    "hugged her pillow and cried"
+   ],
+   "kind": "verb phrase",
+   "m": "sad",
+   "use": "hugged {his} pillow and cried",
+   "g": "f",
+   "sw": "Ella lost her best toy, and she {{was sad}}.",
+   "sc": "Ella lost her best toy. She ___.",
+   "b": "Ella|hugged|her pillow|and cried.",
+   "fam": "low"
+  },
+  {
+   "hw": "dropped onto the sofa",
+   "forms": [
+    "dropped onto the sofa"
+   ],
+   "kind": "verb phrase",
+   "m": "tired",
+   "use": "dropped onto the sofa",
+   "g": "m",
+   "sw": "Daniel walked a long way home, and he {{was tired}}.",
+   "sc": "Daniel walked a long way home. He ___.",
+   "b": "Daniel|dropped|onto|the sofa.",
+   "fam": "sleepy"
+  },
+  {
+   "hw": "dropped her bag and gasped",
+   "forms": [
+    "dropped her bag and gasped"
+   ],
+   "kind": "verb phrase",
+   "m": "surprised",
+   "use": "dropped {his} bag and gasped",
+   "g": "f",
+   "sw": "A puppy jumped out of Alya’s bag, and she {{was surprised}}.",
+   "sc": "A puppy jumped out of Alya’s bag. She ___.",
+   "b": "Alya|dropped|her bag|and gasped.",
+   "fam": "surprised"
+  },
+  {
+   "hw": "pulled his coat tight",
+   "forms": [
+    "pulled his coat tight"
+   ],
+   "kind": "verb phrase",
+   "m": "cold",
+   "use": "pulled {his} coat tight",
+   "g": "m",
+   "sw": "Raj stood outside on a freezing day, and he {{was cold}}.",
+   "sc": "Raj stood outside on a freezing day. He ___.",
+   "b": "Raj|pulled|his coat|tight.",
+   "fam": "cold"
+  },
+  {
+   "hw": "gobbled her snack in a flash",
+   "forms": [
+    "gobbled her snack in a flash"
+   ],
+   "kind": "verb phrase",
+   "m": "hungry",
+   "use": "gobbled {his} snack in a flash",
+   "g": "f",
+   "sw": "Nora had missed breakfast and lunch, and she {{was hungry}}.",
+   "sc": "Nora had missed breakfast and lunch. She ___.",
+   "b": "Nora|gobbled|her snack|in a flash.",
+   "fam": "hungry"
+  },
+  {
+   "hw": "took off his jumper",
+   "forms": [
+    "took off his jumper"
+   ],
+   "kind": "verb phrase",
+   "m": "hot",
+   "use": "took off {his} jumper",
+   "g": "m",
+   "sw": "Kai played in the noon sun, and he {{was hot}}.",
+   "sc": "Kai played in the noon sun. He ___.",
+   "b": "Kai|took|off|his jumper.",
+   "fam": "hot"
+  },
+  {
+   "hw": "opened the lid to look inside",
+   "forms": [
+    "opened the lid to look inside"
+   ],
+   "kind": "verb phrase",
+   "m": "curious",
+   "use": "opened the lid to look inside",
+   "g": "f",
+   "sw": "Zara saw a small box on the table, and she {{was curious}}.",
+   "sc": "Zara saw a small box on the table. She ___.",
+   "b": "Zara|opened|the lid|to look inside.",
+   "fam": "curious"
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Hui Min ran in the school race.",
+   "Then she crossed the line first.",
+   "Finally, Hui Min jumped up and cheered."
+  ],
+  "phrase": 2,
+  "reason": "She runs, wins, then jumps up to cheer."
+ }
+}

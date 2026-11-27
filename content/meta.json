@@ -21,7 +21,16 @@
     "Looks and Feels",
     "Moving",
     "Speaking",
-    "Eating and Looking"
+    "Eating and Looking",
+    "Body Language",
+    "Face and Voice",
+    "Action",
+    "Senses",
+    "Setting and Weather",
+    "Small Details",
+    "My Body",
+    "What I Do",
+    "See and Hear"
   ],
   "allowed": {
     "Happiness": [
@@ -153,6 +162,60 @@
     "Eating and Looking": [
       "Moving",
       "Speaking"
+    ],
+    "Body Language": [
+      "Face and Voice",
+      "Action",
+      "Senses",
+      "Setting and Weather",
+      "Small Details"
+    ],
+    "Face and Voice": [
+      "Body Language",
+      "Action",
+      "Senses",
+      "Setting and Weather",
+      "Small Details"
+    ],
+    "Action": [
+      "Body Language",
+      "Face and Voice",
+      "Senses",
+      "Setting and Weather",
+      "Small Details"
+    ],
+    "Senses": [
+      "Body Language",
+      "Face and Voice",
+      "Action",
+      "Setting and Weather",
+      "Small Details"
+    ],
+    "Setting and Weather": [
+      "Body Language",
+      "Face and Voice",
+      "Action",
+      "Senses",
+      "Small Details"
+    ],
+    "Small Details": [
+      "Body Language",
+      "Face and Voice",
+      "Action",
+      "Senses",
+      "Setting and Weather"
+    ],
+    "My Body": [
+      "What I Do",
+      "See and Hear"
+    ],
+    "What I Do": [
+      "My Body",
+      "See and Hear"
+    ],
+    "See and Hear": [
+      "My Body",
+      "What I Do"
     ]
   },
   "mustBeChatty": [
@@ -189,6 +252,26 @@
       "last": 22,
       "source": "authored",
       "junior": true
+    },
+    {
+      "id": "show",
+      "name": "Show It",
+      "prefix": "V",
+      "first": 23,
+      "last": 28,
+      "source": "authored",
+      "shows": true
+    },
+    {
+      "id": "showjr",
+      "name": "Show Me",
+      "prefix": "J",
+      "first": 29,
+      "last": 31,
+      "source": "authored",
+      "junior": true,
+      "juniorOnly": true,
+      "shows": true
     }
   ]
 }

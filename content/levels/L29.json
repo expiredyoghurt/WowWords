@@ -1,0 +1,154 @@
+{
+ "group": "My Body",
+ "items": [
+  {
+   "hw": "hid behind the door",
+   "forms": [
+    "hid behind the door"
+   ],
+   "kind": "verb phrase",
+   "m": "scared",
+   "use": "hid behind the door",
+   "g": "f",
+   "sw": "A big dog barked at Mei, and she {{was scared}}.",
+   "sc": "A big dog barked at Mei. She ___.",
+   "b": "Mei|hid|behind|the door.",
+   "fam": "fearful"
+  },
+  {
+   "hw": "clapped his hands and smiled",
+   "forms": [
+    "clapped his hands and smiled"
+   ],
+   "kind": "verb phrase",
+   "m": "happy",
+   "use": "clapped {his} hands and smiled",
+   "g": "m",
+   "sw": "Kai got a new toy, and he {{was happy}}.",
+   "sc": "Kai got a new toy. He ___.",
+   "b": "Kai|clapped|his hands|and smiled.",
+   "fam": "happy"
+  },
+  {
+   "hw": "stamped her feet and shouted",
+   "forms": [
+    "stamped her feet and shouted"
+   ],
+   "kind": "verb phrase",
+   "m": "angry",
+   "use": "stamped {his} feet and shouted",
+   "g": "f",
+   "sw": "Priya’s brother broke her toy, and she {{was angry}}.",
+   "sc": "Priya’s brother broke her toy. She ___.",
+   "b": "Priya|stamped|her feet|and shouted.",
+   "fam": "angry"
+  },
+  {
+   "hw": "hung his head and sighed",
+   "forms": [
+    "hung his head and sighed"
+   ],
+   "kind": "verb phrase",
+   "m": "sad",
+   "use": "hung {his} head and sighed",
+   "g": "m",
+   "sw": "Ravi’s friend moved away, and he {{was sad}}.",
+   "sc": "Ravi’s friend moved away. He ___.",
+   "b": "Ravi|hung|his head|and sighed.",
+   "fam": "low"
+  },
+  {
+   "hw": "yawned and rubbed her eyes",
+   "forms": [
+    "yawned and rubbed her eyes"
+   ],
+   "kind": "verb phrase",
+   "m": "tired",
+   "use": "yawned and rubbed {his} eyes",
+   "g": "f",
+   "sw": "Aisyah had played all day, and she {{was tired}}.",
+   "sc": "Aisyah had played all day. She ___.",
+   "b": "Aisyah|yawned|and rubbed|her eyes.",
+   "fam": "sleepy"
+  },
+  {
+   "hw": "gasped and opened her mouth",
+   "forms": [
+    "gasped and opened her mouth"
+   ],
+   "kind": "verb phrase",
+   "m": "surprised",
+   "use": "gasped and opened {his} mouth",
+   "g": "f",
+   "sw": "Zara opened the door and found a puppy, and she {{was surprised}}.",
+   "sc": "Zara opened the door and found a puppy. She ___.",
+   "b": "Zara|gasped|and opened|her mouth.",
+   "fam": "surprised"
+  },
+  {
+   "hw": "shivered and rubbed his arms",
+   "forms": [
+    "shivered and rubbed his arms"
+   ],
+   "kind": "verb phrase",
+   "m": "cold",
+   "use": "shivered and rubbed {his} arms",
+   "g": "m",
+   "sw": "Farid had no coat in the icy wind, and he {{was cold}}.",
+   "sc": "Farid had no coat in the icy wind. He ___.",
+   "b": "Farid|shivered|and rubbed|his arms.",
+   "fam": "cold"
+  },
+  {
+   "hw": "patted his tummy and licked his lips",
+   "forms": [
+    "patted his tummy and licked his lips"
+   ],
+   "kind": "verb phrase",
+   "m": "hungry",
+   "use": "patted {his} tummy and licked {his} lips",
+   "g": "m",
+   "sw": "Ben had not eaten all morning, and he {{was hungry}}.",
+   "sc": "Ben had not eaten all morning. He ___.",
+   "b": "Ben|patted|his tummy|and licked his lips.",
+   "fam": "hungry"
+  },
+  {
+   "hw": "fanned her face with her hand",
+   "forms": [
+    "fanned her face with her hand"
+   ],
+   "kind": "verb phrase",
+   "m": "hot",
+   "use": "fanned {his} face with {his} hand",
+   "g": "f",
+   "sw": "Su Lin ran around in the noon sun, and she {{was hot}}.",
+   "sc": "Su Lin ran around in the noon sun. She ___.",
+   "b": "Su Lin|fanned|her face|with her hand.",
+   "fam": "hot"
+  },
+  {
+   "hw": "tilted his head and leaned in",
+   "forms": [
+    "tilted his head and leaned in"
+   ],
+   "kind": "verb phrase",
+   "m": "curious",
+   "use": "tilted {his} head and leaned in",
+   "g": "m",
+   "sw": "Jun Hao saw a box on the desk, and he {{was curious}}.",
+   "sc": "Jun Hao saw a box on the desk. He ___.",
+   "b": "Jun Hao|tilted|his head|and leaned in.",
+   "fam": "curious"
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Mei walked home from school.",
+   "Then a big dog barked at her.",
+   "Finally, Mei hid behind the door."
+  ],
+  "phrase": 1,
+  "reason": "Mei walks, a dog barks, then she hides."
+ }
+}

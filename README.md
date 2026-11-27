@@ -1,6 +1,6 @@
-# Wow Words 0.6.0
+# Wow Words 0.8.0
 
-A tap-only vocabulary game for Singapore P4 to P6. Pupils swap plain words for better phrases, match phrases to meanings, fit phrases to scenes, build sentences from chunks and put short stories in order. Three zones, Feelings, Idioms and Words (every class has all three; a Junior P2/P3 class starts with Words only and each pupil unlocks the others with the Trailblazer badge): 22 levels, 220 items, six activities (the sixth, Less is more, is where a child keeps one phrase and takes the extras out).
+A tap-only vocabulary game for Singapore P2 to P6. Pupils swap plain words for better phrases, match phrases to meanings, fit phrases to scenes, build sentences from chunks and put short stories in order. Five zones: Feelings, Idioms, Words and Show It (every class), and Show Me (Junior P2/P3 classes only). A Junior class starts with Words and Show Me, and each pupil unlocks the rest with the Trailblazer badge. 31 levels, 310 items, a book friend that grows with the cards, and eight activities (Less is more, where a child keeps one phrase; and in the Show zones Tell, idiom or show? and Which sense?).
 
 This is practice with phrases. It has not been tested on children, and nothing here shows that it improves writing.
 

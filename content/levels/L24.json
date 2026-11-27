@@ -1,0 +1,162 @@
+{
+ "group": "Face and Voice",
+ "items": [
+  {
+   "hw": "spoke in a tiny wobbly voice to the whole class",
+   "forms": [
+    "spoke in a tiny wobbly voice to the whole class"
+   ],
+   "kind": "verb phrase",
+   "m": "nervous",
+   "use": "spoke in a tiny wobbly voice to the whole class",
+   "g": "m",
+   "sw": "Dev’s name was called out for the class spelling quiz, and he {{was nervous}}.",
+   "sc": "Dev’s name was called out for the class spelling quiz. He ___.",
+   "b": "Dev|spoke|in a tiny wobbly voice|to the whole class.",
+   "fam": "fearful",
+   "idm": "had butterflies in {his} stomach"
+  },
+  {
+   "hw": "beamed at the shiny trophy with a wide smile",
+   "forms": [
+    "beamed at the shiny trophy with a wide smile"
+   ],
+   "kind": "verb phrase",
+   "m": "proud",
+   "use": "beamed at the shiny trophy with a wide smile",
+   "g": "f",
+   "sw": "Alya’s painting won first prize at the school art show, and she {{felt proud}}.",
+   "sc": "Alya’s painting won first prize at the school art show. She ___.",
+   "b": "Alya|beamed|at the shiny trophy|with a wide smile.",
+   "fam": "happy",
+   "idm": "was walking on air"
+  },
+  {
+   "hw": "glared at his sister through narrow eyes",
+   "forms": [
+    "glared at his sister through narrow eyes"
+   ],
+   "kind": "verb phrase",
+   "m": "angry",
+   "use": "glared at {his} sister through narrow eyes",
+   "g": "m",
+   "sw": "Ben’s little sister knocked over his tower of blocks again, and he {{was angry}}.",
+   "sc": "Ben’s little sister knocked over his tower of blocks again. He ___.",
+   "b": "Ben|glared|at his sister|through narrow eyes.",
+   "fam": "angry",
+   "idm": "had steam coming out of {his} ears"
+  },
+  {
+   "hw": "picked at her noodles with a quiet sigh",
+   "forms": [
+    "picked at her noodles with a quiet sigh"
+   ],
+   "kind": "verb phrase",
+   "m": "lonely",
+   "use": "picked at {his} noodles with a quiet sigh",
+   "g": "f",
+   "sw": "Ella sat alone at the corner table in her new school canteen, and she {{felt lonely}}.",
+   "sc": "Ella sat alone at the corner table in her new school canteen. She ___.",
+   "b": "Ella|picked|at her noodles|with a quiet sigh.",
+   "fam": "low",
+   "idm": "felt like a fish out of water"
+  },
+  {
+   "hw": "yawned widely behind his hand",
+   "forms": [
+    "yawned widely behind his hand"
+   ],
+   "kind": "verb phrase",
+   "m": "bored",
+   "use": "yawned widely behind {his} hand",
+   "g": "m",
+   "sw": "The speaker at Daniel’s assembly had been talking for forty minutes, and he {{was bored}}.",
+   "sc": "The speaker at Daniel’s assembly had been talking for forty minutes. He ___.",
+   "b": "Daniel|yawned|widely|behind his hand.",
+   "fam": "sleepy",
+   "idm": "was bored stiff"
+  },
+  {
+   "hw": "gasped with wide eyes and an open mouth",
+   "forms": [
+    "gasped with wide eyes and an open mouth"
+   ],
+   "kind": "verb phrase",
+   "m": "surprised",
+   "use": "gasped with wide eyes and an open mouth",
+   "g": "f",
+   "sw": "Nora’s cousins from overseas turned up at her front door without warning, and she {{was surprised}}.",
+   "sc": "Nora’s cousins from overseas turned up at her front door without warning. She ___.",
+   "b": "Nora|gasped|with wide eyes|and an open mouth.",
+   "fam": "surprised",
+   "idm": "could not believe {his} eyes"
+  },
+  {
+   "hw": "mumbled through blue lips and chattering teeth",
+   "forms": [
+    "mumbled through blue lips and chattering teeth"
+   ],
+   "kind": "verb phrase",
+   "m": "cold",
+   "use": "mumbled through blue lips and chattering teeth",
+   "g": "m",
+   "sw": "Raj stepped out of the swimming pool on a windy morning, and he {{was cold}}.",
+   "sc": "Raj stepped out of the swimming pool on a windy morning. He ___.",
+   "b": "Raj|mumbled|through blue lips|and chattering teeth.",
+   "fam": "cold",
+   "idm": "was frozen to the bone"
+  },
+  {
+   "hw": "licked his lips with eager eyes",
+   "forms": [
+    "licked his lips with eager eyes"
+   ],
+   "kind": "verb phrase",
+   "m": "hungry",
+   "use": "licked {his} lips with eager eyes",
+   "g": "m",
+   "sw": "Wei Jie had not eaten since the night before and breakfast was nearly ready, and he {{was hungry}}.",
+   "sc": "Wei Jie had not eaten since the night before and breakfast was nearly ready. He ___.",
+   "b": "Wei Jie|licked|his lips|with eager eyes.",
+   "fam": "hungry"
+  },
+  {
+   "hw": "tilted her head with raised eyebrows",
+   "forms": [
+    "tilted her head with raised eyebrows"
+   ],
+   "kind": "verb phrase",
+   "m": "curious",
+   "use": "tilted {his} head with raised eyebrows",
+   "g": "f",
+   "sw": "Priya heard whispers coming from behind the staffroom door, and she {{was curious}}.",
+   "sc": "Priya heard whispers coming from behind the staffroom door. She ___.",
+   "b": "Priya|tilted|her head|with raised eyebrows.",
+   "fam": "curious",
+   "idm": "was all ears"
+  },
+  {
+   "hw": "panted for breath with a red shiny face",
+   "forms": [
+    "panted for breath with a red shiny face"
+   ],
+   "kind": "verb phrase",
+   "m": "hot",
+   "use": "panted for breath with a red shiny face",
+   "g": "m",
+   "sw": "Kai pedalled uphill under the afternoon sun, and he {{was hot}}.",
+   "sc": "Kai pedalled uphill under the afternoon sun. He ___.",
+   "b": "Kai|panted|for breath|with a red shiny face.",
+   "fam": "hot"
+  }
+ ],
+ "story": {
+  "sentences": [
+   "Dev’s name was called out for the class spelling quiz.",
+   "Then he stood up in front of everyone.",
+   "Finally, Dev spoke in a tiny wobbly voice to the whole class."
+  ],
+  "phrase": 1,
+  "reason": "His name is called, he stands up, then his voice shows he is nervous."
+ }
+}
