@@ -334,3 +334,46 @@ body.junior .rungline { font-size: 26px; }
   .screen.round .task { flex: 1 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 2px; }
   .screen.round .foot { flex: 0 0 auto; }
 }
+
+/* ---------- v1.0 ---------- */
+/* Labels under the top-bar icon buttons (every screen except a question) */
+.btn.icon.has-lbl { width: auto; min-width: 64px; height: 64px; border-radius: 20px; flex-direction: column; gap: 0; padding: 4px 8px; }
+.btn.icon.has-lbl svg { width: 26px; height: 26px; }
+.btn.icon.has-lbl .lbl { font-size: 16px; line-height: 1.1; font-weight: 700; }
+.btn.pet-btn.has-lbl svg { width: 34px; height: 34px; }
+/* Play next */
+.go-on { flex-direction: column; gap: 0; }
+.go-on .pn-main { font-size: 26px; line-height: 1.2; }
+.go-on .pn-sub { font-size: 22px; font-weight: 400; line-height: 1.2; }
+/* Stone state */
+.stone .mark { position: absolute; right: -6px; bottom: -6px; width: 34px; height: 34px; border-radius: 50%; background: #fff; border: 3px solid var(--ink); font-size: 22px; line-height: 26px; text-align: center; }
+.stone .mark.secure { background: var(--sun); }
+.stone.secure { box-shadow: 0 4px 0 var(--ink), 0 0 0 5px var(--sun); }
+/* Mild to strong */
+.ladderwrap { display: flex; flex-direction: column; gap: 12px; }
+.scale { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 22px; }
+.scale .bar { flex: 1; height: 12px; border-radius: 6px; border: 3px solid var(--ink); background: linear-gradient(90deg, #BFE3FF, #FFB4AB); }
+/* Feedback extras */
+.fb-answer.why { font-style: normal; }
+.fb-answer.wrongmeans { opacity: .95; }
+/* Meet the phrases */
+.meet-list { display: flex; flex-direction: column; gap: 12px; }
+.meet-row { display: flex; align-items: center; gap: 12px; background: var(--hl); border: 3px solid var(--ink); border-radius: 18px; padding: 8px 12px; }
+.meet-text { display: flex; flex-direction: column; min-width: 0; }
+.meet-phrase { font-size: 24px; overflow-wrap: anywhere; }
+.meet-means { font-size: 22px; }
+/* Is this you? */
+.who-name { font-size: 32px; }
+/* Round end */
+.bridge { background: var(--hl); border: 3px solid var(--ink); border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.bridge-model { font-weight: 400; }
+.secure-msg { color: var(--blue); }
+/* Phrase Book */
+.filters { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.btn.filter { min-height: 56px; padding: 0 16px; }
+.btn.filter.on { background: var(--sun); }
+.pcard.secure { background: #FFE27A; }
+.pcard.used { box-shadow: 0 4px 0 var(--ink), 0 0 0 4px #E0A100; }
+.secure-tag, .used-tag { display: inline-block; font-size: 22px; font-weight: 700; padding: 2px 14px; background: var(--sun); border: 3px solid var(--ink); border-radius: 999px; }
+.used-tag { background: #fff; border-color: #E0A100; }
+.screen.meet .foot, .screen.end .foot { position: sticky; bottom: 0; background: #fff; padding-top: 8px; z-index: 2; }

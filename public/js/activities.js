@@ -14,6 +14,8 @@
     rungThree: ['Tell, idiom or show?', 'rung'],
     rungTwo: ['Tell or show?', 'rung'],
     senses: ['Which sense is it?', 'senses'],
+    ladder: ['Tap from mild to strong.', 'ladder'],
+    strength: ['Which fits better?', 'strength'],
     showPlain: ['Tap the telling words.', 'swap'],
     showPick: ['Pick the line that shows.', 'swap'],
     showScene: ['Pick the line that shows.', 'scene']
@@ -237,8 +239,15 @@
     };
   }
 
+  /* Mild to strong: the same tap-in-order row as Build it, with a scale above so the direction is clear. */
+  function ladder(q, hooks) {
+    var inner = sequence(q, hooks);
+    var scale = h('div', { class: 'scale', 'aria-hidden': 'true' }, h('span', { class: 'lo' }, 'Mild'), h('span', { class: 'bar' }), h('span', { class: 'hi' }, 'Strong'));
+    return { el: h('div', { class: 'ladderwrap' }, scale, inner.el), response: inner.response, stage: inner.stage, showRight: inner.showRight, showWrong: inner.showWrong, showHint: inner.showHint };
+  }
+
   function mount(q, hooks) {
-    return { swap: swap, scene: scene, build: sequence, story: sequence, match: match, less: less, rung: rung, senses: senses }[q.kind](q, hooks);
+    return { swap: swap, scene: scene, strength: scene, build: sequence, story: sequence, ladder: ladder, match: match, less: less, rung: rung, senses: senses }[q.kind](q, hooks);
   }
 
   D.act = { mount: mount, instructionFor: instructionFor, INSTRUCTIONS: INSTRUCTIONS };

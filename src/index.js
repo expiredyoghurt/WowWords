@@ -3,7 +3,7 @@
 import { HttpError, json } from './util.js';
 import { verifyToken, teacherConfigured } from './auth.js';
 import * as pupil from './pupil.js';
-import { teacherLogin, teacherRoute } from './classes.js';
+import { teacherLogin, teacherRoute, purgeArchived } from './classes.js';
 import { loadWho } from './accounts.js';
 import { VERSION } from './version.js';
 
@@ -41,6 +41,10 @@ async function route(request, env, url) {
 }
 
 export default {
+  // Weekly clean-up of classes archived longer ago than RETENTION_DAYS (see wrangler.jsonc).
+  async scheduled(_event, env, ctx) {
+    if (env.DB) ctx.waitUntil(purgeArchived(env).then((r) => r.removed.length && console.log('Retention: removed', r.removed.length, 'archived class(es)')));
+  },
   async fetch(request, env) {
     const url = new URL(request.url);
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);

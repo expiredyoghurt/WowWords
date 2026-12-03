@@ -5,6 +5,12 @@ import {
   ADMIN, canClass, needClass, needAdmin, teacherSignIn, whoAmI, listTeachers, createTeacher, updateTeacher, resetTeacherPassword, deleteTeacher, changeOwnPassword,
 } from './accounts.js';
 import { HttpError, json, readJson, clientIp, rateLimited, clip } from './util.js';
+import E from '../public/js/engine.js';
+import { sanitize } from './progress.js';
+
+const ITEM = /^([FI][1-8]|W[1-6]|V[1-6]|J[1-3])-\d{2}$/;
+export const DEFAULT_RETENTION_DAYS = 90;
+const DAY = 86400000;
 
 export const MAX_CLASSES_PER_TEACHER = 30;
 export const MAX_PUPILS_PER_CLASS = 80;
@@ -85,7 +91,7 @@ async function updateClass(request, env, id) {
     await env.DB.prepare('UPDATE classes SET name = ?1 WHERE id = ?2').bind(name, id).run();
   }
   if (body.junior !== undefined) await env.DB.prepare('UPDATE classes SET junior = ?1 WHERE id = ?2').bind(body.junior ? 1 : 0, id).run();
-  if (body.archived !== undefined) await env.DB.prepare('UPDATE classes SET archived = ?1, sess_ver = sess_ver + 1 WHERE id = ?2').bind(body.archived ? 1 : 0, id).run();
+  if (body.archived !== undefined) await env.DB.prepare('UPDATE classes SET archived = ?1, archived_at = ?3, sess_ver = sess_ver + 1 WHERE id = ?2').bind(body.archived ? 1 : 0, id, body.archived ? Date.now() : null).run();
   return json({ ok: true });
 }
 
@@ -112,6 +118,7 @@ async function deleteClass(env, id) {
   await env.DB.batch([
     env.DB.prepare('DELETE FROM answers WHERE class_id = ?1').bind(id),
     env.DB.prepare('DELETE FROM rounds WHERE class_id = ?1').bind(id),
+    env.DB.prepare('DELETE FROM writing_spots WHERE class_id = ?1').bind(id),
     env.DB.prepare(`DELETE FROM progress WHERE pupil_id IN ${inClass}`).bind(id),
     env.DB.prepare('DELETE FROM pupils WHERE class_id = ?1').bind(id),
     env.DB.prepare('DELETE FROM teacher_classes WHERE class_id = ?1').bind(id),
@@ -171,6 +178,7 @@ async function deletePupil(env, id) {
   await env.DB.batch([
     env.DB.prepare('DELETE FROM answers WHERE pupil_id = ?1').bind(id),
     env.DB.prepare('DELETE FROM rounds WHERE pupil_id = ?1').bind(id),
+    env.DB.prepare('DELETE FROM writing_spots WHERE pupil_id = ?1').bind(id),
     env.DB.prepare('DELETE FROM progress WHERE pupil_id = ?1').bind(id),
     env.DB.prepare('DELETE FROM pupils WHERE id = ?1').bind(id),
   ]);
@@ -182,16 +190,29 @@ async function deletePupil(env, id) {
 const WORDS_LEVELS = [17, 18, 19, 20, 21, 22];
 const AHEAD_STARS = 1;
 
-async function classTable(env, classId) {
+async function classTable(env, classId, dayParam) {
+  const today = Number.isFinite(+dayParam) && +dayParam > 0 ? Math.floor(+dayParam) : Math.floor((Date.now() + 8 * 3600000) / DAY); // Singapore day unless the page says otherwise
   const cls = await env.DB.prepare('SELECT junior FROM classes WHERE id = ?1').bind(classId).first();
   const junior = !!(cls && cls.junior);
-  const [pupils, best, last, miss, heat] = await Promise.all([
+  const [pupils, best, last, miss, heat, prog, wrongs, kinds, week, spots] = await Promise.all([
     env.DB.prepare('SELECT id, name FROM pupils WHERE class_id = ?1 ORDER BY name COLLATE NOCASE').bind(classId).all(),
     env.DB.prepare("SELECT pupil_id, level, MAX(stars) AS stars FROM rounds WHERE class_id = ?1 AND mode = 'level' GROUP BY pupil_id, level").bind(classId).all(),
     env.DB.prepare('SELECT pupil_id, MAX(ts) AS last, COUNT(*) AS rounds FROM rounds WHERE class_id = ?1 GROUP BY pupil_id').bind(classId).all(),
     env.DB.prepare('SELECT pupil_id, item_id, SUM(1 - first_ok) AS misses FROM answers WHERE class_id = ?1 GROUP BY pupil_id, item_id HAVING SUM(1 - first_ok) >= 1').bind(classId).all(),
     env.DB.prepare('SELECT item_id, COUNT(*) AS attempts, SUM(1 - first_ok) AS misses, COUNT(DISTINCT CASE WHEN first_ok = 0 THEN pupil_id END) AS pupils FROM answers WHERE class_id = ?1 GROUP BY item_id').bind(classId).all(),
+    env.DB.prepare('SELECT p.pupil_id, p.data FROM progress p JOIN pupils u ON u.id = p.pupil_id WHERE u.class_id = ?1').bind(classId).all(),
+    env.DB.prepare('SELECT item_id, chosen, COUNT(*) AS n FROM answers WHERE class_id = ?1 AND first_ok = 0 AND chosen IS NOT NULL GROUP BY item_id, chosen').bind(classId).all(),
+    env.DB.prepare('SELECT item_id, kind, COUNT(*) AS attempts, SUM(1 - first_ok) AS misses FROM answers WHERE class_id = ?1 GROUP BY item_id, kind').bind(classId).all(),
+    env.DB.prepare('SELECT pupil_id, COUNT(*) AS n FROM rounds WHERE class_id = ?1 AND ts >= ?2 GROUP BY pupil_id').bind(classId, Date.now() - 7 * DAY).all(),
+    env.DB.prepare('SELECT pupil_id, COUNT(*) AS n FROM writing_spots WHERE class_id = ?1 GROUP BY pupil_id').bind(classId).all(),
   ]);
+  const weekBy = new Map((week.results || []).map((r) => [r.pupil_id, r.n])), spotBy = new Map((spots.results || []).map((r) => [r.pupil_id, r.n]));
+  const memBy = new Map();
+  for (const r of prog.results || []) {
+    let data = null; try { data = JSON.parse(r.data); } catch { data = null; }
+    const pr = sanitize(data), ids = Object.keys(pr.cards);
+    memBy.set(r.pupil_id, { met: ids.length, secure: ids.filter((id) => E.isSecure(pr, id)).length, due: ids.filter((id) => E.isDue(pr, id, today)).length });
+  }
   const by = (rows) => { const m = new Map(); for (const r of rows.results || []) { const a = m.get(r.pupil_id) || []; a.push(r); m.set(r.pupil_id, a); } return m; };
   const bestBy = by(best), lastBy = new Map((last.results || []).map((r) => [r.pupil_id, r])), missBy = by(miss);
   const rows = (pupils.results || []).map((p) => {
@@ -201,15 +222,89 @@ async function classTable(env, classId) {
     const l = lastBy.get(p.id);
     // Trailblazer: a pupil in a junior class who has finished every Words level (same rule as AHEAD_STARS in public/js/engine.js).
     const ahead = junior && WORDS_LEVELS.every((k) => (levels[k] || 0) >= AHEAD_STARS);
-    return { id: p.id, name: p.name, levels, lastPlayed: l ? l.last : null, rounds: l ? l.rounds : 0, topMisses: top, ahead };
+    const mm = memBy.get(p.id) || { met: 0, secure: 0, due: 0 };
+    return { id: p.id, name: p.name, levels, lastPlayed: l ? l.last : null, rounds: l ? l.rounds : 0, weekRounds: weekBy.get(p.id) || 0, met: mm.met, secure: mm.secure, due: mm.due, inWriting: spotBy.get(p.id) || 0, topMisses: top, ahead };
   });
-  const cells = (heat.results || []).map((r) => ({ id: r.item_id, attempts: r.attempts, misses: r.misses || 0, pupils: r.pupils || 0 }));
+  const conf = new Map();
+  for (const r of wrongs.results || []) { const a = conf.get(r.item_id) || []; a.push({ id: r.chosen, n: r.n }); conf.set(r.item_id, a); }
+  const kindBy = new Map();
+  for (const r of kinds.results || []) { const o = kindBy.get(r.item_id) || {}; o[r.kind] = { attempts: r.attempts, misses: r.misses || 0 }; kindBy.set(r.item_id, o); }
+  const cells = (heat.results || []).map((r) => ({
+    id: r.item_id, attempts: r.attempts, misses: r.misses || 0, pupils: r.pupils || 0,
+    confused: (conf.get(r.item_id) || []).sort((x, y) => y.n - x.n || (x.id < y.id ? -1 : 1)).slice(0, 2), kinds: kindBy.get(r.item_id) || {},
+  }));
   // A junior class shows the Words and Show Me levels (17 to 22, 29 to 31), every other class shows Feelings, Idioms and Show It (1 to 16, 23 to 28); either adds any other level a pupil has played, since all zones can be played.
   const played = new Set();
   for (const r of rows) for (const k of Object.keys(r.levels)) played.add(+k);
   const levels = {};
   for (const [k, v] of Object.entries(LEVEL_NAMES)) if (isJuniorLevel(+k) === junior || played.has(+k)) levels[k] = v;
-  return json({ junior, levels, rows, heat: cells });
+  return json({ junior, levels, rows, heat: cells, day: today, weekRounds: rows.reduce((n, r) => n + r.weekRounds, 0) });
+}
+
+// ---------- v1.0: writing spots, export, overview, retention ----------
+
+async function listSpots(env, classId) {
+  const rows = (await env.DB.prepare(
+    'SELECT w.pupil_id AS pupilId, p.name AS pupil, w.item_id AS item, w.ts, w.teacher FROM writing_spots w JOIN pupils p ON p.id = w.pupil_id WHERE w.class_id = ?1 ORDER BY w.ts DESC LIMIT 500').bind(classId).all()).results || [];
+  return json({ spots: rows });
+}
+
+async function addSpots(request, env, classId, who) {
+  const body = await readJson(request);
+  const p = await env.DB.prepare('SELECT id FROM pupils WHERE id = ?1 AND class_id = ?2').bind(Math.floor(+body.pupilId) || 0, classId).first();
+  if (!p) throw new HttpError(404, 'No such pupil in this class.');
+  const items = [...new Set((Array.isArray(body.items) ? body.items : []).map((x) => clip(x, 12)).filter((x) => ITEM.test(x)))].slice(0, 20);
+  const teacher = clip(who && who.name ? who.name : 'Admin', 60);
+  const now = Date.now();
+  if (items.length) await env.DB.batch(items.map((id) => env.DB.prepare('INSERT OR IGNORE INTO writing_spots (pupil_id, item_id, class_id, ts, teacher) VALUES (?1, ?2, ?3, ?4, ?5)').bind(p.id, id, classId, now, teacher)));
+  return json({ ok: true, added: items.length });
+}
+
+async function removeSpot(env, pupilId, item) {
+  await env.DB.prepare('DELETE FROM writing_spots WHERE pupil_id = ?1 AND item_id = ?2').bind(pupilId, item).run();
+  return json({ ok: true });
+}
+
+// Everything held about one pupil, so a teacher can answer a parent's request.
+async function exportPupil(env, id) {
+  const p = await env.DB.prepare('SELECT p.id, p.name, c.name AS class FROM pupils p JOIN classes c ON c.id = p.class_id WHERE p.id = ?1').bind(id).first();
+  const q = (sql) => env.DB.prepare(sql).bind(id).all().then((r) => r.results || []);
+  const [rounds, answers, spots, prog] = await Promise.all([
+    q('SELECT rid, mode, level, stars, first_right, items, ts FROM rounds WHERE pupil_id = ?1 ORDER BY ts'),
+    q('SELECT item_id, level, first_ok, revealed, kind, chosen, ts FROM answers WHERE pupil_id = ?1 ORDER BY ts'),
+    q('SELECT item_id, ts, teacher FROM writing_spots WHERE pupil_id = ?1 ORDER BY ts'),
+    q('SELECT data, updated_at FROM progress WHERE pupil_id = ?1'),
+  ]);
+  let progress = null; try { progress = prog[0] ? JSON.parse(prog[0].data) : null; } catch { progress = null; }
+  return json({ pupil: p, progress, rounds, answers, writing: spots, exportedAt: Date.now() });
+}
+
+export function retentionDays(env) {
+  const raw = env && env.RETENTION_DAYS;
+  if (raw === undefined || raw === null || raw === '') return DEFAULT_RETENTION_DAYS;
+  const n = Math.floor(+raw);
+  return Number.isFinite(n) && n >= 0 ? n : DEFAULT_RETENTION_DAYS; // 0 switches the automatic clean-up off
+}
+
+// Deletes classes that were archived more than `days` ago, with everything in them. Returns the names removed.
+export async function purgeArchived(env, now = Date.now()) {
+  const days = retentionDays(env);
+  if (days === 0) return { days, removed: [] };
+  const old = (await env.DB.prepare('SELECT id, name FROM classes WHERE archived = 1 AND archived_at IS NOT NULL AND archived_at < ?1').bind(now - days * DAY).all()).results || [];
+  for (const c of old) await deleteClass(env, c.id);
+  return { days, removed: old.map((c) => c.name) };
+}
+
+async function overview(env) {
+  const one = (sql, ...b) => env.DB.prepare(sql).bind(...b).first();
+  const days = retentionDays(env), now = Date.now();
+  const [classes, pupils, rounds, active] = await Promise.all([
+    one('SELECT COUNT(*) AS n FROM classes WHERE archived = 0'), one('SELECT COUNT(*) AS n FROM pupils'),
+    one('SELECT COUNT(*) AS n FROM rounds WHERE ts >= ?1', now - 7 * DAY), one('SELECT COUNT(DISTINCT pupil_id) AS n FROM rounds WHERE ts >= ?1', now - 7 * DAY),
+  ]);
+  const archived = ((await env.DB.prepare('SELECT c.id, c.name, c.archived_at, (SELECT COUNT(*) FROM pupils p WHERE p.class_id = c.id) AS pupils FROM classes c WHERE c.archived = 1 ORDER BY c.archived_at').all()).results || [])
+    .map((c) => ({ id: c.id, name: c.name, pupils: c.pupils, archivedAt: c.archived_at, purgeAt: days && c.archived_at ? c.archived_at + days * DAY : null }));
+  return json({ classes: classes.n, pupils: pupils.n, roundsThisWeek: rounds.n, activeThisWeek: active.n, retentionDays: days, archived });
 }
 
 // ---------- routing ----------
@@ -253,7 +348,16 @@ export async function teacherRoute(request, env, url, who = ADMIN) {
     if (m === 'POST') return addPupils(request, env, +x[1]);
   }
   if ((x = path.match(/^\/classes\/(\d+)\/pupils\/preview$/)) && m === 'POST') { needClass(who, +x[1]); return previewPupils(request, env, +x[1]); }
-  if ((x = path.match(/^\/classes\/(\d+)\/table$/)) && m === 'GET') { needClass(who, +x[1]); return classTable(env, +x[1]); }
+  if ((x = path.match(/^\/classes\/(\d+)\/table$/)) && m === 'GET') { needClass(who, +x[1]); return classTable(env, +x[1], url.searchParams.get('day')); }
+  if ((x = path.match(/^\/classes\/(\d+)\/writing$/))) {
+    needClass(who, +x[1]);
+    if (m === 'GET') return listSpots(env, +x[1]);
+    if (m === 'POST') return addSpots(request, env, +x[1], who);
+  }
+  if ((x = path.match(/^\/pupils\/(\d+)\/writing\/([A-Z]\d-\d{2})$/)) && m === 'DELETE') { await pupilClass(+x[1]); return removeSpot(env, +x[1], x[2]); }
+  if ((x = path.match(/^\/pupils\/(\d+)\/export$/)) && m === 'GET') { await pupilClass(+x[1]); return exportPupil(env, +x[1]); }
+  if (path === '/overview' && m === 'GET') { needAdmin(who); return overview(env); }
+  if (path === '/retention/run' && m === 'POST') { needAdmin(who); return json(await purgeArchived(env)); }
   if ((x = path.match(/^\/pupils\/(\d+)$/)) && m === 'DELETE') { await pupilClass(+x[1]); return deletePupil(env, +x[1]); }
   return null;
 }

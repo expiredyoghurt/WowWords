@@ -4,9 +4,7 @@
   'use strict';
   var D = window.WW, U = D.u;
   var CLASS_KEY = 'ww.class', OUTBOX_KEY = 'ww.outbox';
-  var LEVELS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31], ACTIVITIES = ['swap', 'match', 'scene', 'build', 'story', 'less', 'rung', 'senses'];
-  var ITEM_ID = /^([FI][1-8]|W[1-6]|V[1-6]|J[1-3])-\d{2}$/;
-  var session = null, flushing = false;
+    var session = null, flushing = false;
 
   function read(key, fallback) {
     try { var raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; } catch (e) { return fallback; }
@@ -16,39 +14,8 @@
   }
   var cap = function (n, max) { return Math.max(0, Math.min(max, isFinite(+n) ? Math.floor(+n) : 0)); };
 
-  /* Same logic as src/progress.js on the server (a test checks they agree). */
-  function sanitize(raw) {
-    var d = raw && typeof raw === 'object' ? raw : {}, out = { v: 1, levels: {}, cards: {}, missed: {}, seen: {}, wisely: {}, rounds: 0, pet: { c: 0, w: '', set: false } };
-    LEVELS.forEach(function (l) { var v = d.levels && d.levels[l]; if (v && v.done) out.levels[l] = { done: true, stars: Math.max(1, cap(v.stars, 3)) }; });
-    Object.keys(d.cards && typeof d.cards === 'object' ? d.cards : {}).forEach(function (k) { if (ITEM_ID.test(k) && d.cards[k]) out.cards[k] = 1; });
-    Object.keys(d.missed && typeof d.missed === 'object' ? d.missed : {}).forEach(function (k) { if (ITEM_ID.test(k) && cap(d.missed[k], 999)) out.missed[k] = cap(d.missed[k], 999); });
-    ACTIVITIES.forEach(function (a) { if (d.seen && d.seen[a]) out.seen[a] = true; });
-    [2, 5].forEach(function (l) { if (d.wisely && d.wisely[l]) out.wisely[l] = true; });
-    out.rounds = cap(d.rounds, 99999);
-    out.pet = cleanPet(d.pet, out.cards);
-    return out;
-  }
-  var ZONE_OF_PREFIX = { F: 'feelings', I: 'idioms', W: 'words', V: 'show', J: 'showjr' };
-  var ACCESSORY_AT = { heart: ['feelings', 24], bubble: ['idioms', 24], wings: ['words', 18], glasses: ['show', 18], lantern: ['showjr', 9] };
-  function cleanPet(raw, cards) {
-    var d = raw && typeof raw === 'object' ? raw : {}, pet = { c: cap(d.c, 3), w: '', set: !!d.set }, zc = {};
-    Object.keys(cards).forEach(function (id) { var z = ZONE_OF_PREFIX[id.charAt(0)]; if (z) zc[z] = (zc[z] || 0) + 1; });
-    var rule = ACCESSORY_AT[d.w];
-    if (rule && (zc[rule[0]] || 0) >= rule[1]) pet.w = d.w;
-    return pet;
-  }
-  function union(a, b) { var o = {}; Object.keys(a).concat(Object.keys(b)).forEach(function (k) { o[k] = 1; }); return Object.keys(o); }
-  function merge(a, b) {
-    var x = sanitize(a), y = sanitize(b), out = sanitize({});
-    LEVELS.forEach(function (l) { var p = x.levels[l], q = y.levels[l]; if (p || q) out.levels[l] = { done: true, stars: Math.max(p ? p.stars : 0, q ? q.stars : 0) }; });
-    union(x.cards, y.cards).forEach(function (k) { out.cards[k] = 1; });
-    union(x.missed, y.missed).forEach(function (k) { out.missed[k] = Math.max(x.missed[k] || 0, y.missed[k] || 0); });
-    ACTIVITIES.forEach(function (k) { if (x.seen[k] || y.seen[k]) out.seen[k] = true; });
-    [2, 5].forEach(function (l) { if (x.wisely[l] || y.wisely[l]) out.wisely[l] = true; });
-    out.rounds = Math.max(x.rounds, y.rounds);
-    out.pet = cleanPet(y.pet.set ? y.pet : x.pet, out.cards);
-    return out;
-  }
+  /* The rules live in the engine (and src/progress.js on the server uses the same file), so device and server cannot disagree. */
+  var sanitize = D.engine.sanitizeProgress, merge = D.engine.mergeProgress;
 
   /* One request. Resolves {status, data}; rejects {kind: 'network'} when the server cannot be reached. */
   function request(method, path, body, token) {
@@ -90,7 +57,7 @@
       U.profile(r.pupil.id);
       return request('GET', '/api/progress', undefined, session.token).then(expect).then(function (s) {
         var local = U.load(), merged = merge(local, s.progress);
-        merged.mute = local.mute;
+        merged.mute = local.mute; merged.calm = local.calm;
         U.replace(merged);
         queueProgress();
       }, function () { queueProgress(); }).then(function () { flush(); return r.pupil; });
@@ -131,7 +98,7 @@
     if (task.k === 'round') return request('POST', '/api/round', task.body, session.token);
     var local = U.load();
     return request('PUT', '/api/progress', { progress: local }, session.token).then(function (res) {
-      if (res.status === 200 && res.data && res.data.progress) { var m = merge(local, res.data.progress); m.mute = local.mute; U.replace(m); }
+      if (res.status === 200 && res.data && res.data.progress) { var m = merge(local, res.data.progress); m.mute = local.mute; m.calm = local.calm; U.replace(m); }
       return res;
     });
   }

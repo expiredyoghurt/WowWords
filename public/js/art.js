@@ -23,6 +23,8 @@
     story: function () { return svg(null, [stroke('M10 12h28'), stroke('M10 24h28'), stroke('M10 36h18')]); },
     less: function () { return svg(null, [stroke('M8 14h32'), stroke('M8 24h32', { 'stroke-dasharray': '2 7' }), stroke('M8 34h32', { 'stroke-dasharray': '2 7' })]); },
     rung: function () { return svg(null, [stroke('M10 12h18'), stroke('M10 24h24'), stroke('M10 36h30'), s('circle', { cx: 38, cy: 12, r: 3.5, fill: 'currentColor' })]); },
+    ladder: function () { return svg(null, [stroke('M10 38V28'), stroke('M20 38V22'), stroke('M30 38V15'), stroke('M40 38V8')]); },
+    strength: function () { return svg(null, [stroke('M8 32h32'), s('path', { d: 'M24 32L16 12M24 32l8-20', fill: 'none', stroke: 'currentColor', 'stroke-width': 3.2, 'stroke-linecap': 'round' }), s('circle', { cx: 24, cy: 34, r: 4, fill: 'currentColor' })]); },
     senses: function () { return svg(null, [stroke('M5 24c5-9 12-13 19-13s14 4 19 13c-5 9-12 13-19 13S10 33 5 24z'), s('circle', { cx: 24, cy: 24, r: 6, fill: 'currentColor' })]); },
     zfeelings: function () { return svg(null, [s('circle', { cx: 24, cy: 24, r: 17, fill: 'none', stroke: 'currentColor', 'stroke-width': 4 }), s('circle', { cx: 18, cy: 20, r: 2.6, fill: 'currentColor' }), s('circle', { cx: 30, cy: 20, r: 2.6, fill: 'currentColor' }), stroke('M16 29c4 5 12 5 16 0')]); },
     zidioms: function () { return svg(null, [stroke('M9 11h30a3 3 0 013 3v15a3 3 0 01-3 3H26l-9 8v-8h-8a3 3 0 01-3-3V14a3 3 0 013-3z', { 'stroke-width': 3.6 }), s('circle', { cx: 16, cy: 22, r: 2.4, fill: 'currentColor' }), s('circle', { cx: 24, cy: 22, r: 2.4, fill: 'currentColor' }), s('circle', { cx: 32, cy: 22, r: 2.4, fill: 'currentColor' })]); },
@@ -135,6 +137,7 @@
     if (id === 'bubble') return [s('path', { d: 'M62 2h30a4 4 0 014 4v9a4 4 0 01-4 4H78l-7 6v-6h-9a4 4 0 01-4-4V6a4 4 0 014-4z', fill: g || '#fff', stroke: INK, 'stroke-width': 2, 'stroke-linejoin': 'round' }), s('circle', { cx: 69, cy: 10.5, r: 1.8, fill: INK }), s('circle', { cx: 77, cy: 10.5, r: 1.8, fill: INK }), s('circle', { cx: 85, cy: 10.5, r: 1.8, fill: INK })];
     if (id === 'glasses') return [s('circle', { cx: 44, cy: 36, r: 8.5, fill: 'none', stroke: g ? '#B27A00' : INK, 'stroke-width': 2.6 }), s('circle', { cx: 60, cy: 36, r: 8.5, fill: 'none', stroke: g ? '#B27A00' : INK, 'stroke-width': 2.6 }), line('M52 36h0', 2.6)];
     if (id === 'lantern') return [line('M14 66v6', 2), s('rect', { x: 7, y: 72, width: 14, height: 15, rx: 4, fill: g || '#FFE27A', stroke: INK, 'stroke-width': 2.2 }), line('M14 76v7', 1.8)];
+    if (id === 'pen') return [s('path', { d: 'M80 70l8-20 5 3-8 20-6 3z', fill: g || '#FFE27A', stroke: INK, 'stroke-width': 1.8, 'stroke-linejoin': 'round' })];
     return [];
   }
   function wingsBehind(gold) {
@@ -177,6 +180,7 @@
     else if (id === 'bubble') nodes = [s('path', { d: 'M9 10h30a3 3 0 013 3v16a3 3 0 01-3 3H27l-9 8v-8H9a3 3 0 01-3-3V13a3 3 0 013-3z', fill: g || '#fff', stroke: INK, 'stroke-width': 2.6, 'stroke-linejoin': 'round' }), s('circle', { cx: 16, cy: 21, r: 2.4, fill: INK }), s('circle', { cx: 24, cy: 21, r: 2.4, fill: INK }), s('circle', { cx: 32, cy: 21, r: 2.4, fill: INK })];
     else if (id === 'wings') nodes = [s('path', { d: 'M24 28C10 6-2 22 6 34c5 7 13 5 18 0z', fill: g || '#fff', stroke: INK, 'stroke-width': 2.6, 'stroke-linejoin': 'round' }), s('path', { d: 'M24 28c14-22 26-6 18 6-5 7-13 5-18 0z', fill: g || '#fff', stroke: INK, 'stroke-width': 2.6, 'stroke-linejoin': 'round' })];
     else if (id === 'glasses') nodes = [s('circle', { cx: 15, cy: 26, r: 9, fill: 'none', stroke: g ? '#B27A00' : INK, 'stroke-width': 3.4 }), s('circle', { cx: 33, cy: 26, r: 9, fill: 'none', stroke: g ? '#B27A00' : INK, 'stroke-width': 3.4 }), line('M24 26h0', 3.4)];
+    else if (id === 'pen') nodes = [s('path', { d: 'M34 6l8 8-22 24-10 4 4-10z', fill: g || '#FFE27A', stroke: INK, 'stroke-width': 2.6, 'stroke-linejoin': 'round' }), line('M30 10l8 8', 2.4)];
     else nodes = [line('M24 6v8', 2.6), s('rect', { x: 14, y: 14, width: 20, height: 26, rx: 5, fill: g || '#FFE27A', stroke: INK, 'stroke-width': 2.6 }), line('M24 20v14', 2.4)];
     return svg('0 0 48 48', nodes);
   }

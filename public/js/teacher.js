@@ -98,8 +98,27 @@
           h('p', { class: 'muted' }, c.pupils + (c.pupils === 1 ? ' pupil' : ' pupils')),
           h('div', { class: 'row' }, btn('Open', 'primary', function () { classView(c.id); }, { 'aria-label': 'Open ' + c.name })));
       });
+      var ovBox = h('div', {});
+      var loadOverview = function () {
+        if (!S.me.admin) return;
+        api('GET', '/overview').then(function (o) {
+          clear(ovBox);
+          ovBox.appendChild(h('section', { class: 'card', 'aria-labelledby': 'h-ov' }, h('h2', { id: 'h-ov' }, 'Overview'),
+            h('div', { class: 'strip' },
+              h('div', { class: 'stat' }, h('b', {}, String(o.classes)), h('span', {}, 'live classes')),
+              h('div', { class: 'stat' }, h('b', {}, String(o.pupils)), h('span', {}, 'pupils')),
+              h('div', { class: 'stat' }, h('b', {}, String(o.activeThisWeek)), h('span', {}, 'played this week')),
+              h('div', { class: 'stat' }, h('b', {}, String(o.roundsThisWeek)), h('span', {}, 'rounds this week'))),
+            h('h3', {}, 'Retention'),
+            h('p', { class: 'small' }, o.retentionDays ? 'A class that has been archived for more than ' + o.retentionDays + ' days is deleted for good, with every pupil record in it. This runs once a week. Change the number with the RETENTION_DAYS setting; 0 switches it off.' : 'Automatic deletion is switched off (RETENTION_DAYS is 0). Archived classes stay until someone deletes them.'),
+            o.archived.length ? h('ul', { class: 'names' }, o.archived.map(function (c) { return h('li', {}, h('span', {}, h('strong', {}, c.name), ' ', c.pupils + (c.pupils === 1 ? ' pupil' : ' pupils'), h('span', { class: 'small muted' }, c.purgeAt ? ' deleted after ' + new Date(c.purgeAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : ' kept')), btn('Open', 'link', function () { classView(c.id); }, { 'aria-label': 'Open ' + c.name })); })) : h('p', { class: 'muted small' }, 'No archived classes.'),
+            o.archived.length && o.retentionDays ? btn('Run clean-up now', '', function () { if (!window.confirm('Delete every archived class that is past the retention period now? This cannot be undone.')) return; api('POST', '/retention/run').then(function (r) { flash('ok', r.removed.length ? 'Deleted: ' + r.removed.join(', ') + '.' : 'Nothing was old enough yet.'); loadOverview(); }, fail); }) : null));
+        }, function () { /* the overview is optional */ });
+      };
+      loadOverview();
       frame('Classes', [
         h('h1', {}, 'Your classes'),
+        ovBox,
         h('form', { class: 'card', onsubmit: function (e) {
           e.preventDefault();
           if (!name.value.trim()) { flash('bad', 'Give the class a name.'); return; }
@@ -127,8 +146,9 @@
   }
 
   function classView(id, kind, text) {
-    Promise.all([api('GET', '/classes'), api('GET', '/classes/' + id + '/table')]).then(function (res) {
-      var cls = res[0].classes.filter(function (c) { return c.id === id; })[0], table = res[1];
+    var today = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / DAY);
+    Promise.all([api('GET', '/classes'), api('GET', '/classes/' + id + '/table?day=' + today), api('GET', '/classes/' + id + '/writing')]).then(function (res) {
+      var cls = res[0].classes.filter(function (c) { return c.id === id; })[0], table = res[1], spots = res[2].spots || [];
       if (!cls) { classesView(); return; }
       var reload = function (k, t) { classView(id, k, t); };
 
@@ -168,40 +188,101 @@
       var zoneName = function (l) { return zoneOf(l)[0]; }, zlev = function (l) { return l - zoneOf(l)[1] + 1; };
       var groupHeads = ZONES.map(function (z) { return [z[0], LV.filter(function (l) { return l >= z[1] && l <= z[2]; }).length]; }).filter(function (g) { return g[1]; });
       var levelHeads = LV.map(function (l) { return h('th', { scope: 'col' }, 'L' + zlev(l) + ' ', h('span', { class: 'small' }, table.levels[l])); });
-      var body = table.rows.map(function (r) {
+      /* One line on why a pupil may need a look. Plain words, no score. */
+      var flag = function (r) {
+        var idle = r.lastPlayed ? Math.floor((Date.now() - r.lastPlayed) / DAY) : null;
+        if (!r.rounds) return 'Not started';
+        if (idle !== null && idle >= 7) return 'Not played for ' + idle + ' days';
+        var stuck = r.topMisses.filter(function (m) { return m.misses >= 3; }).length;
+        if (stuck >= 2) return 'Missing the same phrases';
+        return '';
+      };
+      var played = table.rows.filter(function (r) { return r.weekRounds > 0; }).length;
+      var strip = h('section', { class: 'card strip', 'aria-label': 'This week' },
+        h('div', { class: 'stat' }, h('b', {}, String(table.weekRounds || 0)), h('span', {}, 'rounds this week')),
+        h('div', { class: 'stat' }, h('b', {}, played + ' of ' + table.rows.length), h('span', {}, 'pupils played')),
+        h('div', { class: 'stat' }, h('b', {}, String(table.rows.reduce(function (n, r) { return n + r.due; }, 0))), h('span', {}, 'phrases due for review')));
+      var order = table.rows.slice().sort(function (x, y) { return (flag(y) ? 1 : 0) - (flag(x) ? 1 : 0) || (x.name < y.name ? -1 : 1); });
+      var body = order.map(function (r) {
+        var f = flag(r);
         return h('tr', {},
           h('th', { scope: 'row' }, r.name, r.ahead ? h('span', { class: 'small', title: 'Trailblazer badge: finished every Words level' }, ' \u2605 Trailblazer') : null),
-          LV.map(function (l) { return h('td', {}, stars(r.levels[l])); }),
-          h('td', {}, ago(r.lastPlayed)),
-          h('td', {}, r.topMisses.length ? r.topMisses.map(function (m, i) { return h('span', {}, i ? ', ' : '', h('strong', {}, nm(m.id)), h('span', { class: 'small muted' }, ' ×' + m.misses)); }) : h('span', { class: 'muted' }, '–')));
+          h('td', {}, f ? h('span', { class: 'look' }, f) : h('span', { class: 'muted' }, '–')),
+          h('td', {}, ago(r.lastPlayed)), h('td', {}, String(r.weekRounds)), h('td', {}, String(r.met)), h('td', {}, String(r.secure)), h('td', {}, String(r.due)), h('td', {}, String(r.inWriting)),
+          h('td', {}, r.topMisses.length ? r.topMisses.map(function (m, i) { return h('span', {}, i ? ', ' : '', h('strong', {}, nm(m.id)), h('span', { class: 'small muted' }, ' ×' + m.misses)); }) : h('span', { class: 'muted' }, '–')),
+          LV.map(function (l) { return h('td', {}, stars(r.levels[l])); }));
+      });
+      var csvBtn = btn('Download CSV', '', function () {
+        var q = function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; };
+        var lines = [['Pupil', 'Last played', 'Rounds this week', 'Phrases met', 'Secure', 'Due for review', 'Seen in writing', 'Most missed'].concat(LV.map(function (l) { return zoneName(l) + ' L' + zlev(l) + ' stars'; })).map(q).join(',')];
+        table.rows.forEach(function (r) { lines.push([r.name, r.lastPlayed ? new Date(r.lastPlayed).toISOString().slice(0, 10) : '', r.weekRounds, r.met, r.secure, r.due, r.inWriting, r.topMisses.map(function (m) { return nm(m.id) + ' x' + m.misses; }).join('; ')].concat(LV.map(function (l) { return r.levels[l] || 0; })).map(q).join(',')); });
+        var a = h('a', { href: URL.createObjectURL(new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv' })), download: cls.name.replace(/[^A-Za-z0-9]+/g, '-') + '-wow-words.csv' });
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
       });
       var progress = h('section', { class: 'card', 'aria-labelledby': 'h-progress' },
-        h('h2', { id: 'h-progress' }, 'Progress'),
+        h('div', { class: 'row center' }, h('h2', { id: 'h-progress', style: 'margin:0;flex:1' }, 'Progress'), table.rows.length ? csvBtn : null),
         table.rows.length ? [
           h('div', { class: 'tablewrap', tabindex: '0', role: 'region', 'aria-label': 'Progress table, scrolls sideways' },
-            h('table', {}, h('caption', { class: 'small muted', style: 'text-align:left;padding:8px 12px' }, 'Stars are the best round at each level. The last column is the three phrases that pupil missed most often on the first try.'),
+            h('table', {}, h('caption', { class: 'small muted', style: 'text-align:left;padding:8px 12px' }, 'Pupils who may need a look come first. Met = phrases won as cards. Secure = right first time on two days in two different activities. Due = ready to be asked again. Stars are the best round at each level.'),
               h('thead', {},
-                h('tr', {}, h('th', { scope: 'col', rowspan: 2 }, 'Pupil'), groupHeads.map(function (g) { return h('th', { scope: 'colgroup', colspan: g[1] }, g[0]); }), h('th', { scope: 'col', rowspan: 2 }, 'Last played'), h('th', { scope: 'col', rowspan: 2 }, 'Most missed phrases')),
+                h('tr', {}, h('th', { scope: 'col', rowspan: 2 }, 'Pupil'), h('th', { scope: 'col', rowspan: 2 }, 'Needs a look'), h('th', { scope: 'col', rowspan: 2 }, 'Last played'), h('th', { scope: 'col', rowspan: 2 }, 'Rounds this week'), h('th', { scope: 'col', rowspan: 2 }, 'Met'), h('th', { scope: 'col', rowspan: 2 }, 'Secure'), h('th', { scope: 'col', rowspan: 2 }, 'Due'), h('th', { scope: 'col', rowspan: 2 }, 'In writing'), h('th', { scope: 'col', rowspan: 2 }, 'Most missed phrases'), groupHeads.map(function (g) { return h('th', { scope: 'colgroup', colspan: g[1] }, g[0]); })),
                 h('tr', {}, levelHeads)),
               h('tbody', {}, body)))
         ] : h('p', { class: 'muted' }, 'No pupils yet. Paste their names below.'));
 
-      /* Heat map: every phrase, shaded by the share of answers that were missed first time. Counts are always printed, never colour alone. */
-      var heatBy = {};
+      /* Heat map: every phrase, shaded by the share of answers that were missed first time. Counts are always printed, never colour alone.
+         A phrase with fewer than five answers is grey: too few to say anything. */
+      var MIN = 5, heatBy = {}, hz = 'all';
       table.heat.forEach(function (c) { heatBy[c.id] = c; });
-      var shade = function (c) { if (!c || !c.attempts) return 'h0'; var r = c.misses / c.attempts; return r >= 0.5 ? 'h4' : r >= 0.35 ? 'h3' : r >= 0.2 ? 'h2' : 'h1'; };
-      var heatRows = LV.map(function (l) {
-        var cells = ((window.WW_DATA && window.WW_DATA.items) || []).filter(function (it) { return it.level === l; }).map(function (it) {
-          var c = heatBy[it.id];
-          return h('li', { class: 'heat ' + shade(c), title: c ? c.misses + ' missed of ' + c.attempts + ', ' + c.pupils + (c.pupils === 1 ? ' pupil' : ' pupils') : 'Not asked yet' },
-            h('span', {}, it.headword), h('span', { class: 'small' }, c ? c.misses + '/' + c.attempts : 'not yet'));
+      var itemBy = {}; ((window.WW_DATA && window.WW_DATA.items) || []).forEach(function (it) { itemBy[it.id] = it; });
+      var shade = function (c) { if (!c || c.attempts < MIN) return 'h0'; var r = c.misses / c.attempts; return r >= 0.5 ? 'h4' : r >= 0.35 ? 'h3' : r >= 0.2 ? 'h2' : 'h1'; };
+      var KIND_NAMES = { swap: 'Swap it', match: 'Match', scene: 'Fits the scene', build: 'Build it', story: 'Story order', less: 'Less is more', rung: 'Tell, idiom or show', senses: 'Which sense', ladder: 'Mild to strong', strength: 'Better or too much' };
+      var heatBox = h('div', {});
+      var paintHeat = function () {
+        clear(heatBox);
+        var shown = LV.filter(function (l) { return hz === 'all' || (zoneOf(l)[0] === hz); });
+        shown.forEach(function (l) {
+          var cells = ((window.WW_DATA && window.WW_DATA.items) || []).filter(function (it) { return it.level === l; }).map(function (it) {
+            var c = heatBy[it.id], conf = c && c.confused && c.confused.length && c.attempts >= MIN ? c.confused.map(function (x) { return nm(x.id); }).join(', ') : '';
+            var kinds = c && c.kinds ? Object.keys(c.kinds).map(function (k) { return (KIND_NAMES[k] || k) + ' ' + c.kinds[k].misses + '/' + c.kinds[k].attempts; }).join('; ') : '';
+            var tip = c ? c.misses + ' missed of ' + c.attempts + ', ' + c.pupils + (c.pupils === 1 ? ' pupil' : ' pupils') + (c.attempts < MIN ? '. Too few answers to read much into.' : '') + (kinds ? '. ' + kinds + '.' : '') : 'Not asked yet';
+            return h('li', { class: 'heat ' + shade(c) },
+              h('button', { type: 'button', class: 'heatbtn', title: tip, 'aria-label': it.headword + ': ' + tip + ' Open the teaching card.', onclick: function () { teachView(cls, it, c); } },
+                h('span', {}, it.headword), h('span', { class: 'small' }, c ? c.misses + '/' + c.attempts : 'not yet'),
+                conf ? h('span', { class: 'small conf' }, 'often mixed up with ' + conf) : null));
+          });
+          heatBox.appendChild(h('div', { class: 'heatrow' }, h('h3', {}, zoneName(l) + ' L' + zlev(l) + ' ' + table.levels[l]), h('ul', { class: 'heatlist' }, cells)));
         });
-        return h('div', { class: 'heatrow' }, h('h3', {}, zoneName(l) + ' L' + zlev(l) + ' ' + table.levels[l]), h('ul', { class: 'heatlist' }, cells));
-      });
+      };
+      var zoneBtns = h('div', { class: 'row center', role: 'group', 'aria-label': 'Zone' }, ['all'].concat(ZONES.filter(function (z) { return LV.some(function (l) { return l >= z[1] && l <= z[2]; }); }).map(function (z) { return z[0]; })).map(function (z) {
+        var b = btn(z === 'all' ? 'All zones' : z, hz === z ? 'primary' : '', function () { hz = z; [].forEach.call(zoneBtns.children, function (x) { x.className = x === b ? 'primary' : ''; x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); paintHeat(); }, { 'aria-pressed': hz === z ? 'true' : 'false' });
+        return b;
+      }));
+      paintHeat();
       var heat = h('section', { class: 'card', 'aria-labelledby': 'h-heat' },
         h('h2', { id: 'h-heat' }, 'Class heat map'),
-        h('p', { class: 'muted small' }, 'Each box is a phrase: misses / answers. Darker means more first-try misses. Light boxes with “not yet” have not been asked.'),
-        table.heat.length ? heatRows : h('p', { class: 'muted' }, 'Nothing to show until the class has played a round.'));
+        h('p', { class: 'muted small' }, 'Each box is a phrase: misses / answers. Darker means more first-try misses. Grey means fewer than ' + MIN + ' answers, too few to read much into. Open a box to teach the phrase.'),
+        table.heat.length ? [zoneBtns, heatBox] : h('p', { class: 'muted' }, 'Nothing to show until the class has played a round.'));
+
+      /* Spotted in writing: the teacher marks a phrase a pupil used in their own writing. */
+      var heads = ((window.WW_DATA && window.WW_DATA.items) || []).filter(function (it) { return it.register !== 'chatty'; });
+      var who = h('select', { id: 'spot-pupil', 'aria-label': 'Pupil' }, table.rows.map(function (r) { return h('option', { value: String(r.id) }, r.name); }));
+      var what = h('input', { type: 'text', id: 'spot-phrase', list: 'spot-list', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Phrase' });
+      var dl = h('datalist', { id: 'spot-list' }, heads.map(function (it) { return h('option', { value: it.headword }); }));
+      var spotMsg = h('p', { class: 'small muted', 'aria-live': 'polite' }, '');
+      var spotted = h('section', { class: 'card', 'aria-labelledby': 'h-spots' },
+        h('h2', { id: 'h-spots' }, 'Spotted in writing'),
+        h('p', { class: 'muted small' }, 'When a pupil uses one of these phrases in their own writing, record it. It shows as a gold edge on the card in their Phrase Book. Three of them earn the pen for their book friend. Pupils never see who or when.'),
+        table.rows.length ? h('form', { class: 'row', onsubmit: function (e) {
+          e.preventDefault();
+          var it = heads.filter(function (x) { return x.headword.toLowerCase() === what.value.trim().toLowerCase(); })[0];
+          if (!it) { spotMsg.textContent = 'Pick a phrase from the list.'; return; }
+          api('POST', '/classes/' + id + '/writing', { pupilId: +who.value, items: [it.id] }).then(function () { reload('ok', 'Recorded.'); }, fail);
+        } }, h('div', { class: 'grow' }, h('label', { for: 'spot-pupil' }, 'Pupil'), who), h('div', { class: 'grow' }, h('label', { for: 'spot-phrase' }, 'Phrase they used'), what, dl), h('button', { type: 'submit', class: 'primary' }, 'Record')) : null,
+        spotMsg,
+        spots.length ? h('ul', { class: 'names' }, spots.slice(0, 40).map(function (x) {
+          return h('li', {}, h('span', {}, h('strong', {}, x.pupil), ' ', nm(x.item), h('span', { class: 'small muted' }, ' ' + ago(x.ts))), btn('Undo', 'link', function () { api('DELETE', '/pupils/' + x.pupilId + '/writing/' + x.item).then(function () { reload('ok', 'Removed.'); }, fail); }, { 'aria-label': 'Undo ' + x.pupil + ' ' + nm(x.item) }));
+        })) : h('p', { class: 'muted' }, 'Nothing recorded yet.'));
 
       var area = h('textarea', { id: 'paste', 'aria-describedby': 'paste-help', spellcheck: 'false' });
       var out = h('div', { 'aria-live': 'polite' });
@@ -228,18 +309,66 @@
 
       var pupils = h('section', { class: 'card', 'aria-labelledby': 'h-pupils' }, h('h2', { id: 'h-pupils' }, 'Pupils (' + table.rows.length + ')'),
         table.rows.length ? h('ul', { class: 'names' }, table.rows.map(function (r) {
-          return h('li', {}, h('span', {}, r.name), btn('Remove', 'link', function () {
-            if (!window.confirm('Remove ' + r.name + ' and their progress? This cannot be undone.')) return;
+          return h('li', {}, h('span', {}, r.name), btn('Export', 'link', function () {
+            api('GET', '/pupils/' + r.id + '/export').then(function (d) {
+              var a = h('a', { href: URL.createObjectURL(new Blob([JSON.stringify(d, null, 2)], { type: 'application/json' })), download: r.name.replace(/[^A-Za-z0-9]+/g, '-') + '-wow-words-data.json' });
+              document.body.appendChild(a); a.click(); document.body.removeChild(a);
+            }, fail);
+          }, { 'aria-label': 'Export data for ' + r.name }), btn('Remove', 'link', function () {
+            if (!window.confirm('Remove ' + r.name + ' and everything held about them (progress, answers, writing records)? This cannot be undone.')) return;
             api('DELETE', '/pupils/' + r.id).then(function () { reload('ok', r.name + ' removed.'); }, fail);
           }, { 'aria-label': 'Remove ' + r.name }));
         })) : h('p', { class: 'muted' }, 'Nobody here yet.'));
 
-      frame(cls.name, [h('p', {}, btn('← All classes', 'link', classesView)), head, progress, heat, add, pupils]);
+      var note = h('section', { class: 'card', 'aria-labelledby': 'h-data' }, h('h2', { id: 'h-data' }, 'What Wow Words keeps'),
+        h('p', { class: 'small' }, 'A pupil’s first name as you typed it, which phrases they have met and how they answered, and any phrase you record as spotted in writing. No surname, photo, email or free text from children. Progress and answers are visible only to the teachers of this class and the admin.'),
+        h('p', { class: 'small' }, 'Export gives you everything held about one pupil. Remove deletes it all. An archived class is deleted automatically after the retention period shown to the admin (90 days unless changed).'));
+      frame(cls.name, [h('p', {}, btn('← All classes', 'link', classesView)), head, strip, progress, heat, spotted, add, pupils, note]);
       if (kind) flash(kind, text);
     }, fail);
   }
 
+  /* ---------- Teach this: one phrase, big enough for the board, printable as a writing prompt ---------- */
+  function teachView(cls, it, c) {
+    var pron = it.g === 'm' ? 'his' : it.g === 'f' ? 'her' : 'their';
+    var fill = function (t) { return String(t).replace(/\{his\}/g, pron).replace(/\{he\}/g, it.g === 'm' ? 'he' : it.g === 'f' ? 'she' : 'they'); };
+    var model = fill(it.swap.sentence.replace(/\{\{(.+?)\}\}/, it.swap.use));
+    var plain = fill(it.swap.sentence.replace(/\{\{(.+?)\}\}/, '$1'));
+    var prompts = [it.scene && it.scene.text].concat((it.ctx || []).map(function (x) { return x.scene && x.scene.text; })).filter(Boolean).slice(0, 3);
+    var confused = c && c.confused && c.confused.length ? c.confused.map(function (x) { var o = ((window.WW_DATA && window.WW_DATA.items) || []).filter(function (y) { return y.id === x.id; })[0]; return o ? o.headword + ' (' + o.meaning + ')' : x.id; }) : [];
+    frame('Teach this', [
+      h('p', { class: 'noprint' }, btn('← Back to ' + cls.name, 'link', function () { classView(cls.id); })),
+      h('section', { class: 'card teach' },
+        h('h1', { class: 'teach-phrase' }, it.headword),
+        h('p', { class: 'teach-means' }, h('b', {}, it.zone === 'show' || it.zone === 'showjr' ? 'Shows someone who is ' : 'Means '), it.meaning),
+        h('p', { class: 'teach-line' }, h('span', { class: 'tag' }, 'Plain'), plain),
+        h('p', { class: 'teach-line' }, h('span', { class: 'tag' }, 'Better'), model),
+        c ? h('p', { class: 'muted' }, 'This class: ' + c.misses + ' missed of ' + c.attempts + ' answers' + (c.attempts < 5 ? ' (too few to read much into)' : '') + '.') : null,
+        confused.length ? h('p', { class: 'muted' }, 'Often mixed up with: ' + confused.join('; ') + '.') : null,
+        it.register === 'chatty' ? h('p', { class: 'badge' }, 'Chatty: for speech, not for writing') : null),
+      h('section', { class: 'card teach' },
+        h('h2', {}, 'Take it to your book'),
+        h('p', { class: 'muted small' }, 'Finish the line in your own writing book, in your own words. Use the phrase only if it fits.'),
+        h('ol', { class: 'bridge' }, prompts.map(function (t) { return h('li', {}, fill(t).replace('___', '__________')); })),
+        h('p', { class: 'small muted' }, 'Written in pencil, not typed: children write in their books and a teacher records it under Spotted in writing.')),
+      h('div', { class: 'noprint row center' }, btn('Print', 'primary', function () { window.print(); }))
+    ]);
+  }
+
   /* ---------- the class code card (this is what gets printed) ---------- */
+  function qrSvg(text) {
+    if (typeof window.qrcode !== 'function') return null;
+    try {
+      var qr = window.qrcode(0, 'M'); qr.addData(text); qr.make();
+      var n = qr.getModuleCount(), q = 4, size = n + q * 2, d = '';
+      for (var r = 0; r < n; r++) for (var c = 0; c < n; c++) if (qr.isDark(r, c)) d += 'M' + (c + q) + ' ' + (r + q) + 'h1v1h-1z';
+      var ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'), p = document.createElementNS(ns, 'path');
+      svg.setAttribute('viewBox', '0 0 ' + size + ' ' + size); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'QR code that opens Wow Words with this class code filled in');
+      svg.setAttribute('class', 'qr'); svg.setAttribute('shape-rendering', 'crispEdges');
+      p.setAttribute('d', d); p.setAttribute('fill', '#000'); svg.appendChild(p);
+      return svg;
+    } catch (e) { return null; }
+  }
   function cardView(cls) {
     frame('Class code card', [
       h('p', { class: 'noprint' }, btn('← Back to ' + cls.name, 'link', function () { classView(cls.id); })),
@@ -248,6 +377,8 @@
         h('p', { style: 'font-size:26px;font-weight:700;margin:0' }, cls.name),
         h('p', { class: 'muted', style: 'margin:12px 0 0' }, 'Class code'),
         h('div', { class: 'big', 'aria-label': 'Class code ' + cls.code.split('').join(' ') }, cls.code),
+        qrSvg(location.origin + '/?c=' + cls.code),
+        h('p', { class: 'small muted' }, 'Scan to open the game with the code ready. Or follow the steps below.'),
         h('ol', {}, h('li', {}, 'Open ', h('span', { class: 'url' }, location.origin + '/')), h('li', {}, 'Tap My class.'), h('li', {}, 'Type the code above once.'), h('li', {}, 'Each child taps their own name.'))),
       h('div', { class: 'noprint row center' }, btn('Print', 'primary', function () { window.print(); }))
     ]);

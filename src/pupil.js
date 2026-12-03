@@ -46,11 +46,19 @@ export async function authPupil(env, payload) {
   return { id: row.id, name: row.name, classId: row.class_id };
 }
 
+// Phrases a teacher saw in this pupil's writing. Only the server writes these.
+export async function usedFor(env, pupilId) {
+  const rows = (await env.DB.prepare('SELECT item_id FROM writing_spots WHERE pupil_id = ?1').bind(pupilId).all()).results || [];
+  const used = {};
+  for (const r of rows) used[r.item_id] = 1;
+  return used;
+}
+
 export async function getProgress(env, p) {
   const row = await env.DB.prepare('SELECT data FROM progress WHERE pupil_id = ?1').bind(p.id).first();
   let data = null;
   try { data = row ? JSON.parse(row.data) : null; } catch { data = null; }
-  return json({ progress: sanitize(data) });
+  return json({ progress: sanitize(data, await usedFor(env, p.id)) });
 }
 
 export async function putProgress(request, env, p) {
@@ -58,10 +66,12 @@ export async function putProgress(request, env, p) {
   const row = await env.DB.prepare('SELECT data FROM progress WHERE pupil_id = ?1').bind(p.id).first();
   let old = null;
   try { old = row ? JSON.parse(row.data) : null; } catch { old = null; }
-  const merged = merge(old, body.progress);
+  const used = await usedFor(env, p.id);
+  const merged = merge(old, body.progress, used);
+  const stored = { ...merged, used: {} }; // `used` is not kept in the blob: it is read from writing_spots each time
   await env.DB
     .prepare('INSERT INTO progress (pupil_id, data, updated_at) VALUES (?1, ?2, ?3) ON CONFLICT(pupil_id) DO UPDATE SET data = ?2, updated_at = ?3')
-    .bind(p.id, JSON.stringify(merged), Date.now())
+    .bind(p.id, JSON.stringify(stored), Date.now())
     .run();
   return json({ progress: merged });
 }
@@ -74,10 +84,11 @@ export async function postRound(request, env, p) {
   const mode = b.mode === 'practise' ? 'practise' : 'level';
   const level = mode === 'level' ? Math.max(1, Math.min(31, int(b.level, 1))) : 0;
   const stars = mode === 'level' ? Math.max(1, Math.min(3, int(b.stars, 1))) : 0;
-  const KINDS = ['swap', 'match', 'scene', 'build', 'story', 'less', 'rung', 'senses'];
+  const KINDS = ['swap', 'match', 'scene', 'build', 'story', 'less', 'rung', 'senses', 'ladder', 'strength'];
+  const ITEM = /^([FI][1-8]|W[1-6]|V[1-6]|J[1-3])-\d{2}$/;
   const results = (Array.isArray(b.results) ? b.results : []).slice(0, 24)
-    .map((r) => ({ id: clip(r && r.id, 12), level: int(r && r.level, 0), first: !!(r && r.first), revealed: !!(r && r.revealed), kind: KINDS.includes(r && r.kind) ? r.kind : 'swap' }))
-    .filter((r) => /^([FI][1-8]|W[1-6]|V[1-6]|J[1-3])-\d{2}$/.test(r.id) && r.level >= 1 && r.level <= 31);
+    .map((r) => ({ id: clip(r && r.id, 12), level: int(r && r.level, 0), first: !!(r && r.first), revealed: !!(r && r.revealed), kind: KINDS.includes(r && r.kind) ? r.kind : 'swap', chosen: ITEM.test(clip(r && r.chosen, 12)) ? clip(r.chosen, 12) : null }))
+    .filter((r) => ITEM.test(r.id) && r.level >= 1 && r.level <= 31);
   const now = Date.now();
   const first = results.filter((r) => r.first).length; // phrases got right first time
   const made = await env.DB
@@ -86,8 +97,8 @@ export async function postRound(request, env, p) {
     .first();
   if (made) {
     const stmts = results.map((r) =>
-      env.DB.prepare('INSERT INTO answers (rid, pupil_id, class_id, item_id, level, first_ok, revealed, kind, ts) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)')
-        .bind(rid, p.id, p.classId, r.id, r.level, r.first ? 1 : 0, r.revealed ? 1 : 0, r.kind, now));
+      env.DB.prepare('INSERT INTO answers (rid, pupil_id, class_id, item_id, level, first_ok, revealed, kind, ts, chosen) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)')
+        .bind(rid, p.id, p.classId, r.id, r.level, r.first ? 1 : 0, r.revealed ? 1 : 0, r.kind, now, r.first ? null : r.chosen));
     if (stmts.length) await env.DB.batch(stmts);
   }
   return json({ ok: true, counted: !!made });
