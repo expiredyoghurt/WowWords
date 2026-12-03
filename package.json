@@ -1,6 +1,6 @@
 {
   "name": "wow-words",
-  "version": "0.8.0",
+  "version": "1.0.0",
   "description": "Wow Words: tap-only phrase and word practice for Primary 2 to 6.",
   "private": true,
   "type": "module",

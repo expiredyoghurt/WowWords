@@ -1,0 +1,155 @@
+{
+ "level": 2,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Wei Jie {{was very sad}} when the swimming lesson was cancelled again.",
+     "sc": "A thunderstorm stopped the whole class from using the pool, and Wei Jie sat alone on the bench. He ___.",
+     "b": "Wei Jie|was|down in the dumps|at|the pool."
+    },
+    {
+     "sw": "Daniel {{was very sad}} when the Chinese New Year holiday ended.",
+     "sc": "Daniel’s class team lost the final of the school quiz after leading all the way. He ___.",
+     "b": "Daniel|was|down in the dumps|after|the quiz."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Su Lin {{heard very sad news}} about a neighbour’s home after the storm.",
+     "sc": "The radio said floods had swept through a faraway village, and many families had lost their homes. Mei ___.",
+     "b": "Mei|heard heart-rending news|on|the radio."
+    },
+    {
+     "sw": "Zara {{heard very sad news}} about a boy who lost his home.",
+     "sc": "At assembly, the principal read a letter from a village school that had lost its library in a fire. Zara ___.",
+     "b": "Zara|heard heart-rending news|from|her teacher."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Rina {{was a little sad}} when her cousins left after the long weekend.",
+     "sc": "Rina saved a seat for her friend at recess, but the friend sat with another group. She ___.",
+     "b": "Rina|was|feeling blue|at|recess."
+    },
+    {
+     "sw": "Siti {{was a little sad}} when her favourite show ended last night.",
+     "sc": "Siti’s favourite show ended last night, and the sofa felt too quiet. She ___.",
+     "b": "Siti|was|feeling blue|after|the show."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Arjun {{was very sad}} when he gave away his old bicycle.",
+     "sc": "Arjun’s family packed the last box and left the flat where he had grown up. He ___.",
+     "b": "Arjun|was|heavy-hearted|at|the door."
+    },
+    {
+     "sw": "Wei Jie {{was very sad}} when the school year ended.",
+     "sc": "Wei Jie carried his old toys to the donation box at the void deck, knowing he had outgrown them. He ___.",
+     "b": "Wei Jie|was|heavy-hearted|at|the void deck."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Jun Hao {{was deeply unhappy}} after his old school was knocked down.",
+     "sc": "The school hall where Jun Hao had spent six happy years was pulled down, and nothing was left. He ___.",
+     "b": "Jun Hao|was|wretched with grief|at|the news."
+    },
+    {
+     "sw": "Daniel {{was extremely sad}} when his grandmother’s old house had to be sold.",
+     "sc": "Daniel’s grandparents’ house, full of his happiest memories, was sold to strangers, and the keys were handed over. He ___.",
+     "b": "Daniel|was|wretched with grief|at|the house."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Priya {{was sad and bored}} while she stayed home with a cold.",
+     "sc": "Priya had a cold and stayed home all week, with nothing to do and nobody to play with. She ___.",
+     "b": "Priya|was|in the doldrums|at|home."
+    },
+    {
+     "sw": "Zara {{was sad and bored}} after the exciting school camp was over.",
+     "sc": "Camp had ended, and every day now felt like the same grey routine of homework and chores. Zara ___.",
+     "b": "Zara|was|in the doldrums|after|the camp."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "“I {{was very sad}} when the National Day show was cancelled,” said Siti.",
+     "sc": "Siti had waited all week to watch the National Day fireworks, but the rain stopped the show. She said, “I ___.”",
+     "b": "“I|was|bummed out|tonight,”|said Siti."
+    },
+    {
+     "sw": "“I {{was very sad}} when the zoo trip was postponed,” said Raj.",
+     "sc": "Raj had looked forward to the zoo trip for weeks, but it was postponed because of the haze. He said, “I ___.”",
+     "b": "“I|was|bummed out|yesterday,”|said Raj."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Rina {{cried a lot}} when her balloon floated up over the playground.",
+     "sc": "Rina’s grandmother’s teapot slipped from her hands and smashed on the kitchen floor in front of everyone. She ___.",
+     "b": "Rina|was|reduced to tears|at|the party."
+    },
+    {
+     "sw": "Mei Ling {{cried a lot}} when she lost her pocket money at the market.",
+     "sc": "Mei Ling’s mind went blank during her solo on stage, and everyone in the hall looked at her. She ___.",
+     "b": "Mei Ling|was|reduced to tears|on|the stage."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Ethan {{looked very sad}} when his sandcastle was washed away by a wave.",
+     "sc": "Ethan trained hard for the relay team, but the coach did not call his name. He ___.",
+     "b": "Ethan|looked|crestfallen|at|the list."
+    },
+    {
+     "sw": "Nora {{looked very sad}} when the library was closed all day.",
+     "sc": "Nora saved her pocket money for weeks to see the science centre show, but all tickets were gone. She ___.",
+     "b": "Nora|looked|crestfallen|at|the gate."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "Arjun {{felt worried}} when he could not find his wallet at the market.",
+     "sc": "Arjun reached the school gate and remembered that his project was still on his desk at home. He ___.",
+     "b": "Arjun|had|a sinking feeling|at|the market."
+    },
+    {
+     "sw": "Jun Hao {{felt worried}} when the coach asked him to swim first.",
+     "sc": "Jun Hao had forgotten to study for the quiz, and the teacher was already handing out papers. He ___.",
+     "b": "Jun Hao|had|a sinking feeling|before|the quiz."
+    }
+   ]
+  }
+ ]
+}

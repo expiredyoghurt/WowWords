@@ -166,6 +166,104 @@ function checkShowItem(it, data, err) {
   }
 }
 
+
+/* ---------- v1.0 extras: extra contexts, Mild to strong ladders, Better or too much? questions ---------- */
+const FEEL_ZONES = ['feelings', 'idioms'];
+const run5 = (text) => { const w = words(text), set = new Set(); for (let i = 0; i + 5 <= w.length; i++) set.add(w.slice(i, i + 5).join(' ')); return set; };
+function textRules(err, tag, text, allowedWords = []) {
+  if (/['"]/.test(text)) err(tag, 'use curly quotes and apostrophes only');
+  for (const b of BLOCKED) { const re = new RegExp('(^|[^a-z])' + b + '[a-z]*', 'g'); let m; while ((m = re.exec(norm(text)))) { const w = (/[a-z]+/.exec(m[0].replace(/^[^a-z]/, '')) || [''])[0]; if (!allowedWords.some((a) => a.startsWith(w) || w.startsWith(a.replace(/s$/, '')))) err(tag, `blocked word "${w}"`); } }
+  for (const a of AMERICAN) if (new RegExp('\\b' + a + '\\b', 'i').test(text)) err(tag, `American spelling "${a}"`);
+}
+export function checkContexts(data, pdf = pdfTextAll(), opts = {}) {
+  const errors = [], err = (id, m) => errors.push(`${id}: ${m}`), pdfSix = sixGrams(pdf);
+  for (const it of data.items) {
+    if (!it.ctx) { if (opts.requireCtx && FEEL_ZONES.includes(it.zone)) err(it.id, 'needs 2 extra contexts'); continue; }
+    if (!FEEL_ZONES.includes(it.zone)) { err(it.id, 'extra contexts are only for Feelings and Idioms'); continue; }
+    if (it.ctx.length !== 2) err(it.id, `needs exactly 2 extra contexts (has ${it.ctx.length})`);
+    const use = resolveUse(it.swap.use, it.g), allowed = it.forms.flatMap((f) => words(f)).concat(words(it.headword));
+    const all = [{ s: it.swap.sentence.replace(/[{}]/g, ''), c: it.scene.text.replace('___', ' '), name: 'base' }];
+    it.ctx.forEach((c, k) => {
+      const tag = `${it.id} ctx${k + 1}`;
+      if (!c.swap || !c.scene || !c.build || !c.swap.sentence || !c.scene.text || !c.build.sentence) { err(tag, 'needs sw, sc and b'); return; }
+      if ((c.swap.sentence.match(/\{\{/g) || []).length !== 1 || !c.swap.plain) err(tag, 'swap needs exactly one {{plain words}}');
+      if ((c.scene.text.match(/___/g) || []).length !== 1) err(tag, 'scene needs exactly one ___');
+      const sceneSentences = c.scene.text.split(/(?<=[.!?”])\s+(?=[A-Z“])/).filter(Boolean);
+      if (sceneSentences.length !== 2) err(tag, `scene must have exactly two sentences (found ${sceneSentences.length})`);
+      if (!/___[^A-Za-z]*$/.test(c.scene.text) || !/[.!?”]$/.test(c.scene.text.trim())) err(tag, 'scene must end with the blank and a full stop');
+      const swapResult = c.swap.sentence.replace(/\{\{(.+?)\}\}/, use), sceneFilled = c.scene.text.replace('___', use), buildText = c.build.sentence.split('|').join(' ');
+      for (const [name, text] of Object.entries({ swap: swapResult, scene: sceneFilled, build: buildText })) {
+        const found = it.forms.filter((f) => hasPhrase(text, f)), total = it.forms.reduce((n, f) => n + countPhrase(text, f), 0);
+        if (found.length !== 1 || total !== 1) err(tag, `${name}: the phrase must appear exactly once (found ${total}) in "${text}"`);
+        textRules(err, `${tag} ${name}`, text, allowed);
+        if (it.register === 'chatty' && !/[“”]/.test(text)) err(tag, `${name}: a chatty phrase may only appear inside dialogue`);
+        let masked = norm(text); for (const f of it.forms) masked = masked.split(norm(f)).join(' | ');
+        for (const part of masked.split('|')) for (const gram of sixGrams(part)) if (pdfSix.has(gram)) err(tag, `${name}: 6-word run found in the PDFs: "${gram}"`);
+      }
+      if (it.forms.some((f) => hasPhrase(c.swap.plain || '', f))) err(tag, 'the plain words still contain the phrase');
+      if (hasPhrase(c.scene.text.replace('___', ' '), it.headword)) err(tag, 'the scene gives the phrase away');
+      if (!/^[A-Z“]/.test(c.swap.sentence) || !/[.!?”]$/.test(c.swap.sentence.trim())) err(tag, 'swap sentence needs a capital and a full stop');
+      const chunks = c.build.sentence.split('|');
+      if (chunks.length < 4 || chunks.length > 7) err(tag, `build needs 4 to 7 chunks (has ${chunks.length})`);
+      if (words(buildText).length > 12) err(tag, 'build is more than 12 words');
+      if (!chunks.some((x) => it.forms.some((f) => hasPhrase(x, f)))) err(tag, 'build: the phrase must stay whole in one chunk');
+      chunks.slice(1).forEach((x) => { if (/^[A-Z]/.test(x.trim()) && x.trim() !== 'I') err(tag, `build: chunk "${x}" starts with a capital but is not first`); });
+      chunks.slice(0, -1).forEach((x) => { if (/[.!?]$/.test(x.trim())) err(tag, `build: only the last chunk may end the sentence ("${x}")`); });
+      if (!/[.!?]$/.test(chunks[chunks.length - 1].trim())) err(tag, 'build: the last chunk must end the sentence');
+      if (new Set(chunks).size !== chunks.length) err(tag, 'build: two chunks are identical');
+      const valid = countValidOrders(chunks);
+      if (valid !== 1) err(tag, `build has ${valid} valid orders (must be exactly 1): ${c.build.sentence}`);
+      // a new context, not a reworded copy of another one
+      const mine = { s: swapResult.replace(use, ' '), c: sceneFilled.replace(use, ' ') };
+      for (const o of all) for (const [a, b] of [[mine.s, o.s], [mine.c, o.c], [mine.s, o.c], [mine.c, o.s]]) { const A = run5(a), B = run5(b); for (const g5 of A) if (B.has(g5)) err(tag, `shares the five-word run "${g5}" with ${o.name}`); }
+      all.push({ s: mine.s, c: mine.c, name: `ctx${k + 1}` });
+    });
+  }
+  return errors;
+}
+export function checkLadders(data, opts = {}) {
+  const errors = [], err = (id, m) => errors.push(`${id}: ${m}`), ids = new Set(), perLevel = {};
+  for (const l of data.ladders || []) {
+    if (ids.has(l.id)) err(l.id, 'duplicate ladder id'); ids.add(l.id);
+    perLevel[l.level] = (perLevel[l.level] || 0) + 1;
+    if (!(l.level >= 1 && l.level <= 8)) err(l.id, 'ladders are for Feelings levels 1 to 8');
+    if (!Array.isArray(l.items) || l.items.length !== 3 || new Set(l.items).size !== 3) { err(l.id, 'a ladder has three different phrases, mildest first'); continue; }
+    const its = l.items.map((x) => data.items.find((i) => i.id === x));
+    if (its.some((x) => !x)) { err(l.id, 'a phrase does not exist'); continue; }
+    its.forEach((x) => { if (x.level !== l.level) err(l.id, `${x.id} is not a level ${l.level} item`); if (x.register !== 'writing') err(l.id, `${x.id} is chatty, so it is not used in a ladder`); });
+    if (new Set(its.map((x) => x.headword)).size !== 3) err(l.id, 'two phrases are the same');
+    if (!l.reason || words(l.reason).length < 6) err(l.id, 'a ladder needs a reason of at least 6 words (why mild, medium, strong)');
+    textRules(err, l.id, l.reason || '');
+  }
+  if (!opts.partial) for (let k = 1; k <= 8; k++) if ((perLevel[k] || 0) < 2) err('ladders', `level ${k} needs at least 2 ladders`);
+  return errors;
+}
+export function checkStrength(data, opts = {}) {
+  const errors = [], err = (id, m) => errors.push(`${id}: ${m}`), ids = new Set(), perLevel = {};
+  for (const q of data.strength || []) {
+    if (ids.has(q.id)) err(q.id, 'duplicate question id'); ids.add(q.id);
+    perLevel[q.level] = (perLevel[q.level] || 0) + 1;
+    if (!(q.level >= 1 && q.level <= 8)) err(q.id, 'Better or too much? is for Feelings levels 1 to 8');
+    if (!['f', 'm'].includes(q.g)) err(q.id, 'g must be f or m');
+    if (!q.text || (q.text.match(/___/g) || []).length !== 1) { err(q.id, 'text needs exactly one ___'); continue; }
+    const sents = q.text.split(/(?<=[.!?”])\s+(?=[A-Z“])/).filter(Boolean);
+    if (sents.length !== 2) err(q.id, `text must have exactly two sentences (found ${sents.length})`);
+    if (!/___[^A-Za-z]*$/.test(q.text)) err(q.id, 'text must end with the blank');
+    if (!q.options || q.options.length !== 2 || q.options.filter((o) => o.right).length !== 1) { err(q.id, 'two options, exactly one right'); continue; }
+    const its = q.options.map((o) => data.items.find((i) => i.id === o.item));
+    if (its.some((x) => !x)) { err(q.id, 'an option does not exist'); continue; }
+    if (its[0].id === its[1].id) err(q.id, 'the two options are the same phrase');
+    its.forEach((x) => { if (x.level !== q.level) err(q.id, `${x.id} is not a level ${q.level} item`); if (x.register !== 'writing') err(q.id, `${x.id} is chatty, so it is not used here`); });
+    const filled = its.map((x) => q.text.replace('___', resolveUse(x.swap.use, q.g)));
+    its.forEach((x, k) => { if (hasPhrase(q.text.replace('___', ' '), x.headword) || x.forms.some((f) => hasPhrase(q.text.replace('___', ' '), f))) err(q.id, 'the text already contains an option'); textRules(err, q.id, filled[k], x.forms.flatMap((f) => words(f)).concat(words(x.headword))); });
+    if (!q.why || words(q.why).length < 6) err(q.id, 'why: explain the strength in at least 6 words');
+    textRules(err, q.id, q.why || '');
+    if (!['mild', 'strong'].includes(q.fits)) err(q.id, 'fits must be mild or strong (what the moment needs)');
+  }
+  if (!opts.partial) for (let k = 1; k <= 8; k++) if ((perLevel[k] || 0) < 3) err('strength', `level ${k} needs at least 3 questions`);
+  return errors;
+}
+
 export function check(data, pdf = pdfTextAll(), headwords = JSON.parse(readFileSync(join(ROOT, 'content/vocab_headwords.json'), 'utf8')), opts = {}) {
   const errors = [], flags = [];
   const err = (id, msg) => errors.push(`${id}: ${msg}`);
@@ -381,6 +479,7 @@ export function check(data, pdf = pdfTextAll(), headwords = JSON.parse(readFileS
     });
   }
   if ((data.less || []).length && !opts.partial) for (let l = 1; l <= data.groups.length; l++) if (!(data.zones || []).some((z) => (z.junior || z.shows) && l >= z.first && l <= z.last) && (lessLevels[l] || 0) < 2) err('less', `level ${l} needs at least 2 paragraphs`);
+  if (!opts.noExtras) { errors.push(...checkContexts(data, pdf, { requireCtx: !opts.partial && data.items.some((i) => i.ctx) })); errors.push(...checkLadders(data, opts)); errors.push(...checkStrength(data, opts)); }
   return { errors, flags };
 }
 
@@ -424,6 +523,12 @@ function selfTest(data) {
   cases.push(['Show Me: a sentence over 12 words', (d) => { const it = byId(d, 'J1-01'); it.swap.sentence = 'A big brown dog barked loudly and angrily at little Mei, and she {{was scared}}.'; }, /over 12 words/]);
   cases.push(['Show Me: an idiom rung', (d) => { byId(d, 'J1-01').idm = 'was scared stiff'; }, /no idiom rung/]);
   cases.push(['Show: a story whose last sentence lacks the detail', (d) => { const st = d.stories.find((x) => x.level === 23); st.sentences[2] = 'Finally, Mei went to bed.'; }, /last sentence must contain/]);
+  cases.push(['Context: a missing context', (d) => { byId(d, 'F1-01').ctx = byId(d, 'F1-01').ctx.slice(0, 1); }, /context|ctx/i]);
+  cases.push(['Context: a context repeats the base sentence', (d) => { const it = byId(d, 'F1-01'); it.ctx[0].scene.text = it.scene.text; }, /same|repeat|different|shares/i]);
+  cases.push(['Ladder: a chatty phrase', (d) => { const c = d.items.find((i) => i.register === 'chatty' && i.level <= 8); if (c) d.ladders[0].items[0] = c.id; else d.ladders[0].items[0] = d.ladders[0].items[1]; }, /chatty|three different/]);
+  cases.push(['Ladder: no reason', (d) => { d.ladders[0].reason = ''; }, /reason/]);
+  cases.push(['Strength: both options right', (d) => { d.strength[0].options.forEach((o) => { o.right = true; }); }, /exactly one right/]);
+  cases.push(['Strength: no why', (d) => { d.strength[0].why = ''; }, /why/]);
   let bad = 0;
   for (const [name, mutate, expect] of cases) {
     const d = clone();

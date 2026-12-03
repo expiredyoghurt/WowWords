@@ -1,0 +1,20 @@
+{ "ladders": [
+{"id":"LD1-1","level":1,"items":["F1-06","F1-03","F1-08"],"reason":"In high spirits is cheerful, over the moon is very pleased, and in seventh heaven is the best feeling ever."},
+{"id":"LD1-2","level":1,"items":["F1-09","F1-05","F1-01"],"reason":"A wide grin shows you are happy, jumping for joy means you cannot stay still, and a state of bliss is perfect happiness with no worries."},
+{"id":"LD1-3","level":1,"items":["F1-07","F1-10","F1-02"],"reason":"Having a whale of a time is plain enjoyment, walking on air feels weightless, and on cloud nine is extreme happiness."},
+{"id":"LD2-1","level":2,"items":["F2-03","F2-01","F2-05"],"reason":"Feeling blue is a little unhappy, down in the dumps is gloomy, and wretched with grief is deep sorrow over a great loss."},
+{"id":"LD2-2","level":2,"items":["F2-09","F2-04","F2-08"],"reason":"Crestfallen is disappointment, heavy-hearted is weighed down by sorrow, and reduced to tears is so upset that you cry."},
+{"id":"LD3-1","level":3,"items":["F3-09","F3-05","F3-01"],"reason":"Exasperated is annoyed and out of patience, on the warpath is angry and ready to scold, and blinded by rage is so furious you cannot think."},
+{"id":"LD3-2","level":3,"items":["F3-04","F3-08","F3-03"],"reason":"Expressing outrage is showing anger about something unfair, a tongue-lashing is a long angry scolding, and the third phrase is almost exploding with anger."},
+{"id":"LD4-1","level":4,"items":["F4-03","F4-02","F4-08"],"reason":"Goose bumps are a small shiver of fright, the second is sudden icy terror, and scared out of her wits is extreme fright."},
+{"id":"LD4-2","level":4,"items":["F4-07","F4-09","F4-10"],"reason":"On pins and needles is nervous waiting, shaking like a leaf is trembling badly, and hyperventilating is panic that affects your breathing."},
+{"id":"LD4-3","level":4,"items":["F4-05","F4-06","F4-04"],"reason":"A sense of foreboding is a worry about what may come, a heart missing a beat is a quick jolt of fear, and a deer in the headlights is frozen with fear."},
+{"id":"LD5-1","level":5,"items":["F5-05","F5-03","F5-06"],"reason":"Caught off guard is surprised when not ready, taken aback is a little shocked, and flabbergasted is shocked and amazed."},
+{"id":"LD5-2","level":5,"items":["F5-09","F5-02","F5-07"],"reason":"Confounded is puzzled and surprised, dumbstruck is silent with shock, and stupefied is too amazed to think clearly."},
+{"id":"LD6-1","level":6,"items":["F6-04","F6-02","F6-07"],"reason":"A ripple of excitement is small, adrenaline pumping is a rush of thrill, and bursting with excitement cannot be hidden at all."},
+{"id":"LD6-2","level":6,"items":["F6-10","F6-09","F6-01"],"reason":"Zeal is keen energy and interest, fervour is burning enthusiasm, and bouncing off the walls is too full of energy to settle."},
+{"id":"LD7-1","level":7,"items":["F7-04","F7-08","F7-06"],"reason":"A tender knee is only sore when touched, a throbbing toe beats with repeated pain, and an agonising toothache is very sharp, terrible pain."},
+{"id":"LD7-2","level":7,"items":["F7-01","F7-10","F7-02"],"reason":"A gruelling session is hard and tiring, a torturous wait is very unpleasant and seems endless, and torment is great suffering of body or mind."},
+{"id":"LD8-1","level":8,"items":["F8-03","F8-01","F8-09"],"reason":"Worn out is no energy left, the second is hardly able to move, and the third is barely able to stand."},
+{"id":"LD8-2","level":8,"items":["F8-10","F8-07","F8-05"],"reason":"Drained is emptied of strength, dog-tired is too tired to go on, and ready to drop is so tired you might fall down."}
+]}

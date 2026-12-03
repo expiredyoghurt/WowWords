@@ -1,0 +1,155 @@
+{
+ "level": 4,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "“I {{felt scared}} when the lift lights flickered at night,” said Priya.",
+     "sc": "A strange shadow moved across the wall of the empty void deck as Priya walked home alone. She said, “I ___.”",
+     "b": "“I|had|the heebie-jeebies|tonight,”|said Priya."
+    },
+    {
+     "sw": "“I {{felt scared}} when we told ghost stories at camp,” said Ethan.",
+     "sc": "Ethan lay in his sleeping bag at camp while everyone whispered about the old school’s ghost. He said, “I ___.”",
+     "b": "“I|had|the heebie-jeebies|at camp,”|said Ethan."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Zara {{was terrified}} when a hand touched her shoulder from behind.",
+     "sc": "Zara woke at night and saw a tall shape standing in the dark doorway of her room. She ___.",
+     "b": "Zara|felt|her blood run cold|at|the shape."
+    },
+    {
+     "sw": "Siti {{was terrified}} when she saw a long snake in the grass.",
+     "sc": "Siti stepped into the dark storeroom for the PE mats and something cold brushed her ankle. She ___.",
+     "b": "Siti|felt|her blood run cold|in|the storeroom."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Ravi {{felt a chill}} when the wind howled outside his window.",
+     "sc": "Ravi walked through the old, empty school hall at dusk, and the floor creaked behind him. He ___.",
+     "b": "Ravi|got goose bumps|in|the hall."
+    },
+    {
+     "sw": "Farid {{felt a chill}} when the scary music started in the film.",
+     "sc": "At the science centre, Farid stepped into a dark room where eerie whispers came from the speakers. He ___.",
+     "b": "Farid|got goose bumps|at|the exhibit."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Mei {{froze}} when a monkey jumped onto the bench beside her.",
+     "sc": "A big hissing cat leapt out in front of Mei in the dark corridor. She ___.",
+     "b": "Mei|stood like a deer caught in the headlights|in|the corridor."
+    },
+    {
+     "sw": "Zara {{froze}} when the teacher suddenly asked her to read aloud.",
+     "sc": "Zara stepped on stage and saw hundreds of faces, and every word of her speech vanished from her mind. She ___.",
+     "b": "Zara|stood like a deer caught in the headlights|on|stage."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Jun Hao {{felt uneasy}} when the old bridge began to creak under his feet.",
+     "sc": "The sea at East Coast Park turned strangely quiet, and all the birds flew away at once. Jun Hao ___.",
+     "b": "Jun Hao|had|a sense of foreboding|at|the beach."
+    },
+    {
+     "sw": "Arjun {{felt uneasy}} when the principal asked to see him after assembly.",
+     "sc": "Arjun’s parents whispered behind a closed door for an hour, and nobody told him why. He ___.",
+     "b": "Arjun|had|a sense of foreboding|at|home."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Priya {{was shocked}} when a loud bang came from the kitchen.",
+     "sc": "Priya was reading quietly in the library when a book crashed to the floor beside her. She ___.",
+     "b": "Priya|felt as if her heart missed a beat|in|the library."
+    },
+    {
+     "sw": "Siti {{was shocked}} when her brother jumped out from behind the door.",
+     "sc": "Siti was crossing the road when a bicycle suddenly sped past very close to her. She ___.",
+     "b": "Siti|felt as if her heart missed a beat|on|the road."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Ethan {{was very nervous}} while the teacher marked his spelling test.",
+     "sc": "Ethan stood in the school hall as the judges whispered together about the winner of the drawing contest. He ___.",
+     "b": "Ethan|was|on pins and needles|at|the hall."
+    },
+    {
+     "sw": "Daniel {{was very nervous}} while the lucky draw numbers were read out.",
+     "sc": "Daniel sat in the hall with his ticket in his hand, listening for the next number to be called. He ___.",
+     "b": "Daniel|was|on pins and needles|during|the draw."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Rina {{was very frightened}} when a cockroach flew onto her arm.",
+     "sc": "Rina was alone in the flat when the front door rattled loudly in the night. She ___.",
+     "b": "Rina|was|scared out of her wits|at|night."
+    },
+    {
+     "sw": "Nora {{was very frightened}} when a huge lizard dropped from the ceiling.",
+     "sc": "Nora opened the dusty cupboard at her grandparents’ house and something suddenly leapt out at her. She ___.",
+     "b": "Nora|was|scared out of her wits|at|the cupboard."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Arjun {{trembled}} when he had to walk across the dark field.",
+     "sc": "Arjun stood at the top of the high diving board for the first time and looked down at the water. He ___.",
+     "b": "Arjun|shook like a leaf|on|the board."
+    },
+    {
+     "sw": "Jia Hao {{trembled}} while he waited alone outside the principal’s office.",
+     "sc": "Jia Hao had to speak in front of the whole school for the very first time, and the hall went silent. He ___.",
+     "b": "Jia Hao|shook like a leaf|on|stage."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "Priya {{panicked}} when she realised she had left her bag on the bus.",
+     "sc": "Priya had five minutes before her speech, and she suddenly could not find her notes anywhere. She ___.",
+     "b": "Priya|began|to hyperventilate|before|the speech."
+    },
+    {
+     "sw": "Siti {{panicked}} when the door of the toilet stuck and would not open.",
+     "sc": "Siti was stuck at the very back of a packed, hot MRT carriage and could not reach the door. She ___.",
+     "b": "Siti|began|to hyperventilate|on|the MRT."
+    }
+   ]
+  }
+ ]
+}

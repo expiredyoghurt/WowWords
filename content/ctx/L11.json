@@ -1,0 +1,155 @@
+{
+ "level": 11,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Su Lin {{listened closely}} as Grandpa described his old kampong home.",
+     "sc": "Grandpa lowered his voice to tell a story from his boyhood. Su Lin ___.",
+     "b": "Su Lin|was|all ears|at|her grandparents’ house."
+    },
+    {
+     "sw": "Rina {{listened closely}} while the guide explained how the robot arm worked.",
+     "sc": "The science centre guide leaned forward to reveal a surprising fact about the robot. Rina ___.",
+     "b": "Rina|was|all ears|during|the tour."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Jia Hao {{avoided the point}} instead of admitting he had forgotten his homework.",
+     "sc": "Mum asked whether Jia Hao had finished his homework, but he only talked about the rain. He ___.",
+     "b": "Jia Hao|beat around the bush|at|tuition."
+    },
+    {
+     "sw": "Arjun {{avoided the point}} when Grandma asked who ate the last kueh.",
+     "sc": "Grandma asked who had eaten the last kueh, but Arjun spoke about the lovely weather. He ___.",
+     "b": "Arjun|beat around the bush|before|dinner."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Siti {{ignored the obvious problem}} as everyone chatted about food, not the leaking roof.",
+     "sc": "Everyone at the table chatted about food, but nobody mentioned the leaking roof. Siti ___.",
+     "b": "Siti|ignored the elephant in the room|at|dinner."
+    },
+    {
+     "sw": "Hui Min {{ignored the obvious problem}} as the club chatted about snacks, not the missing money.",
+     "sc": "The CCA members chatted about snacks, but nobody spoke about the missing money. Hui Min ___.",
+     "b": "Hui Min|ignored the elephant in the room|during|lunch."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Ethan {{tried to get praise}} by saying his drawing was terrible and waiting for replies.",
+     "sc": "Ethan held up his messy drawing and said loudly that it was awful, then waited. He ___.",
+     "b": "Ethan|fished for compliments|at|recess."
+    },
+    {
+     "sw": "Jun Hao {{tried to get praise}} by sighing that he was the slowest runner.",
+     "sc": "Jun Hao finished the race in tenth place and sighed that he was so slow. He ___.",
+     "b": "Jun Hao|fished for compliments|after|the race."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Farid {{talked big but did nothing}} about the robot he promised to build.",
+     "sc": "Farid promised loudly to build a robot by Friday, but he had not started. He ___.",
+     "b": "Farid|was|full of hot air|at|tuition."
+    },
+    {
+     "sw": "Wei Jie {{talked big but did nothing}} about baking cakes for the class.",
+     "sc": "Wei Jie promised loudly to bake cakes for the whole class, but the oven stayed cold. He ___.",
+     "b": "Wei Jie|was|full of hot air|at|recess."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Raj {{stayed quiet}} while his cousin told a long story full of mistakes.",
+     "sc": "Raj’s cousin told a story full of mistakes, and Raj wanted to correct him at once. He ___.",
+     "b": "Raj|held his tongue|at|the table."
+    },
+    {
+     "sw": "Kai {{stayed quiet}} when Grandpa told the same joke for the third time.",
+     "sc": "Grandpa told the same joke again, and Kai wanted to say he had heard it. He ___.",
+     "b": "Kai|held his tongue|during|the visit."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Zara {{told the secret by mistake}} when she asked about the surprise cake.",
+     "sc": "Zara promised to keep Dad’s surprise cake quiet, but she thanked Mum for it too early. She ___.",
+     "b": "Zara|let the cat out of the bag|at|breakfast."
+    },
+    {
+     "sw": "Mei Ling {{told the secret by mistake}} when she gushed about the farewell video.",
+     "sc": "Mei Ling’s class planned a farewell video for Ms Lee, but Mei Ling hummed its song in front of her. She ___.",
+     "b": "Mei Ling|let the cat out of the bag|at|recess."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "“Priya {{went quiet}} when the bus driver glanced back,” said Jun Hao.",
+     "sc": "The bus rang with loud chatter until the driver glanced into his mirror. Jun Hao said, “Priya ___.”",
+     "b": "“Priya|piped down|quickly,”|said Jun Hao."
+    },
+    {
+     "sw": "“Rina {{went quiet}} when the librarian raised her hand,” said Kai.",
+     "sc": "The library hummed with whispers until the librarian raised her hand. Kai said, “Rina ___.”",
+     "b": "“Rina|piped down|then,”|said Kai."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Siti {{was teasing her friend}} when she said a monkey was in class.",
+     "sc": "Siti told Mei there was a monkey in their classroom, then burst out giggling. She ___.",
+     "b": "Siti|was|pulling her friend’s leg|at|recess."
+    },
+    {
+     "sw": "Su Lin {{was teasing her friend}} by saying the canteen had run out of rice.",
+     "sc": "Su Lin told Rina the canteen had no rice left, then chuckled at her worried face. She ___.",
+     "b": "Su Lin|was|pulling her friend’s leg|during|recess."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "Daniel {{revealed the secret}} about the surprise trip to his cousin.",
+     "sc": "The family kept the trip to the zoo quiet, but Daniel told his cousin all about it. He ___.",
+     "b": "Daniel|spilled the beans|during|the call."
+    },
+    {
+     "sw": "Ravi {{revealed the secret}} about the class play before the show.",
+     "sc": "Ravi’s drama group promised to hide the ending of the play, but he told everyone at the canteen. He ___.",
+     "b": "Ravi|spilled the beans|at|recess."
+    }
+   ]
+  }
+ ]
+}

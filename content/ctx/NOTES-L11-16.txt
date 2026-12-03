@@ -1,0 +1,4 @@
+Chatty items (I3-08 pipe down, I8-05 make yourself scarce, I8-07 pig out): the checker needs the scene to end with the blank, so the scene ends “Name ___.” after “X said,” instead of the base pattern “Name ___,” he said. Teacher may want to confirm this reads naturally.
+I4-10 (the last straw): scenes end “That ___.” so “was the last straw” refers back to the event.
+I8-10 (get a kick out of): “it” in the use text refers to the event in the sentence before; check it reads naturally in the Swap sentences.
+Build chunks avoid capitalised last chunks (checker rule), so some names became “poor Kai.” etc.

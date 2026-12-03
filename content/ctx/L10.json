@@ -1,0 +1,42 @@
+{ "level": 10, "items": [
+{ "n": 1, "ctx": [
+ { "sw": "Aisyah {{faced it bravely}} and took the injection at the clinic.", "sc": "Kai trembled at the edge of the cold pool, but the swimming test started in one minute. He ___.", "b": "Kai|bit the bullet|at|the pool." },
+ { "sw": "Ravi {{faced it bravely}} and told Mum about his poor test marks.", "sc": "Siti was nervous about her first solo song, but the audience was already seated in the school hall. She ___.", "b": "Siti|bit the bullet|before|the song." }
+]},
+{ "n": 2, "ctx": [
+ { "sw": "Farid {{stopped for the day}} when the library announced it was closing.", "sc": "Nora’s family had cleaned the whole flat for Hari Raya since morning, and everyone’s arms ached. Mum ___.", "b": "Mum|called it a day|at|sunset." },
+ { "sw": "Hui Min {{stopped for the day}} after painting the CCA mural for two hours.", "sc": "Ravi had solved ten sums, but the numbers began to blur in front of his tired eyes. He ___.", "b": "Ravi|called it a day|after|ten sums." }
+]},
+{ "n": 3, "ctx": [
+ { "sw": "Mei {{became organised}} after she lost her pencil case twice in one week.", "sc": "Aisyah kept arriving late for CCA, but this week she wrote a timetable and was early every day. She ___.", "b": "Aisyah|got her act together|before|the show." },
+ { "sw": "Rina {{became organised}} after her teacher warned her about the late homework.", "sc": "Zara’s bag was always messy and her homework always late, until she made a plan with a tidy folder. She ___.", "b": "Zara|got her act together|for|the exam." }
+]},
+{ "n": 4, "ctx": [
+ { "sw": "Jia Hao {{tried it}} when his uncle offered to teach him chess.", "sc": "Ethan had never ridden a unicycle, but the CCA teacher held it steady and nodded kindly. He ___.", "b": "Ethan|gave it a shot|after|school." },
+ { "sw": "Arjun {{tried it}} when the stall owner let him have a go at pulling noodles.", "sc": "At the science centre, a guide invited Daniel to build a tiny rocket from straws. He ___.", "b": "Daniel|gave it a shot|at|the centre." }
+]},
+{ "n": 5, "ctx": [
+ { "sw": "Priya {{studied hard}} after her mum reminded her about the maths test.", "sc": "Zara’s spelling test was nine days away, so she cleared her desk and opened her notes. She ___.", "b": "Zara|hit the books|on|the weekend." },
+ { "sw": "Hui Min {{studied hard}} after the teacher handed back her poor spelling results.", "sc": "Nora wanted to score well in her exams, so she turned down the movie and sat at a library desk with her notes. She ___.", "b": "Nora|hit the books|at|the library." }
+]},
+{ "n": 6, "ctx": [
+ { "sw": "Siti {{tried every way}} to find her lost kitten near the void deck.", "sc": "Su Lin needed a rare book for her project, so she asked every librarian, visited three libraries and searched online. She ___.", "b": "Su Lin|left no stone unturned|for|the book." },
+ { "sw": "Nora’s dad {{tried every way}} to find the right piano teacher for her.", "sc": "Mum wanted the perfect cake for Grandma’s birthday, so she visited every bakery in town and phoned ten more. Mum ___.", "b": "Mum|left no stone unturned|for|the cake." }
+]},
+{ "n": 7, "ctx": [
+ { "sw": "Jun Hao {{ran extremely fast}} across the field when the final bell rang.", "sc": "Ethan heard the starting whistle at sports day and overtook every other runner in his race. He ___.", "b": "Ethan|ran like the wind|at|sports day." },
+ { "sw": "Ravi {{ran extremely fast}} to the shelter when the sudden rain began.", "sc": "Farid saw the ice cream van about to leave the playground, and he had his coins ready. He ___.", "b": "Farid|ran like the wind|to|the van." }
+]},
+{ "n": 8, "ctx": [
+ { "sw": "Jia Hao {{lost all his energy}} before the last lap of the swimming race.", "sc": "Arjun had cycled along East Coast Park for hours, and now his legs felt like jelly. He ___.", "b": "Arjun|ran out of steam|at|the bridge." },
+ { "sw": "Ravi {{lost all his energy}} while dancing at the Deepavali party late in the evening.", "sc": "Ethan skipped fast at the start, but by the hundredth skip his jumps got lower and lower. He ___.", "b": "Ethan|ran out of steam|during|the challenge." }
+]},
+{ "n": 9, "ctx": [
+ { "sw": "Rina {{made an attempt}} when the teacher asked who could build a paper bridge.", "sc": "Nobody in the family could finish the giant jigsaw, so Grandpa asked Hui Min to fill in the hardest corner. She ___.", "b": "Hui Min|took a crack at it|after|dinner." },
+ { "sw": "Aisyah {{made an attempt}} even though the sailing knot was very tricky.", "sc": "Every adult had failed to open Grandma’s stuck jar at the Hari Raya visit, so Aisyah walked forward. She ___.", "b": "Aisyah|took a crack at it|during|the visit." }
+]},
+{ "n": 10, "ctx": [
+ { "sw": "Arjun {{could not understand it}} even after his sister drew a diagram.", "sc": "Jun Hao’s cousin told him at the science centre that space has no edge and goes on for ever. He ___.", "b": "Jun Hao could not|wrap his head around it|at|the centre." },
+ { "sw": "Farid {{could not understand it}} when Dad explained how Wi-Fi travels.", "sc": "Raj’s sister explained how a robot could learn from pictures, but the idea seemed too big for him. He ___.", "b": "Raj could not|wrap his head around it|in|class." }
+]}
+]}

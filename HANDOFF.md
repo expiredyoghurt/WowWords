@@ -33,7 +33,7 @@ Levels are numbered globally (1 to 22) so no pupil progress ever needed migratin
 - **Stars.** 5 first-try rights = 3 stars, 3 or 4 = 2, otherwise 1. Finishing a round marks the level done whatever the stars, and keeps the best. Cards (phrases collected) are earned once and never lost.
 - **First-try right.** A hint on try two never counts as first time right. Match and Less is more get no hint.
 - **Practise** mixes phrases from the zones the pupil can see.
-- **Progress shape:** `{v, mute, calm, levels, cards, missed, seen, wisely, rounds}`. Guests (`Just try it`) never make a network request. Signed-in pupils sync progress and finished rounds; each round carries a `rid` made on the device, so a retry after bad wifi is counted once (`outbox` in localStorage).
+- **Progress shape:** `{v, mute, calm, levels, cards, missed, seen, wisely, rounds, pet, mem, lg, used}`. `mem[id]` is the per-phrase memory (box, last day, distinct right days, activities bitmask, update time, Secure stamp). `used` is owned by the server (writing_spots) and a device can never set it. The progress rules (sanitize, merge) live in `public/js/engine.js` only; `src/progress.js` imports that file, so the device and the server cannot disagree. Guests (`Just try it`) never make a network request. Signed-in pupils sync progress and finished rounds; each round carries a `rid` made on the device, so a retry after bad wifi is counted once (`outbox` in localStorage).
 - **localStorage keys:** `ww.progress`, `ww.progress.p` (per pupil), `ww.class` (saved class incl. `junior`), `ww.outbox`, `ww.zone`.
 
 ## 4. Repo map
@@ -49,7 +49,7 @@ public/            the game and the teacher page (static)
   js/teacher.js    teacher page
   js/items-data.js GENERATED (window.WW_DATA). Never edit by hand.
 src/               Worker: index.js routes, pupil.js, classes.js, accounts.js, auth.js, progress.js
-migrations/        0001_init.sql, 0002_junior.sql
+migrations/        0001_init.sql, 0002_junior.sql, 0003_v1.sql
 content/           the authored data (see section 6)
 scripts/           build-items, check-content, make-review, make-icons, serve
 test/              engine, server, ui, version, visual (+ helpers/d1.mjs, a SQLite stand-in for D1)
@@ -58,7 +58,7 @@ docs/              Wow-Words-Guide.pdf (0.6.0) and docs/guide-src/ (how to rebui
 
 **Server/API.** Pupil: `POST /api/class` (look up a class code), `POST /api/login`, `GET/PUT /api/progress`, `POST /api/round`. Teacher: `POST /api/teacher/login`, then everything under `/api/t/` (classes, pupils, class table and heat map, teacher accounts). `GET /api/meta` returns the version. Secrets: `teacher_user`, `teacher_password` (required), `session_secret` (optional). A rate limit (`RL_LOGIN`) guards logins.
 
-**Database.** `classes` (code, `junior`), `pupils`, `progress` (one JSON blob per pupil), `rounds`, `answers` (one row per item asked, with `kind`), `teachers`, `teacher_classes`, `meta`. The server clamps and sanitises everything a device sends (level 1 to 22, item id pattern, activity kinds).
+**Database.** `classes` (code, `junior`), `pupils`, `progress` (one JSON blob per pupil), `rounds`, `answers` (one row per item asked, with `kind` and, when wrong, `chosen`), `writing_spots` (phrases a teacher saw in writing), `teachers`, `teacher_classes`, `meta`. The server clamps and sanitises everything a device sends (level 1 to 22, item id pattern, activity kinds).
 
 ## 5. Run, test, deploy
 
@@ -103,10 +103,21 @@ content/levels/L1..L22.json  +  meta.json  +  lessismore.json
 1. **Idioms and Words wording is unreviewed.** Claude wrote it. Read `content/REVIEW.md` item by item before pupils use it. Idiom headwords have not been checked against any source list.
 2. **No tests with real pupils or real tablets.** Junior auto read-aloud depends on a British voice being installed on the device. Not tried on the deployed Worker, only on the local D1 stand-in.
 3. **The regular-class progress table is very wide** (16 level columns, plus Words once played). It scrolls sideways. Not redesigned.
-4. **Heat map** still shades small samples the same as large ones.
+4. ~~Heat map shades small samples~~ Fixed in 1.0: fewer than five answers is grey.
 5. **Guide is hand-written** and must be updated by hand each release (see `docs/guide-src/README.md`).
 6. **Badge rule is derived**, so it cannot be revoked per pupil. Say so if a teacher asks.
 7. `Wow-Words-REVIEW-*.md` files delivered alongside zips are copies of `content/REVIEW.md`; regenerate with `npm run make:review`.
+
+## 8.00 v1.0 built: honest data, "use it", polish (one pass)
+
+Chosen with Jeremy: no typed writing in the game; P2 to P6; AI-drafted extra sentences are acceptable (a teacher reads them); Secure = right first time on two different days in two different activities; data note approved; retention default 90 days (my choice, since no number was given).
+
+- **Memory and Secure** are in the engine (`recordAnswer`, `isDue`, `isSecure`, `playNext`). Pre-1.0 cards count as box 2 with a hashed spread (`lg` anchor day) so nothing falls due all at once. Merge is newest-wins per phrase with the earned parts (days, activities, Secure) kept by max/OR.
+- **Content**: extra contexts (`ctx`) rotate by how often a phrase was asked; ladders and strength questions only for Feelings 1 to 8. All of it is checked by `check-content.mjs`. It is AI-drafted and unreviewed by a teacher: `content/REVIEW.md` lists it and the authors' doubts.
+- **Server**: migration 0003; `answers.chosen`; `writing_spots`; the class table adds week rounds, met/secure/due and "often confused with"; export, overview, retention (`purgeArchived`, cron `scheduled` in `src/index.js`).
+- **UI**: Play next, stone state, Meet the phrases (tests turn it off with `WW_NO_MEET`; harness `{ meet: true }`), Is this you?, labelled top bar, Phrase Book filters, round-end writing prompt, `?c=CODE` QR sign-in (QR drawn with the vendored MIT `qrcode-generator`).
+- **Deferred on purpose**: pupil detail page, class focus, in-app review queue for AI content, soft-delete of classes, forced first password change, bulk account creation.
+- **Unverified**: no real children, no real tablets, no real voice. The retention cron has only been tested by calling `purgeArchived` directly, not by Cloudflare's scheduler. Spacing intervals (1, 3, 7, 21 days) are a reasonable default, not tuned.
 
 ## 8.0 v0.8 built: UI/UX and the book friend
 

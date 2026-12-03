@@ -2,6 +2,30 @@
 
 Newest first.
 
+## 1.0.0
+
+Built from the 0.9, 0.10 and polish plans in one pass. No typed writing: the game stays tap-only for P2 to P6.
+
+**0.9: honest data**
+- New: **per-phrase memory**. Each phrase has a box (0 to 4), the last day it was asked, the days it was answered right first time and which activities it was right in. Spaced review uses intervals of 1, 3, 7 and 21 days (school days are calendar days in Singapore time). A card still means "met"; **Secure** means right first time on two separate days in two different activities, and once earned it stays.
+- Changed: **Practise** weights phrases that are due, then never met, then the rest. Cards from before 1.0 count as box 2 with a small spread so they do not all fall due on one day.
+- New: **Play next** on Home (review when five or more are due, otherwise the next level, otherwise Practise) and **Continue level** beside it. Stones show a due mark or a Secure star.
+- New: the server keeps **what a pupil tapped when wrong** (`answers.chosen`) so the teacher heat map can say "often confused with". Progress rules now live in one file (the engine) and run on both the device and the server.
+- Fixed: Calm mode was reset when a pupil signed in.
+
+**0.10: use it**
+- New content: **two extra contexts for every Feelings and Idioms phrase (levels 1 to 16)**, drafted by AI and checked by an automatic checker (`npm run check:content`). A teacher should read them (see `content/REVIEW.md`).
+- New activities: **Mild to strong** (put three phrases of one feeling in order) and **Better or too much?** (which phrase fits how big the moment is). They come up every fourth round on Feelings levels 1 to 8.
+- New: **Meet the phrases** before a level is played for the first time; a wrong tile now says what it means; **Take it to your book** at the end of a round (a phrase to use in real writing).
+- New: teachers can mark a phrase as **spotted in writing**. It shows as a gold edge in the pupil's Phrase Book, and three of them unlock the **pen** for the book friend.
+
+**Polish**
+- Top-bar buttons have short labels; "Is this you?" with the book friend when a pupil who has played before taps a name; Phrase Book filters (All, Secure, Review, Not met).
+
+**Teacher and admin**
+- Class table: rounds this week, phrases met, Secure and due per pupil; heat map shows what a phrase is often confused with and counts per activity; spotted-in-writing list; CSV export; per-pupil data export.
+- Admin: overview and a **retention rule**: a class archived for more than **90 days** (`RETENTION_DAYS`, 0 turns it off) is deleted with all its data by a weekly scheduled run.
+
 ## 0.8.0
 
 - New: **Continue** button on Home, above the stones. It goes to the first open level in the current zone with no stars (through the Learn card), then to the lowest-starred level (straight into a round). It disappears when every level in the zone has 3 stars, and Practise becomes the main button.

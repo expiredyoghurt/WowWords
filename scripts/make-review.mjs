@@ -79,10 +79,20 @@ for (const group of data.groups) {
     lines.push(`  - Swap: ${swap}`);
     lines.push(`  - Scene: ${scene}`);
     lines.push(`  - Build: ${it.build.sentence.split('|').join(' / ')}${note}`);
+    (it.ctx || []).forEach((c, k) => {
+      const u = c.use ? res(it, c.use) : use;
+      lines.push(`  - Extra ${k + 1}: ${c.swap.sentence.replace(/\{\{(.+?)\}\}/, '[$1 → ' + u + ']')} / ${c.scene.text.replace('___', '**' + u + '**')} / ${c.build.sentence.split('|').join(' / ')}`);
+    });
     if (it.fam) {
       const m = /\{\{(.+?)\}\}/.exec(it.swap.sentence);
       lines.push(`  - Ladder: Tell “${m[1]}”${it.idm ? ` · Idiom “${res(it, it.idm)}”` : ''} · Show “${use}”${it.sense ? ` · sense: ${it.sense}` : ''} · family: ${it.fam}`);
     }
+  }
+  const glevel = data.groups.indexOf(group) + 1;
+  for (const l of (data.ladders || []).filter((x) => x.level === glevel)) lines.push(`- **Mild to strong (${l.id}):** ${l.items.map((i) => data.items.find((x) => x.id === i).headword).join(' → ')} (why: ${l.reason})`);
+  for (const q of (data.strength || []).filter((x) => x.level === glevel)) {
+    const [a, b] = q.options.map((o) => data.items.find((x) => x.id === o.item));
+    lines.push(`- **Better or too much? (${q.id}):** ${q.text} Right: **${(q.options.find((o) => o.right) && data.items.find((x) => x.id === q.options.find((o) => o.right).item).headword)}** (other: ${[a, b].find((x) => x.id !== q.options.find((o) => o.right).item).headword}). Why: ${q.why}`);
   }
   const s = data.stories.find((x) => x.level === data.groups.indexOf(group) + 1);
   lines.push(`- **Story order:** ${s.sentences.join(' ')} (why: ${s.reason})`);
@@ -92,5 +102,8 @@ for (const group of data.groups) {
   }
   lines.push('');
 }
+lines.push('# Author notes: where the AI-drafted v1.0 content is least certain', '');
+import { readdirSync } from 'node:fs';
+for (const f of readdirSync(join(ROOT, 'content/ctx')).filter((x) => /^NOTES/.test(x)).sort()) lines.push(`## ${f}`, '', readFileSync(join(ROOT, 'content/ctx', f), 'utf8').trim(), '');
 writeFileSync(join(ROOT, 'content/REVIEW.md'), lines.join('\n') + '\n');
 console.log('wrote content/REVIEW.md (' + lines.length + ' lines)');

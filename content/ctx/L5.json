@@ -1,0 +1,155 @@
+{
+ "level": 5,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Wei Jie {{was too surprised to speak}} when his cousin appeared at the market.",
+     "sc": "Wei Jie walked into the library and saw his teacher dressed as a giant bear. He ___.",
+     "b": "Wei Jie|was|at a loss for words|in|the library."
+    },
+    {
+     "sw": "Jun Hao {{could not say a word}} when the bus clapped for him.",
+     "sc": "Jun Hao arrived at the MRT station and found his whole football team waiting with a giant card. He ___.",
+     "b": "Jun Hao|was|at a loss for words|at|the station."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Rina {{was shocked into silence}} when the lift doors opened and her cousins cheered.",
+     "sc": "Rina’s grandfather, who always sat quietly, suddenly stood up and played a drum solo at the Chinese New Year dinner. She ___.",
+     "b": "Rina|was|dumbstruck|by|the solo."
+    },
+    {
+     "sw": "Zara {{was shocked}} when her brother handed her the lost keychain after a year.",
+     "sc": "At the science centre, Zara watched a robot call out her name and wave at her from the stage. She ___.",
+     "b": "Zara|was|dumbstruck|at|the science centre."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Ethan {{was a little shocked}} when his friend refused a free ice cream at recess.",
+     "sc": "Ethan’s calm grandmother said she wanted to ride the tallest roller coaster at the funfair. He ___.",
+     "b": "Ethan|was|taken aback|by|her answer."
+    },
+    {
+     "sw": "Raj {{was surprised}} when his neighbour offered him a lift to tuition.",
+     "sc": "At the PE lesson, the strictest coach in school suddenly gave Raj a high five and a big smile. He ___.",
+     "b": "Raj|was|taken aback|at|the offer."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Grandma {{gave everyone shocking news}} during the Hari Raya lunch.",
+     "sc": "Grandma sat the family down at the table and said she was moving to Johor next month. She ___.",
+     "b": "Grandma|dropped a bombshell|during|lunch."
+    },
+    {
+     "sw": "Nora {{gave her friends shocking news}} on the bus ride home.",
+     "sc": "At the CCA meeting, Nora told her team that she was leaving to join another club. She ___.",
+     "b": "Nora|dropped a bombshell|at|the meeting."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Arjun {{was surprised}} when a friend tapped his shoulder from behind in the library.",
+     "sc": "While Arjun queued for noodles at the canteen, a ball suddenly flew past his face. He ___.",
+     "b": "Arjun|was|caught off guard|by|the ball."
+    },
+    {
+     "sw": "Jia Hao {{was surprised}} when his mother asked him to sing at the dinner.",
+     "sc": "Jia Hao was daydreaming when his teacher suddenly asked him to read aloud. He ___.",
+     "b": "Jia Hao|was|caught off guard|during|the lesson."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Siti {{was shocked and amazed}} when the robot carried her bag.",
+     "sc": "Siti saw her father, who never danced, jump on stage and dance with the lion dance troupe. She ___.",
+     "b": "Siti|was|flabbergasted|at|the sight."
+    },
+    {
+     "sw": "Mei Ling {{was amazed}} when her dad bought her a puppy.",
+     "sc": "Mei Ling came home from school and found a fluffy puppy waiting in a box with her name on it. She ___.",
+     "b": "Mei Ling|was|flabbergasted|by|the gift."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Raj {{was too amazed to think}} when the water changed colour three times.",
+     "sc": "At the science centre, the water in the tube turned blue, then red, then clear, right in front of Raj. He ___.",
+     "b": "Raj|was|stupefied|by|the show."
+    },
+    {
+     "sw": "Daniel {{was amazed}} when his grandfather solved the hard puzzle in one minute.",
+     "sc": "Daniel saw a street performer at East Coast Park jump through three hoops in the air. He ___.",
+     "b": "Daniel|was|stupefied|by|the stunt."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Nora {{saw an amazing trick}} at the Chinese New Year show.",
+     "sc": "A street magician at East Coast Park pulled a long scarf out of a tiny cup. Nora ___.",
+     "b": "Nora|saw a jaw-dropping trick|at|the park."
+    },
+    {
+     "sw": "Zara {{saw an amazing trick}} when her uncle made a card disappear.",
+     "sc": "At the Deepavali gathering, Zara’s cousin balanced on one hand and spun a plate on his foot. She ___.",
+     "b": "Zara|saw a jaw-dropping trick|at|the party."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Wei Jie {{was puzzled}} when the lights in the hall switched on by themselves.",
+     "sc": "Wei Jie put his pencil case in his bag, yet it appeared on his desk with a note he had not written. He ___.",
+     "b": "Wei Jie|was|confounded|by|the note."
+    },
+    {
+     "sw": "Ethan {{was puzzled}} when the maths answer was different every time he checked.",
+     "sc": "Ethan added the same numbers three times and got three different answers. He ___.",
+     "b": "Ethan|was|confounded|by|the sum."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "Siti’s cousin {{called suddenly}} while the family was having lunch.",
+     "sc": "Nobody expected any visitors or calls on that quiet Sunday afternoon. Then Siti’s cousin ___.",
+     "b": "Siti’s cousin|called out of the blue|on|a Sunday."
+    },
+    {
+     "sw": "Madam Chua {{called suddenly}} on the first day of the school holidays.",
+     "sc": "Madam Chua had moved to Ipoh years ago and had never rung our family. One morning, she ___.",
+     "b": "Madam Chua|called out of the blue|before|breakfast."
+    }
+   ]
+  }
+ ]
+}

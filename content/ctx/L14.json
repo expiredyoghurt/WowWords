@@ -1,0 +1,155 @@
+{
+ "level": 14,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Ethan {{joined in straight away}} when Ms Lim needed one more dancer.",
+     "sc": "A game of five stones at the void deck needed one more player, and nobody had planned it. Jun Hao ___.",
+     "b": "Arjun joined in|at the drop of a hat|during|recess."
+    },
+    {
+     "sw": "Nora {{joined in right away}} when Aunty asked who could help wrap ketupat.",
+     "sc": "A guide at the science centre asked the group for one volunteer to try a game. Raj ___.",
+     "b": "Siti joined in|at the drop of a hat|at|the party."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Su Lin {{only just got there}} before the school hall doors were locked.",
+     "sc": "Rina’s tuition class would start at four, and her bus was stuck in traffic until one minute to four. She ___.",
+     "b": "Aisyah got there|by the skin of her teeth|for|assembly."
+    },
+    {
+     "sw": "Hui Min {{only just got there}} when the zoo tram was about to leave.",
+     "sc": "The ferry was pulling away from the jetty, and Mei jumped aboard just as the ramp began to lift. She ___.",
+     "b": "Zara got there|by the skin of her teeth|before|the bell."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Farid {{waited until nobody was looking}} before he sneaked a sweet from the jar.",
+     "sc": "Jia Hao had hidden a comic inside his library book, but the librarian stood right beside him. He ___.",
+     "b": "Arjun waited until|the coast was clear|at|recess."
+    },
+    {
+     "sw": "Mei {{waited until no one was near}} before she whispered the surprise to Ma.",
+     "sc": "Grandma was still busy in the living room, so Su Lin could not bring in the surprise cake yet. She ___.",
+     "b": "Mei waited until|the coast was clear|at|her grandma’s house."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Jun Hao {{was free from blame}} when the librarian found the missing book on a shelf.",
+     "sc": "The PE teacher checked the register and saw that Arjun was at CCA when the ball went missing. He ___.",
+     "b": "Farid|was|in the clear|after|the check."
+    },
+    {
+     "sw": "Raj {{was safe from blame}} when the photo showed he was far from the window.",
+     "sc": "Someone spilt paint in the art room, but Nora had been in the library all lunch with Ms Chen. She ___.",
+     "b": "Nora|was|in the clear|after|recess."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Aisyah {{decided as things happened}} because nobody knew the order of the show.",
+     "sc": "Hui Min’s cousins arrived early for the Deepavali visit, and nothing had been arranged for the afternoon. She ___.",
+     "b": "Priya|played it by ear|during|the quiz."
+    },
+    {
+     "sw": "Zara {{decided each step as it came}} during the treasure hunt at the zoo.",
+     "sc": "Ms Tan gave Siti a map but no instructions for the zoo trip, so nothing was fixed. She ___.",
+     "b": "Siti|played it by ear|at|the zoo."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Su Lin {{jogged in any kind of weather}} to stay fit for netball.",
+     "sc": "Su Lin’s jogging group met at the park every morning, even when it poured or the sun blazed. She ___.",
+     "b": "Nora went jogging|rain or shine|after|school."
+    },
+    {
+     "sw": "Rina {{ran at the park in every kind of weather}} to prepare for Sports Day.",
+     "sc": "Zara signed up for the morning jog club, and a storm or a heatwave never kept her at home. She ___.",
+     "b": "Rina went jogging|rain or shine|with|her father."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Siti {{stopped to consider}} before she shouted at her friend.",
+     "sc": "Hui Min’s hand was already on the last piece of cake, but she remembered it was meant for her cousin. She ___.",
+     "b": "Priya|thought twice|at|the stall."
+    },
+    {
+     "sw": "Rina {{paused to weigh it up}} before she climbed the tall tree at the playground.",
+     "sc": "At the market, Mei saw a toy that cost nearly all her savings. She ___.",
+     "b": "Mei|thought twice|before|buying."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Arjun {{took a huge chance}} and tried the tallest slide at the water park.",
+     "sc": "Wei Jie had never climbed the high wall at the playground camp, but he scrambled up it with a grin. He ___.",
+     "b": "Kai|threw caution to the wind|at|camp."
+    },
+    {
+     "sw": "Farid {{took a big chance}} and entered the cooking contest with a brand new recipe.",
+     "sc": "Farid had never baked a cake before, but he entered the school baking contest with a recipe he had never tested. He ___.",
+     "b": "Farid|threw caution to the wind|during|the contest."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Uncle Raj {{ignored it on purpose}} when the children took extra sweets from the jar.",
+     "sc": "Mr Tan noticed two pupils sneak into the queue at the canteen, but he said nothing and went on eating his lunch. He ___.",
+     "b": "The guard|turned a blind eye|to|it."
+    },
+    {
+     "sw": "Ms Kaur {{acted as if she saw nothing}} when two girls whispered during silent reading.",
+     "sc": "The bus uncle saw a boy put his feet on a seat, but he kept his eyes on the road. He ___.",
+     "b": "Uncle Raj|turned a blind eye|to|it."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "Raj {{wasted time looking everywhere}} for the hall key that was in his pocket.",
+     "sc": "A friend said a rare sticker was hidden at the playground, but it was only a joke. After an hour of hunting, Jia Hao ___.",
+     "b": "Jia Hao went on|a wild goose chase|in|the library."
+    },
+    {
+     "sw": "Ethan {{went on a useless search}} for the right bus stop near the park.",
+     "sc": "Ethan’s map was upside down, and he walked around the hawker centre for an hour looking for the stall. He ___.",
+     "b": "Ethan went on|a wild goose chase|at|the market."
+    }
+   ]
+  }
+ ]
+}

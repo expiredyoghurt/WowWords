@@ -1,0 +1,548 @@
+{
+ "questions": [
+  {
+   "id": "SG1-1",
+   "level": 1,
+   "g": "m",
+   "text": "Kai’s sister gave him a small sticker. He ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F1-06",
+     "right": true
+    },
+    {
+     "item": "F1-08"
+    }
+   ],
+   "why": "A small sticker is a small joy, so in high spirits fits better than in seventh heaven."
+  },
+  {
+   "id": "SG1-2",
+   "level": 1,
+   "g": "f",
+   "text": "After three years of piano practice, Rina won the top prize at the national competition. She ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F1-06"
+    },
+    {
+     "item": "F1-10",
+     "right": true
+    }
+   ],
+   "why": "A top national prize is a huge moment, so walking on air fits better than the mild in high spirits."
+  },
+  {
+   "id": "SG1-3",
+   "level": 1,
+   "g": "f",
+   "text": "Su Lin’s class played a short game of catch before lunch. She ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F1-07",
+     "right": true
+    },
+    {
+     "item": "F1-01"
+    }
+   ],
+   "why": "A quick game is fun but not perfect, so having a whale of a time fits better than in a state of bliss."
+  },
+  {
+   "id": "SG1-4",
+   "level": 1,
+   "g": "m",
+   "text": "Ravi had trained for years and was finally picked for the national swim team. He ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F1-06"
+    },
+    {
+     "item": "F1-02",
+     "right": true
+    }
+   ],
+   "why": "Years of work paying off is a big joy, so on cloud nine is stronger and fits better than in high spirits."
+  },
+  {
+   "id": "SG2-1",
+   "level": 2,
+   "g": "f",
+   "text": "Mei’s picnic was moved indoors because of light rain. She ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F2-03",
+     "right": true
+    },
+    {
+     "item": "F2-08"
+    }
+   ],
+   "why": "A small disappointment is a little unhappy feeling, so feeling blue fits better than reduced to tears."
+  },
+  {
+   "id": "SG2-2",
+   "level": 2,
+   "g": "m",
+   "text": "Jun Hao’s pet rabbit of ten years ran away and was never found. He ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F2-01"
+    },
+    {
+     "item": "F2-05",
+     "right": true
+    }
+   ],
+   "why": "Losing a pet of ten years is a great loss, so wretched with grief fits better than the milder down in the dumps."
+  },
+  {
+   "id": "SG2-3",
+   "level": 2,
+   "g": "m",
+   "text": "Daniel hoped to be chosen as team captain, but Farid was picked instead. He ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F2-09",
+     "right": true
+    },
+    {
+     "item": "F2-05"
+    }
+   ],
+   "why": "Missing out on a hoped-for role is a small letdown, so crestfallen fits better than wretched with grief."
+  },
+  {
+   "id": "SG2-4",
+   "level": 2,
+   "g": "f",
+   "text": "Priya’s model, built over weeks, was crushed when a box fell on it. She ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F2-06"
+    },
+    {
+     "item": "F2-08",
+     "right": true
+    }
+   ],
+   "why": "Weeks of work ruined is very upsetting, so reduced to tears fits better than the flat, low in the doldrums."
+  },
+  {
+   "id": "SG3-1",
+   "level": 3,
+   "g": "f",
+   "text": "Jia Hao kept tapping Mei Ling’s desk while she tried to read. She ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F3-09",
+     "right": true
+    },
+    {
+     "item": "F3-01"
+    }
+   ],
+   "why": "Constant tapping is annoying but small, so exasperated fits better than blinded by rage."
+  },
+  {
+   "id": "SG3-2",
+   "level": 3,
+   "g": "m",
+   "text": "Wei Jie’s teammate lied and let Wei Jie take the blame for a broken trophy in front of the whole school. He ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F3-09"
+    },
+    {
+     "item": "F3-01",
+     "right": true
+    }
+   ],
+   "why": "Being blamed unfairly in front of everyone is a big hurt, so blinded by rage fits better than exasperated."
+  },
+  {
+   "id": "SG3-3",
+   "level": 3,
+   "g": "f",
+   "text": "The school gave the field to a visiting group, though the Primary 6 pupils had booked it, and Rina stood up in the hall. She ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F3-04",
+     "right": true
+    },
+    {
+     "item": "F3-09"
+    }
+   ],
+   "why": "An unfair decision that affects everyone deserves strong, public anger, so expressed outrage fits better than exasperated."
+  },
+  {
+   "id": "SG3-4",
+   "level": 3,
+   "g": "f",
+   "text": "Siti’s mother saw muddy footprints on the clean floor and wanted to know whose they were. She ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F3-01"
+    },
+    {
+     "item": "F3-05",
+     "right": true
+    }
+   ],
+   "why": "Muddy footprints are a small problem, so on the warpath fits better than blinded by rage."
+  },
+  {
+   "id": "SG4-1",
+   "level": 4,
+   "g": "m",
+   "text": "A cool breeze blew through the empty school hall as Arjun walked in. He ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F4-03",
+     "right": true
+    },
+    {
+     "item": "F4-09"
+    }
+   ],
+   "why": "A cool breeze gives a small prickle of fear, so getting goose bumps fits better than shaking like a leaf."
+  },
+  {
+   "id": "SG4-2",
+   "level": 4,
+   "g": "f",
+   "text": "During the school camp, a huge thunderclap shook the tent in the dark. Zara ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F4-06"
+    },
+    {
+     "item": "F4-08",
+     "right": true
+    }
+   ],
+   "why": "A sudden crash in the dark is very frightening, so scared out of her wits fits better than a heart that missed a beat."
+  },
+  {
+   "id": "SG4-3",
+   "level": 4,
+   "g": "f",
+   "text": "Rina opened her bag and a toy spider her brother had hidden jumped out. She ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F4-06",
+     "right": true
+    },
+    {
+     "item": "F4-10"
+    }
+   ],
+   "why": "A harmless toy gives a short jolt, so her heart missing a beat fits better than hyperventilating."
+  },
+  {
+   "id": "SG4-4",
+   "level": 4,
+   "g": "m",
+   "text": "Ethan stepped onto the stage to speak to five hundred pupils for the first time. He ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F4-03"
+    },
+    {
+     "item": "F4-09",
+     "right": true
+    }
+   ],
+   "why": "Facing five hundred pupils is a big fear, so shaking like a leaf fits better than just getting goose bumps."
+  },
+  {
+   "id": "SG5-1",
+   "level": 5,
+   "g": "m",
+   "text": "The librarian asked Kai a question about his book that he had not expected. He ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F5-05",
+     "right": true
+    },
+    {
+     "item": "F5-07"
+    }
+   ],
+   "why": "A small, unexpected question only catches you unprepared, so caught off guard fits better than stupefied."
+  },
+  {
+   "id": "SG5-2",
+   "level": 5,
+   "g": "f",
+   "text": "Mei Ling heard her name called as the winner of the grand prize, a trip around the world. She ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F5-03"
+    },
+    {
+     "item": "F5-06",
+     "right": true
+    }
+   ],
+   "why": "A grand prize is a huge shock, so flabbergasted fits better than the milder taken aback."
+  },
+  {
+   "id": "SG5-3",
+   "level": 5,
+   "g": "m",
+   "text": "Raj’s usually quiet friend suddenly shouted a loud hello at him. He ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F5-03",
+     "right": true
+    },
+    {
+     "item": "F5-07"
+    }
+   ],
+   "why": "A loud hello is a small shock, so taken aback fits better than stupefied."
+  },
+  {
+   "id": "SG5-4",
+   "level": 5,
+   "g": "f",
+   "text": "Priya’s favourite swimmer walked into the school hall and stood right in front of her. She ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F5-03"
+    },
+    {
+     "item": "F5-02",
+     "right": true
+    }
+   ],
+   "why": "Meeting her hero face to face is a huge shock, so dumbstruck fits better than taken aback."
+  },
+  {
+   "id": "SG6-1",
+   "level": 6,
+   "g": "f",
+   "text": "Mrs Lim said there might be a class trip next term, but nothing was sure yet. Hui Min ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F6-04",
+     "right": true
+    },
+    {
+     "item": "F6-07"
+    }
+   ],
+   "why": "A maybe is only a small spark of eagerness, so a ripple of excitement fits better than bursting with excitement."
+  },
+  {
+   "id": "SG6-2",
+   "level": 6,
+   "g": "f",
+   "text": "It was the night before Rina’s first trip overseas, and her bags had been packed for a week. She ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F6-04"
+    },
+    {
+     "item": "F6-07",
+     "right": true
+    }
+   ],
+   "why": "A first trip overseas is thrilling, so bursting with excitement fits better than a ripple of excitement."
+  },
+  {
+   "id": "SG6-3",
+   "level": 6,
+   "g": "m",
+   "text": "The school bell for the holidays was about to ring, and Ethan’s family was leaving for the beach straight after. He ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F6-01",
+     "right": true
+    },
+    {
+     "item": "F6-04"
+    }
+   ],
+   "why": "Holidays beginning right away fill a child with energy, so bouncing off the walls fits better than a small ripple."
+  },
+  {
+   "id": "SG6-4",
+   "level": 6,
+   "g": "m",
+   "text": "The starting whistle blew for the final race on Sports Day. Raj ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F6-04"
+    },
+    {
+     "item": "F6-02",
+     "right": true
+    }
+   ],
+   "why": "A final race makes the body surge, so adrenaline pumping fits better than a small ripple of excitement."
+  },
+  {
+   "id": "SG7-1",
+   "level": 7,
+   "g": "f",
+   "text": "Mei scraped her knee lightly in the playground, and it only hurt when someone touched it. She ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F7-04",
+     "right": true
+    },
+    {
+     "item": "F7-02"
+    }
+   ],
+   "why": "A knee that is only sore to touch is a small pain, so a tender knee fits better than being in torment."
+  },
+  {
+   "id": "SG7-2",
+   "level": 7,
+   "g": "f",
+   "text": "Zara fell badly from the monkey bars, and her knee hurt so much that she could not stand for an hour. She ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F7-04"
+    },
+    {
+     "item": "F7-02",
+     "right": true
+    }
+   ],
+   "why": "Pain so great that she cannot stand is a big hurt, so in torment fits better than a tender knee."
+  },
+  {
+   "id": "SG7-3",
+   "level": 7,
+   "g": "m",
+   "text": "Wei Jie’s coach made the team run up and down the stairs for an hour in the heat. Wei Jie ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F7-01",
+     "right": true
+    },
+    {
+     "item": "F7-05"
+    }
+   ],
+   "why": "Hard running is tiring, not truly painful, so a gruelling training session fits better than writhed in pain."
+  },
+  {
+   "id": "SG7-4",
+   "level": 7,
+   "g": "m",
+   "text": "Jun Hao’s head had been pounding all morning, and he could not bear the bright light in class. He ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F7-05"
+    },
+    {
+     "item": "F7-07",
+     "right": true
+    }
+   ],
+   "why": "A headache that is unbearable fits excruciating, while writhing is more for pain that twists the whole body."
+  },
+  {
+   "id": "SG8-1",
+   "level": 8,
+   "g": "m",
+   "text": "Daniel played football at recess and then sat down for the English lesson. He ___.",
+   "fits": "mild",
+   "options": [
+    {
+     "item": "F8-03",
+     "right": true
+    },
+    {
+     "item": "F8-05"
+    }
+   ],
+   "why": "A recess game leaves you with little energy, not ready to fall, so worn out fits better than ready to drop."
+  },
+  {
+   "id": "SG8-2",
+   "level": 8,
+   "g": "f",
+   "text": "Rina walked around the zoo in the hot sun for six hours, then climbed all the stairs home. She ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F8-03"
+    },
+    {
+     "item": "F8-09",
+     "right": true
+    }
+   ],
+   "why": "Six hours in the sun is exhausting, so being on her feet with no strength left fits... ."
+  },
+  {
+   "id": "SG8-3",
+   "level": 8,
+   "g": "m",
+   "text": "Wei Jie ran the whole cross-country race in the heat and could barely walk to the finishing line. He ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F8-05",
+     "right": true
+    },
+    {
+     "item": "F8-03"
+    }
+   ],
+   "why": "Barely walking after a hard race means he might fall, so ready to drop fits better than worn out."
+  },
+  {
+   "id": "SG8-4",
+   "level": 8,
+   "g": "m",
+   "text": "Ethan had been awake since dawn, hiked all day at camp, and could hardly keep his eyes open. He ___.",
+   "fits": "strong",
+   "options": [
+    {
+     "item": "F8-03"
+    },
+    {
+     "item": "F8-01",
+     "right": true
+    }
+   ],
+   "why": "Hardly keeping his eyes open is extreme sleepiness, so the stronger phrase fits better than worn out."
+  }
+ ]
+}

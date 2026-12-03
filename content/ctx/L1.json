@@ -1,0 +1,155 @@
+{
+ "level": 1,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Zara {{was perfectly happy}} while she lay in the hammock at her grandparents’ house.",
+     "sc": "The exams were over, and Zara lay on the grass at East Coast Park with no homework at all. She ___.",
+     "b": "Zara|was|in a state of bliss|during|the holidays."
+    },
+    {
+     "sw": "Su Lin {{was totally happy}} as she napped in the cosy library corner.",
+     "sc": "Nora’s grandmother made her favourite kueh, and the whole family sat together at the table. She ___.",
+     "b": "Nora|was|in a state of bliss|with|her kueh."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Wei Jie {{was extremely happy}} when he scored the winning goal at CCA.",
+     "sc": "Wei Jie’s name was called out as Player of the Year in the school hall. He ___.",
+     "b": "Wei Jie|was|on cloud nine|during|the assembly."
+    },
+    {
+     "sw": "Jun Hao {{was thrilled}} when his grandparents bought him a new bicycle.",
+     "sc": "Jun Hao had waited all year for a trip to the science centre, and today the tickets arrived. He ___.",
+     "b": "Jun Hao|was|on cloud nine|when|he|got the bicycle."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Rina {{was really pleased}} when her cousin arrived for Hari Raya.",
+     "sc": "Rina’s cousin from Malaysia had finally arrived to spend Hari Raya with her family. She ___.",
+     "b": "Rina|was|over the moon|at|the visit."
+    },
+    {
+     "sw": "Zara {{was very pleased}} when the teacher praised her story in class.",
+     "sc": "Zara’s teacher read her story to the whole class and said it was the best. She ___.",
+     "b": "Zara|was|over the moon|after|the lesson."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Arjun {{was overjoyed}} when the zookeeper let him feed a giraffe.",
+     "sc": "Arjun opened a box at Deepavali and found the toy train he had wished for all year. He ___.",
+     "b": "Arjun|was|dizzy with delight|at|the surprise."
+    },
+    {
+     "sw": "Daniel {{was very glad}} when the bus finally reached the science centre.",
+     "sc": "Daniel’s mum phoned to say he had been chosen to play in the school band. He ___.",
+     "b": "Daniel|was|dizzy with delight|at|the announcement."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Siti {{was so happy}} when the rain stopped and recess began.",
+     "sc": "The heavy rain stopped, and Mr Tan let everyone play on the field. Siti ___.",
+     "b": "Siti|jumped for joy|when|she|saw the sun."
+    },
+    {
+     "sw": "Mei Ling {{was very excited}} when her parents said yes to a sleepover.",
+     "sc": "Mei Ling opened the letter and found she had won a place in the school art show. She ___.",
+     "b": "Mei Ling|was|jumping for joy|on|the bus."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Raj {{was cheerful}} at the Chinese New Year gathering at his friend’s house.",
+     "sc": "The class sang songs on the bus to the science centre, and everyone clapped along. Raj ___.",
+     "b": "Raj|was|in high spirits|on|the bus."
+    },
+    {
+     "sw": "Ethan {{was cheerful}} while he helped his gran at the market.",
+     "sc": "On National Day, Ethan wore his red shirt and waved a flag with his neighbours at the void deck. He ___.",
+     "b": "Ethan|was|in high spirits|during|the parade."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Su Lin {{was enjoying herself}} during the school camp with her classmates.",
+     "sc": "Su Lin raced down the slides and played catch with her cousins until sunset. She ___.",
+     "b": "Su Lin|was|having a whale of a time|at|the playground."
+    },
+    {
+     "sw": "Zara {{enjoyed herself very much}} at her grandparents’ house last weekend.",
+     "sc": "Zara tried every exhibit at the science centre and laughed with her friends all afternoon. She ___.",
+     "b": "Zara|had a whale of a time|at|the science centre."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Jun Hao {{was extremely happy}} while he floated on his back in the pool.",
+     "sc": "Jun Hao lay on a soft beanbag in the library and began the last book of his favourite series. He ___.",
+     "b": "Jun Hao|was|in seventh heaven|at|the pool."
+    },
+    {
+     "sw": "Ravi {{was extremely happy}} when he met his favourite footballer at the mall.",
+     "sc": "Ravi got his favourite footballer’s signature on his jersey at the mall, and the player even smiled. He ___.",
+     "b": "Ravi|was|in seventh heaven|with|his signed jersey."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Farid {{smiled very widely}} when the teacher handed back his full-marks test.",
+     "sc": "Farid turned over his spelling test and saw full marks in red ink. He ___.",
+     "b": "Farid|grinned from ear to ear|when|he|saw it."
+    },
+    {
+     "sw": "Daniel {{smiled broadly}} when he saw his grandmother waiting at the gate.",
+     "sc": "Daniel stepped off the MRT and spotted his grandmother holding a sign with his name. He ___.",
+     "b": "Daniel|was|grinning from ear to ear|at|the station."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "Nora {{was very happy}} after she was chosen as class monitor.",
+     "sc": "The teacher announced that Nora would be class monitor for the whole year. She ___.",
+     "b": "Nora|was|walking on air|after|the announcement."
+    },
+    {
+     "sw": "Rina {{was extremely happy}} after she swam her first full lap.",
+     "sc": "Rina swam a full lap of the pool without stopping, and her coach gave her a high five. She ___.",
+     "b": "Rina|walked on air|after|her swimming lesson."
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-# Wow Words 0.8.0
+# Wow Words 1.0.0
 
 A tap-only vocabulary game for Singapore P2 to P6. Pupils swap plain words for better phrases, match phrases to meanings, fit phrases to scenes, build sentences from chunks and put short stories in order. Five zones: Feelings, Idioms, Words and Show It (every class), and Show Me (Junior P2/P3 classes only). A Junior class starts with Words and Show Me, and each pupil unlocks the rest with the Trailblazer badge. 31 levels, 310 items, a book friend that grows with the cards, and eight activities (Less is more, where a child keeps one phrase; and in the Show zones Tell, idiom or show? and Which sense?).
 
@@ -40,9 +40,16 @@ This uses its own D1 database, not Dialogue Dash Junior's. Teachers sign in at `
 
 Free-tier D1 limits (5M reads and 100k writes a day) are far above a school's use; check Cloudflare's current pricing page before a large rollout.
 
+## Settings
+
+`RETENTION_DAYS` in `wrangler.jsonc` (default `"90"`): an archived class is deleted this many days after it was archived, by a weekly cron (`triggers.crons`). `0` turns it off. The data note for schools is `docs/DATA-NOTE.md`.
+
+Migration `0003_v1.sql` adds `answers.chosen`, `writing_spots` and `classes.archived_at`. Run `npx wrangler d1 migrations apply wow-words --remote` before deploying 1.0.
+
 ## Content
 
-`content/levels/L1.json` to `L8.json` are the source. `npm run build:items` makes `content/items.json` and `public/js/items-data.js`. `npm run check:content` is an independent checker. `content/REVIEW.md` lists every phrase for a human read; entries marked CHECK are doubts to settle.
+
+`content/levels/L1.json` to `L31.json` and `content/meta.json` are the source, with `content/ctx/L*.json` (two extra contexts per Feelings and Idioms phrase), `content/ladders.json` and `content/strength.json` (see `content/AUTHORING-V1.md`). `npm run build:items` makes `content/items.json` and `public/js/items-data.js`. `npm run check:content` is an independent checker. `content/REVIEW.md` lists every phrase for a human read; entries marked CHECK are doubts to settle.
 
 The build-order check is a heuristic: it confirms a role grammar leaves exactly one sensible order. It is not a grammar parser.
 

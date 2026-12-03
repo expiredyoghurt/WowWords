@@ -7,3 +7,4 @@ The guide is made by three scripts, kept here so the next person can regenerate 
 3. `python3 run2.py` builds `Wow-Words-Guide.pdf` (reportlab, pdftotext and pdfinfo needed). It builds twice to fill in the page numbers.
 
 Update `VERSION` and the text in `build_guide.py` for each release. The guide text is hand-written, so it does not update itself.
+Pupil screenshots come from test/visual/baselines (copied into img/); teacher shots come from capture.mjs. Run capture.mjs, then run2.py.

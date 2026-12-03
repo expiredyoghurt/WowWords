@@ -1,0 +1,155 @@
+{
+ "level": 3,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Raj {{was very angry}} when another boy tore up his drawing.",
+     "sc": "A boy kicked Raj’s new football over the fence on purpose, in front of the class. He ___.",
+     "b": "Raj|was|blinded by rage|at|the fence."
+    },
+    {
+     "sw": "Wei Jie {{was very angry}} when the other team cheated at the tournament.",
+     "sc": "The referee ignored a clear foul during the final game, and the other team scored. Wei Jie ___.",
+     "b": "Wei Jie|was|blinded by rage|during|the game."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "“Coach {{was very angry}} when we all forgot our PE shoes,” said Farid.",
+     "sc": "The whole class forgot their PE shoes again, and Coach could not believe it. He said, “Coach ___.”",
+     "b": "“Coach|went ballistic|yesterday,”|said Farid."
+    },
+    {
+     "sw": "“Uncle {{was very angry}} when someone scratched his new car,” said Raj.",
+     "sc": "Raj’s uncle walked to the car park and saw a long scratch down his new car. He said, “Uncle ___.”",
+     "b": "“Uncle|went ballistic|then,”|said Raj."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Farid {{was extremely cross}} when his friend lost the library book he had borrowed.",
+     "sc": "Farid’s friend had borrowed his new game console and left it out in the rain. He ___.",
+     "b": "Farid|nearly burst a blood vessel|at|the news."
+    },
+    {
+     "sw": "Su Lin {{was really furious}} when her teammate laughed at her mistake.",
+     "sc": "Su Lin’s friend told the whole class her secret and everyone laughed. She ___.",
+     "b": "Su Lin|nearly burst a blood vessel|at|recess."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Priya {{showed great anger}} when a man shouted at the hawker uncle.",
+     "sc": "Priya saw bigger pupils push to the front of the canteen queue and ignore the little ones. She ___.",
+     "b": "Priya|expressed outrage|at|the queue."
+    },
+    {
+     "sw": "Zara {{showed great anger}} when the umpire gave the other team an unfair point.",
+     "sc": "Zara’s class lost their turn on the field because older pupils took it without asking. Zara ___.",
+     "b": "Zara|expressed outrage|at|the umpire."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Grandma {{was very cross}} when someone ate the last kueh before dinner.",
+     "sc": "Grandma found muddy footprints from the front door all the way to the kitchen. She ___.",
+     "b": "Grandma|was|on the warpath|after|dinner."
+    },
+    {
+     "sw": "Ms Tan {{was very cross}} when she found sweet wrappers on the library floor.",
+     "sc": "Ms Tan came back to the classroom and found the whole class shouting and running around. She ___.",
+     "b": "Ms Tan|was|on the warpath|in|the library."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "“My cousin {{had a big tantrum}} when she lost the board game,” said Siti.",
+     "sc": "Siti’s cousin was losing badly at the board game and wanted to start again. Siti said, “She ___.”",
+     "b": "“She|threw a hissy fit|yesterday,”|said Siti."
+    },
+    {
+     "sw": "“Rina {{had a big tantrum}} because the playground was closed,” said Zara.",
+     "sc": "Rina wanted to play at the playground, but it was shut for repairs and her mother said no. Zara said, “She ___.”",
+     "b": "“Rina|threw a hissy fit|again,”|said Zara."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Daniel {{was angry and unfriendly}} towards the boy who had cheated in the race.",
+     "sc": "Arjun and Ken had argued about a place in the team all term and never spoke. Arjun ___.",
+     "b": "Arjun|felt animosity|at|every practice."
+    },
+    {
+     "sw": "Raj {{was angry and unfriendly}} towards his old friend after a big quarrel.",
+     "sc": "Since the unfair football match, Raj would not speak to or smile at the other class. He ___.",
+     "b": "Raj|felt animosity|after|the match."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Ethan {{was scolded angrily}} for running down the busy school corridor.",
+     "sc": "Ethan left the lab tap running and flooded the floor of the science room, just as the teacher walked in. He ___.",
+     "b": "Ethan|got a tongue-lashing|from|the teacher."
+    },
+    {
+     "sw": "Raj {{was scolded angrily}} by his mother for coming home very late.",
+     "sc": "Raj promised to be home by six but stayed at the playground until it was dark. He ___.",
+     "b": "Raj|got a tongue-lashing|from|his mum."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Su Lin {{was very annoyed}} when the lift broke down again that week.",
+     "sc": "Su Lin’s group-mates would not stop chatting, and she had asked them three times to start the project. She ___.",
+     "b": "Su Lin|was|exasperated|with|her group."
+    },
+    {
+     "sw": "Mei {{was very annoyed}} when the queue at the canteen barely moved.",
+     "sc": "Mei had cleaned the floor three times, but the puppy kept dragging mud back inside. She ___.",
+     "b": "Mei|was|exasperated|at|the puppy."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "“Our neighbour {{lost his temper}} when a ball hit his window,” said Raj.",
+     "sc": "A football bounced off the neighbour’s window while Raj played at the void deck. He said, “Our neighbour ___.”",
+     "b": "“Our neighbour|blew his top|yesterday,”|said Raj."
+    },
+    {
+     "sw": "“Mr Tan {{lost his temper}} when the class kept making noise,” said Jun Hao.",
+     "sc": "The class kept chatting after the bell, and Mr Tan’s face went very red. He said, “Mr Tan ___.”",
+     "b": "“Mr Tan|blew his top|suddenly,”|said Jun Hao."
+    }
+   ]
+  }
+ ]
+}

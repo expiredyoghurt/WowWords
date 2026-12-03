@@ -1,0 +1,155 @@
+{
+ "level": 16,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Ravi {{was well again}} after a week of rest and warm porridge.",
+     "sc": "Ravi spent a week in bed with a fever, and today he raced around the field again. He ___.",
+     "b": "Ravi|was|back on his feet|after|the fever."
+    },
+    {
+     "sw": "Wei Jie {{was well again}} in time for the swimming gala.",
+     "sc": "Wei Jie had flu all week, but on Saturday he swam laps at the pool again. He ___.",
+     "b": "Wei Jie|was|back on his feet|before|the gala."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "The front-row ticket {{was very expensive}} because the singer was famous.",
+     "sc": "The front-row ticket to the famous singer’s show made Dad gasp at its price. It ___.",
+     "b": "The ticket|cost an arm and a leg|at|the counter."
+    },
+    {
+     "sw": "The trip to the theme park {{was very expensive}} for a family of six.",
+     "sc": "A family of six wanted to visit a theme park with rides, meals and souvenirs. The trip ___.",
+     "b": "The trip|cost an arm and a leg|for|the family."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Farid {{burst out laughing}} when the pigeon walked onto the stage.",
+     "sc": "A pigeon strolled onto the stage during the school concert and bobbed its head. Farid ___.",
+     "b": "Farid|cracked up|when|he|saw it."
+    },
+    {
+     "sw": "Ethan {{burst out laughing}} at the cartoon about a dancing noodle.",
+     "sc": "The cartoon showed a noodle trying to dance and slipping off the plate. Ethan ___.",
+     "b": "Ethan|cracked up|during|the cartoon."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Rina {{was very jealous}} when her friend won the shiny trophy.",
+     "sc": "Rina’s best friend came home with the biggest prize on Sports Day while Rina got none. She ___.",
+     "b": "Rina|was|green with envy|at|the stadium."
+    },
+    {
+     "sw": "Aisyah {{was very jealous}} of her neighbour’s huge new trampoline.",
+     "sc": "Aisyah looked over the fence at her neighbour’s huge new trampoline and sighed. She ___.",
+     "b": "Aisyah|was|green with envy|at|the fence."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "“Jun Hao {{went away quickly}} when the dishes needed washing,” said Grandma.",
+     "sc": "The dishes piled up in the sink after the big Deepavali dinner. Grandma said, “Jun Hao ___.”",
+     "b": "“Jun Hao|made himself scarce|again,”|said Grandma."
+    },
+    {
+     "sw": "“Arjun {{went away quickly}} when the toys needed tidying,” said Ravi.",
+     "sc": "The cousins started tidying the messy toy room after the party. Ravi said, “Arjun ___.”",
+     "b": "“Arjun|made himself scarce|again,”|said Ravi."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Mum {{stopped it early}} when she heard the twins begin to shout at each other.",
+     "sc": "In the HDB living room, the twins’ voices rose over who should hold the TV remote. Mum ___.",
+     "b": "Mum|nipped it in the bud|at|home."
+    },
+    {
+     "sw": "Coach Ann {{stopped it early}} when she noticed the team teasing a new player.",
+     "sc": "At CCA, a few players started whispering unkind jokes about the new girl. Coach Ann ___.",
+     "b": "Coach Ann|nipped it in the bud|during|practice."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "“Raj {{ate far too much}} at the hawker centre,” said Mum.",
+     "sc": "The satay stall gave everyone free extra sticks that night. Mum said, “Raj ___.”",
+     "b": "“Raj|pigged out|again,”|said Mum."
+    },
+    {
+     "sw": "“Daniel {{ate far too much}} at the Hari Raya open house,” said Auntie Siti.",
+     "sc": "The table at the open house was covered with rendang, ketupat and kuih. Auntie Siti said, “Daniel ___.”",
+     "b": "“Daniel|pigged out|today,”|said Auntie."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Rina {{loved sugary food}} and always asked for extra syrup on her ice kacang.",
+     "sc": "Rina always asked for extra syrup on her ice kacang and finished every sweet kueh. She ___.",
+     "b": "Rina|had|a sweet tooth|at|the market."
+    },
+    {
+     "sw": "Su Lin {{loved sugary food}} so she saved room for dessert at every meal.",
+     "sc": "Su Lin skipped seconds of rice at Grandma’s house so there was space for pudding. She ___.",
+     "b": "Su Lin|had|a sweet tooth|at|her grandma’s house."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Jia Hao {{felt slightly unwell}} after the long PE lesson in the hot sun.",
+     "sc": "Jia Hao had a mild headache and a runny nose after the PE lesson. He ___.",
+     "b": "Jia Hao|felt|under the weather|at|school."
+    },
+    {
+     "sw": "Kai {{felt slightly unwell}} on the bus and rested his head on the window.",
+     "sc": "Kai’s tummy felt a little funny, and his head ached on the way to the zoo. He ___.",
+     "b": "Kai|felt|under the weather|on|the bus."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "Mei’s grandpa tried to do a silly dance, and she {{enjoyed it very much}}.",
+     "sc": "Mei’s grandpa tried a silly dance at the Chinese New Year dinner while everyone clapped. She ___.",
+     "b": "Mei|got a kick out of it|at|dinner."
+    },
+    {
+     "sw": "The puppy chased bubbles around the park, and Zara {{enjoyed it very much}}.",
+     "sc": "A puppy chased soap bubbles across the grass at East Coast Park, hopping whenever one popped. Zara ___.",
+     "b": "Zara|got a kick out of it|at|the park."
+    }
+   ]
+  }
+ ]
+}

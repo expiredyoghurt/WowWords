@@ -1,0 +1,32 @@
+{ "level": 8, "items": [
+{ "n": 1, "ctx": [
+ { "sw": "Jun Hao {{was very tired}} after helping at the school carnival all day.", "sc": "Jun Hao set up stalls and carried boxes at the school carnival from morning till night. He ___.", "b": "Jun Hao|was|dead tired|after|the carnival." },
+ { "sw": "Daniel {{was very tired}} after the long drive back from Johor.", "sc": "Daniel’s family sat in traffic for six hours on the way home from Johor. He ___.", "b": "Daniel|was|dead tired|when|he|arrived." } ] },
+{ "n": 2, "ctx": [
+ { "sw": "Priya {{slept very deeply}} after the long day at East Coast Park.", "sc": "Priya cycled and played at East Coast Park until the sun set, then went straight to bed. She ___.", "b": "Priya|slept like a log|after|the cycling." },
+ { "sw": "Hui Min {{slept very deeply}} on the long bus ride home from Malacca.", "sc": "Hui Min leaned her head on the window of the coach during the long trip back from Malacca. She ___.", "b": "Hui Min|slept like a log|on|the bus." } ] },
+{ "n": 3, "ctx": [
+ { "sw": "Raj {{was very tired}} after carrying heavy shopping bags around the market.", "sc": "Raj followed his grandmother from stall to stall at the market, carrying every heavy bag. He ___.", "b": "Raj|was|worn out|after|the shopping." },
+ { "sw": "Ethan {{was very tired}} after two swimming lessons in one day.", "sc": "Ethan had swimming lessons in the morning and a long PE lesson in the afternoon. He ___.", "b": "Ethan|was|worn out|by|evening." } ] },
+{ "n": 4, "ctx": [
+ { "sw": "Mei Ling {{was exhausted}} after months of tuition, piano and swimming every week.", "sc": "Mei Ling went to tuition, piano and swimming lessons every day for months, with no free time. She ___.", "b": "Mei Ling|was|burnt out|from|too much work." },
+ { "sw": "Aisyah {{was exhausted}} after running the school fundraiser for weeks.", "sc": "Aisyah planned the school fundraiser, made posters and counted money every single evening for a month. She ___.", "b": "Aisyah|was|burnt out|after|the fundraiser." } ] },
+{ "n": 5, "ctx": [
+ { "sw": "Wei Jie {{was very tired}} when the long cross-country run ended.", "sc": "Wei Jie ran the whole cross-country route at East Coast Park, up every slope. He ___.", "b": "Wei Jie|was|ready to drop|when|he|finished." },
+ { "sw": "Arjun {{was very tired}} after dancing for hours at the Deepavali party.", "sc": "Arjun danced at the Deepavali party for hours without sitting down once. He ___.", "b": "Arjun|was|ready to drop|after|the party." } ] },
+{ "n": 6, "ctx": [
+ { "sw": "“I {{went to bed}} right after the football match,” said Wei Jie.", "sc": "Wei Jie was too sleepy to watch TV after the football match. Wei Jie yawned and said, “I ___.”", "b": "“I|hit the sack|early,”|said Wei Jie." },
+ { "sw": "“I {{went to bed}} at eight o’clock last night,” said Nora.", "sc": "Nora had to wake at five for the school trip the next day. Nora yawned and said, “I ___.”", "b": "“I|hit the sack|straight away,”|said Nora." } ] },
+{ "n": 7, "ctx": [
+ { "sw": "Rina {{was very tired}} after the long school trip to the science centre.", "sc": "Rina followed her class from exhibit to exhibit at the science centre for hours. She ___.", "b": "Rina|was|dog-tired|after|the trip." },
+ { "sw": "Zara {{was very tired}} after helping her family clean the flat for Chinese New Year.", "sc": "Zara swept, mopped and wiped every window in the HDB flat before Chinese New Year. She ___.", "b": "Zara|was|dog-tired|after|the cleaning." } ] },
+{ "n": 8, "ctx": [
+ { "sw": "Farid {{fell asleep quickly}} on the sofa when the film began.", "sc": "Farid curled up on the sofa to watch a film after his swimming lesson, and it had only just begun. He ___.", "b": "Farid|was|out like a light|during|the film." },
+ { "sw": "Ravi {{fell asleep quickly}} in the car after the trip to the beach.", "sc": "Ravi buckled his seat belt in the back of the car after a long day at the beach. He ___.", "b": "Ravi|was|out like a light|in|the car." } ] },
+{ "n": 9, "ctx": [
+ { "sw": "Rina {{was very tired}} after working at her aunt’s hawker stall all evening.", "sc": "Rina helped her aunt serve noodles at the hawker centre stall from lunch until closing time. She ___.", "b": "Rina|was|dead on her feet|after|the rush." },
+ { "sw": "Priya {{was very tired}} at the end of the school open house.", "sc": "Priya guided visitors around the school open house all day without sitting down. She ___.", "b": "Priya|was|dead on her feet|by|closing time." } ] },
+{ "n": 10, "ctx": [
+ { "sw": "Daniel {{felt very tired}} after the long chess tournament at the library.", "sc": "Daniel thought hard through five chess games in a row at the tournament. He ___.", "b": "Daniel|felt|drained|after|the games." },
+ { "sw": "Kai {{felt very tired}} after performing in two shows in one day at the school hall.", "sc": "Kai played the drums in the morning show and the evening show at the school hall. He ___.", "b": "Kai|felt|drained|after|the shows." } ] }
+] }

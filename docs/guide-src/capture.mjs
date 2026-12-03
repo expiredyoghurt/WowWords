@@ -2,8 +2,8 @@ import { createRequire } from 'node:module';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
-const P = '/home/claude/ww/wow-words';
-const require = createRequire(P + '/');
+const P = '/home/claude/build/wow-words';
+const require = createRequire('/home/claude/.npm-global/lib/node_modules/x.js');
 const { chromium } = require('playwright');
 const { makeEnv } = await import(P + '/test/helpers/d1.mjs');
 const worker = (await import(P + '/src/index.js')).default;
@@ -30,6 +30,7 @@ const admin = (await call('POST', '/api/teacher/login', { username: 'admin', pas
 const cls = (await call('POST', '/api/t/classes', { name: '5 Kindness' }, admin)).class;
 const names = ['Aisyah', 'Daniel', 'Hui Min', 'Jun Hao', 'Kai', 'Mei', 'Nora', 'Priya', 'Raj', 'Su Lin', 'Wei Jie', 'Zara'];
 await call('POST', `/api/t/classes/${cls.id}/pupils`, { names }, admin);
+const old = (await call('POST', '/api/t/classes', { name: '4 Old Class' }, admin)).class; await call('POST', `/api/t/classes/${old.id}/pupils`, { names: ['Sam', 'Tia'] }, admin); await call('PATCH', `/api/t/classes/${old.id}`, { archived: true }, admin);
 await call('POST', '/api/t/classes', { name: '5 Courage' }, admin);
 const items = []; for (let l = 1; l <= 8; l++) for (let n = 1; n <= 10; n++) items.push(`F${l}-${String(n).padStart(2, '0')}`);
 const hard = new Set(['F2-05', 'F4-03', 'F4-02', 'F7-06', 'F3-04', 'F5-06', 'F8-09']);
@@ -39,12 +40,17 @@ let rid = 1000;
 for (const [pi, p] of login.pupils.entries()) {
   const tok = (await call('POST', '/api/login', { code: cls.code, pupilId: p.id })).token;
   const upTo = [8, 6, 5, 7, 3, 4, 8, 2, 6, 5, 3, 1][pi];
+  const won = {}, mem = {}, lv = {}, dayNow = Math.floor((Date.now() + 8 * 3600000) / 86400000);
   for (let l = 1; l <= upTo; l++) for (let r = 0; r < 2; r++) {
     const ids = items.filter((i) => +i[1] === l).sort(() => rnd() - .5).slice(0, 7);
-    const results = ids.map((id) => { const miss = rnd() < (hard.has(id) ? .65 : .15); return { id, level: l, first: !miss, revealed: miss && rnd() < .4, kind: ['swap', 'match', 'scene', 'build', 'story'][Math.floor(rnd() * 5)] }; });
+    const results = ids.map((id) => { const miss = rnd() < (hard.has(id) ? .65 : .15); return { id, level: l, first: !miss, revealed: miss && rnd() < .4, kind: ['swap', 'match', 'scene', 'build', 'story', 'ladder'][Math.floor(rnd() * 6)], chosen: miss ? id.replace(/-\d\d$/, '-' + String(1 + Math.floor(rnd() * 10)).padStart(2, '0')) : undefined }; });
     await call('POST', '/api/round', { rid: 'seed-round-' + rid++, mode: 'level', level: l, stars: 1 + Math.floor(rnd() * 3), results }, tok);
+    lv[l] = { done: true, stars: 1 + Math.floor(rnd() * 3) };
+    for (const r of results) if (r.first) { won[r.id] = 1; const ago = Math.floor(rnd() * 12), two = rnd() < .35; mem[r.id] = { b: two ? 3 : 1 + Math.floor(rnd() * 2), ld: dayNow - ago, lr: dayNow - ago, u: Date.now() - ago * 86400000, d: two ? 2 : 1, k: two ? 3 : 1, n: 2 + Math.floor(rnd() * 3), sec: two ? 1 : 0 }; }
   }
+  await call('PUT', '/api/progress', { progress: { v: 1, levels: lv, cards: won, mem, lg: dayNow - 14, rounds: upTo * 2 } }, tok);
 }
+{ const tb = await call('GET', `/api/t/classes/${cls.id}/table`, undefined, admin); const id = (n) => tb.rows.find((r) => r.name === n).id; await call('POST', `/api/t/classes/${cls.id}/writing`, { pupilId: id('Mei'), items: ['F1-01', 'F1-04', 'F2-01'] }, admin); await call('POST', `/api/t/classes/${cls.id}/writing`, { pupilId: id('Aisyah'), items: ['F6-02'] }, admin); }
 await call('POST', '/api/t/teachers', { name: 'Ms Tan', username: 'ms.tan' }, admin);
 const jcls = (await call('POST', '/api/t/classes', { name: '2 Rose' }, admin)).class;
 await call('PATCH', `/api/t/classes/${jcls.id}`, { junior: true }, admin);
@@ -77,7 +83,7 @@ const shot = async (page, name, opts = {}) => { await page.evaluate(() => docume
   await shot(page, 't-login');
   await page.fill('#user', 'admin'); await page.fill('#pass', 'admin-pass-123');
   await page.click('button.primary');
-  await page.waitForSelector('text=Your classes'); await shot(page, 't-classes');
+  await page.waitForSelector('text=Your classes'); await page.waitForSelector('text=Retention'); await page.waitForTimeout(300); await shot(page, 't-classes');
   await page.click('button[aria-label="Open 5 Kindness"]');
   await page.waitForSelector('text=Class heat map'); await page.waitForTimeout(300);
   await shot(page, 't-class-top', { clip: { x: 0, y: 0, width: 1180, height: 760 } });
@@ -88,6 +94,10 @@ const shot = async (page, name, opts = {}) => { await page.evaluate(() => docume
   await page.fill('textarea', '1. Aisyah\n2. Ben Lim\n3. Charlotte\n4. Mei T.');
   await page.click('text=Preview'); await page.waitForTimeout(400);
   await add.screenshot({ path: OUT + 't-add.png' });
+  await page.locator('section[aria-labelledby="h-spots"]').screenshot({ path: OUT + 't-spots.png' });
+  await page.locator('section[aria-labelledby="h-data"]').screenshot({ path: OUT + 't-datanote.png' });
+  await page.locator('.heatbtn >> nth=7').click(); await page.waitForSelector('.teach'); await page.waitForTimeout(200); await shot(page, 't-teach', { clip: { x: 0, y: 0, width: 1180, height: 760 } });
+  await page.click('text=← Back to 5 Kindness'); await page.waitForSelector('text=Class heat map');
   await page.click('text=Class code card'); await page.waitForSelector('.print-card'); await page.evaluate(() => { const u = document.querySelector('.print-card .url'); if (u) u.textContent = 'https://your-wow-words-site.example/'; }); await shot(page, 't-card');
   await page.click('nav >> text=Teachers'); await page.waitForSelector('text=Teacher accounts'); await page.waitForTimeout(300);
   await shot(page, 't-teachers');
@@ -107,83 +117,4 @@ const shot = async (page, name, opts = {}) => { await page.evaluate(() => docume
 }
 console.log('CODE', cls.code);
 
-/* ---- pupil (phone) ---- */
-const ANSWER = (right) => {
-  const { q } = window.WW.app.current(), $ = (x) => document.querySelector(x), $$ = (x) => [...document.querySelectorAll(x)];
-  if (q.kind === 'match') { for (const id of q.left) { if (q.locked[id]) continue; const other = q.right.find((x) => x !== id && !q.locked[x]); $(`.col.phrases [data-id="${id}"]`).click(); $(`.col.meanings [data-id="${right ? id : other}"]`).click(); if (!right) return; } return; }
-  if (q.kind === 'less') { $$('.less .tile.out').forEach((b) => b.click()); const keep = right ? q.keep : [0, 1, 2].find((i) => i !== q.keep); [0, 1, 2].filter((i) => i !== keep).forEach((i) => $(`.less .tile[data-i="${i}"]`).click()); $('#primary').click(); return; }
-  let k = 0; while ($('.line .tile') && k++ < 30) $('.line .tile').click();
-  if (q.kind === 'swap' || q.kind === 'scene') { if (q.kind === 'swap' && $('.tiles').hidden) $('.plain').click(); const i = right ? q.right : q.tiles.findIndex((_, n) => n !== q.right && !$(`.tile[data-i="${n}"]`).disabled); $(`.tile.phrase[data-i="${i}"]`).click(); }
-  else { const order = q.kind === 'story' ? q.answer : q.chunks; for (const t of (right ? order : order.slice().reverse())) $$('.tray .tile').find((b) => b.dataset.token === t).click(); }
-  const c = $('#primary'); if (c) c.click();
-};
-const PROG = { v: 1, mute: false, calm: false, levels: Object.fromEntries([1, 2, 3, 4, 5, 6].map((l) => [l, { done: true, stars: l === 5 ? 3 : 2 }])), cards: Object.fromEntries(['F1-01', 'F1-02', 'F1-04', 'F2-01', 'F2-03', 'F3-02', 'F4-05', 'F5-01', 'F6-02', 'F6-07', 'F1-03', 'F2-08'].map((id) => [id, 1])), missed: {}, seen: { swap: 1, match: 1, scene: 1, build: 1, story: 1 }, wisely: { 2: true, 5: true }, rounds: 2 };
-{ // class sign-in journey
-  const { ctx, page } = await mk(390, 844, 2); await page.goto(url + '/');
-  await shot(page, 'p-welcome');
-  await page.click('text=My class'); await shot(page, 'p-code');
-  await page.fill('.code-input', cls.code); await page.click('button:has-text("Go")'); await page.waitForSelector('.btn.name');
-  await shot(page, 'p-names');
-  await page.click('.btn.name >> text=Mei'); await page.waitForSelector('[data-level="1"]'); await shot(page, 'p-home-new');
-  await page.click('[data-level="1"]'); await shot(page, 'p-learn');
-  await page.click('button.primary'); await shot(page, 'p-swap-1');
-  await page.click('.btn.help'); await shot(page, 'p-help');
-  await page.click('#help-close'); await page.click('.plain'); await shot(page, 'p-swap-2');
-  await page.evaluate(ANSWER, false); await shot(page, 'p-hint');
-  await page.evaluate(ANSWER, true); await shot(page, 'p-right');
-  await ctx.close();
-}
-{ // seeded guest: every activity, end, book, about
-  const { ctx, page } = await mk(390, 844, 2, {}); await ctx.addInitScript((p) => localStorage.setItem('ww.progress', JSON.stringify(p)), { ...PROG, rounds: 0 });
-  await page.goto(url + '/'); await page.click('button.primary'); await shot(page, 'p-home');
-  await page.click('[data-level="7"]'); await page.click('button.primary');
-  for (let i = 0; i < 5; i++) {
-    const k = await page.evaluate(() => window.WW.app.current().q.kind);
-    if (k === 'swap') { await page.click('.plain'); }
-    await shot(page, 'p-act-' + k);
-    if (k === 'build') { await page.evaluate(ANSWER, false); await shot(page, 'p-build-hint'); }
-    await page.evaluate(ANSWER, true); await page.click('#primary');
-  }
-  await shot(page, 'p-end');
-  await page.getByRole('button', { name: 'Phrase Book' }).click(); await shot(page, 'p-book');
-  await page.click('.pcard.got >> nth=0'); await shot(page, 'p-card');
-  await page.getByRole('button', { name: 'Back' }).click(); await page.getByRole('button', { name: 'Home', exact: true }).last().click();
-  await page.getByRole('button', { name: 'About' }).click(); await shot(page, 'p-about');
-  await ctx.close();
-}
-{ // less is more
-  const { ctx, page } = await mk(390, 844, 2); await ctx.addInitScript((p) => localStorage.setItem('ww.progress', JSON.stringify(p)), { ...PROG, rounds: 2, levels: { 1: { done: true, stars: 2 }, 2: { done: true, stars: 2 } } });
-  await page.goto(url + '/'); await page.click('button.primary'); await page.click('[data-level="2"]'); await page.click('button.primary');
-  for (let i = 0; i < 4; i++) { await page.evaluate(ANSWER, true); await page.click('#primary'); }
-  await shot(page, 'p-act-less'); await page.click('.less .tile[data-i="0"]'); await shot(page, 'p-less-out');
-  await ctx.close();
-}
-{ // zones in a regular class
-  const { ctx, page } = await mk(390, 844, 2); await ctx.addInitScript((p) => localStorage.setItem('ww.progress', JSON.stringify(p)), { ...PROG, rounds: 0 });
-  await page.goto(url + '/'); await page.click('button.primary');
-  await page.click('[data-zone="idioms"]'); await shot(page, 'p-zone-idioms');
-  await page.click('[data-zone="words"]'); await shot(page, 'p-zone-words');
-  await ctx.close();
-}
-const JPROG = (n) => ({ v: 1, mute: true, calm: true, levels: Object.fromEntries(Array.from({ length: n }, (_, i) => [17 + i, { done: true, stars: 2 }])), cards: Object.fromEntries(['W1-01', 'W1-02', 'W1-03', 'W2-01', 'W2-04'].map((id) => [id, 1])), missed: {}, seen: { swap: 1, match: 1, scene: 1, build: 1, story: 1 }, wisely: {}, rounds: 3 });
-const asJunior = async (page) => { await page.evaluate((c) => { window.WW.net.saveClass({ code: c, name: '2 Rose', junior: true }); window.WW.app.applyJunior(); }, jcls.code); await page.click('button.primary'); await page.waitForSelector('.btn.name'); await page.click('text=Just try it'); await page.waitForSelector('[data-level="17"]'); };
-{ // a Junior pupil: Words only, big buttons, read aloud
-  const { ctx, page } = await mk(390, 844, 2); await ctx.addInitScript((p) => { localStorage.setItem('ww.progress', JSON.stringify(p)); }, JPROG(2));
-  await page.goto(url + '/'); await asJunior(page); await shot(page, 'p-junior-home');
-  await page.click('[data-level="19"]'); await page.click('button.primary'); await page.waitForTimeout(300); await shot(page, 'p-junior-q');
-  await ctx.close();
-}
-{ // the Trailblazer moment
-  const { ctx, page } = await mk(390, 844, 2); await ctx.addInitScript((p) => { localStorage.setItem('ww.progress', JSON.stringify(p)); }, JPROG(5));
-  await page.goto(url + '/'); await asJunior(page);
-  await page.click('[data-level="22"]'); await page.click('button.primary');
-  for (let i = 0; i < 5; i++) {
-    const k = await page.evaluate(() => window.WW.app.current().q.kind);
-    if (k === 'swap') { await page.click('.plain'); }
-    await page.evaluate(ANSWER, true); await page.click('#primary');
-  }
-  await page.waitForSelector('.trail'); await page.waitForTimeout(700); await shot(page, 'p-trail-end', { fullPage: true });
-  await page.getByRole('button', { name: 'Home', exact: true }).last().click(); await page.waitForSelector('.badge-chip'); await shot(page, 'p-trail-home');
-  await ctx.close();
-}
 await browser.close(); server.close();

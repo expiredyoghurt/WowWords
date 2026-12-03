@@ -1,0 +1,155 @@
+{
+ "level": 15,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Farid {{was treated as he treated others}} when his team left him out.",
+     "sc": "Farid always chose his friends last for football teams, but today the captain chose him last. He ___.",
+     "b": "Farid|got|a taste of his own medicine|at|recess."
+    },
+    {
+     "sw": "Raj {{had the same joke played on him}} after he hid his sister’s shoes.",
+     "sc": "Raj hid his sister’s slippers every weekend, but this weekend she hid his. He ___.",
+     "b": "Raj|got|a taste of his own medicine|on|the weekend."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Rina {{worked out what was wrong}} after the class plants kept drooping.",
+     "sc": "The class plants kept drooping even though everyone watered them, so Rina checked every pot, tray and window. She ___.",
+     "b": "Rina|got to the bottom of it|during|recess."
+    },
+    {
+     "sw": "Zara {{found the true cause}} after the school bell rang at odd times.",
+     "sc": "The school bell rang at odd times all week, so Zara kept watching and asking questions. She ___.",
+     "b": "Zara|got to the bottom of it|by|lunchtime."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Talking loudly in public {{felt wrong}} for Su Lin, who was very quiet.",
+     "sc": "Su Lin was the quietest girl in class. Shouting cheers in front of the whole school ___.",
+     "b": "Shouting loudly|went against the grain|for|her."
+    },
+    {
+     "sw": "Eating alone in the canteen {{felt strange}} to Priya, who loved company.",
+     "sc": "Priya always chatted with her friends at recess. Eating alone at the canteen ___.",
+     "b": "Eating alone|went against the grain|at|recess."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Zara {{followed the crowd}} when every pupil began wearing bright shoelaces.",
+     "sc": "Suddenly every girl in Primary 5 was wearing bright shoelaces, and Zara had never cared about shoelaces before. She ___.",
+     "b": "Zara|jumped on the bandwagon|after|recess."
+    },
+    {
+     "sw": "Rina {{joined the craze}} after all her cousins began doing a new dance.",
+     "sc": "All her cousins were posting videos of a new dance at the family gathering, and Rina had not liked dancing before. She ___.",
+     "b": "Rina|jumped on the bandwagon|with|her cousins."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Hui Min {{could say every word of it}} before the National Day show.",
+     "sc": "Hui Min had sung the National Day song with her class every morning for a month. She ___.",
+     "b": "Hui Min knew it|by heart|before|the show."
+    },
+    {
+     "sw": "Nora {{remembered it word for word}} after reading the same story every night.",
+     "sc": "Nora’s little cousin wanted the same bedtime story every night for a month. She ___.",
+     "b": "Nora knew it|by heart|for|her cousin."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "The park was easy for Ethan, who {{knew it extremely well}}.",
+     "sc": "Ethan had cycled in East Coast Park every weekend since he was six. He ___.",
+     "b": "Ethan knew it|like the back of his hand|at|the park."
+    },
+    {
+     "sw": "Daniel {{knew it inside out}} after helping at his uncle’s stall every school holiday.",
+     "sc": "Daniel helped at his uncle’s hawker stall every school holiday for five years. He ___.",
+     "b": "Daniel knew it|like the back of his hand|at|the stall."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Wei Jie {{chose to learn from his mistake}} after forgetting his water bottle.",
+     "sc": "Wei Jie forgot his water bottle on a hot day and had to buy a new one. He ___.",
+     "b": "Wei Jie decided to|live and learn|after|the mix-up."
+    },
+    {
+     "sw": "Raj {{accepted the lesson}} when his kite broke because he used weak string.",
+     "sc": "Raj’s kite broke in the wind because he had used weak string, but he refused to sulk. He ___.",
+     "b": "Raj decided to|live and learn|at|the park."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Jun Hao {{stayed ready for anything}} as the quiz questions came fast.",
+     "sc": "The quiz questions came very fast, and any team could score next. He ___.",
+     "b": "Jun Hao stayed|on his toes|during|the quiz."
+    },
+    {
+     "sw": "Farid {{stayed wide awake and ready}} as he cycled through the crowded market.",
+     "sc": "Farid cycled slowly through the market, where aunties, trolleys and little children could appear anywhere. He ___.",
+     "b": "Farid stayed|on his toes|at|the market."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Zara’s promise to call Grandma {{was forgotten}} until the late evening.",
+     "sc": "Zara had promised to call Grandma after school, but she chatted with friends all afternoon. The promise ___.",
+     "b": "The promise|slipped her mind|after|school."
+    },
+    {
+     "sw": "Hui Min’s library book {{was forgotten}} until the librarian sent a reminder.",
+     "sc": "Hui Min had borrowed a library book two weeks ago and tucked it under her bed. The return date ___.",
+     "b": "The return date|slipped her mind|for|weeks."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "The leaking tap {{was just a small sign of a bigger problem}}.",
+     "sc": "The leaking tap in Grandma’s kitchen dripped all day, but Dad soon found damp walls and loose pipes too. The tap ___.",
+     "b": "The leaking tap was|only the tip of the iceberg|at|home."
+    },
+    {
+     "sw": "The noisy fan {{was a tiny part of the trouble}} in the class.",
+     "sc": "The classroom fan made a strange noise, and soon the teacher learned that the lights and the door were faulty too. The noisy fan ___.",
+     "b": "The fan|was only the tip of the iceberg|in|class."
+    }
+   ]
+  }
+ ]
+}

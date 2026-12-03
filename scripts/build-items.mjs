@@ -30,16 +30,30 @@ export function expand() {
         build: { sentence: a.b }
       });
     });
+    // Extra contexts (v1.0): two more sentences per phrase for Feelings and Idioms, from content/ctx/L<level>.json.
+    const cfile = join(ROOT, `content/ctx/L${level}.json`);
+    if (existsSync(cfile)) {
+      const C = JSON.parse(readFileSync(cfile, 'utf8'));
+      const here = items.filter((x) => x.level === level);
+      for (const e of C.items) {
+        const it = here[e.n - 1];
+        if (!it) continue;
+        it.ctx = e.ctx.map((c) => ({ swap: { sentence: c.sw, plain: (/\{\{(.+?)\}\}/.exec(c.sw) || [])[1] }, scene: { text: c.sc }, build: { sentence: c.b } }));
+      }
+    }
     stories.push({ level, id: `S${level}`, sentences: L.story.sentences, phraseId: `${zone.prefix}${zl}-${String(L.story.phrase).padStart(2, '0')}`, reason: L.story.reason });
   });
   const lessFile = join(ROOT, 'content/lessismore.json');
   const less = existsSync(lessFile) ? JSON.parse(readFileSync(lessFile, 'utf8')).paragraphs : [];
-  return { zones: meta.zones, groups: meta.groups, allowed: meta.allowed, items, stories, less };
+  const ladderFile = join(ROOT, 'content/ladders.json'), strengthFile = join(ROOT, 'content/strength.json');
+  const ladders = existsSync(ladderFile) ? JSON.parse(readFileSync(ladderFile, 'utf8')).ladders : [];
+  const strength = existsSync(strengthFile) ? JSON.parse(readFileSync(strengthFile, 'utf8')).questions : [];
+  return { zones: meta.zones, groups: meta.groups, allowed: meta.allowed, items, stories, less, ladders, strength };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const data = expand();
   writeFileSync(join(ROOT, 'content/items.json'), JSON.stringify(data, null, 1) + '\n');
   writeFileSync(join(ROOT, 'public/js/items-data.js'), '/* Made by scripts/build-items.mjs from content/levels. Do not edit. */\nwindow.WW_DATA = ' + JSON.stringify(data) + ';\n');
-  console.log(`items.json: ${data.items.length} items, ${data.stories.length} stories, ${data.less.length} Less is more paragraphs`);
+  console.log(`items.json: ${data.items.length} items, ${data.stories.length} stories, ${data.less.length} Less is more paragraphs, ${data.items.filter((i) => i.ctx).length} items with extra contexts, ${data.ladders.length} ladders, ${data.strength.length} strength questions`);
 }

@@ -1,0 +1,155 @@
+{
+ "level": 13,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Farid {{was gentle with his friend}} when the project came in two days late.",
+     "sc": "Ethan’s friend had been unwell all week and handed in his share of the project very late, but Ethan did not mind. He ___.",
+     "b": "Jia Hao|cut his friend some slack|at|the library."
+    },
+    {
+     "sw": "Raj {{was not strict with his friend}} when he kept dropping the ball at practice.",
+     "sc": "Arjun’s friend kept dropping the ball because he was very tired, but Arjun was not cross at all. He ___.",
+     "b": "Wei Jie|cut his friend some slack|during|the lesson."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Rina {{helped her classmate}} with the posters for the school fair.",
+     "sc": "Su Lin’s classmate was struggling to pin a long banner on the hall wall, so Su Lin walked over and held one end. She ___.",
+     "b": "Su Lin|gave her classmate a hand|in|the hall."
+    },
+    {
+     "sw": "Nora {{helped her classmate}} with the fractions homework at tuition.",
+     "sc": "At the void deck, the chain fell off Aisyah’s classmate’s bicycle, and Aisyah knew exactly how to put it back. She ___.",
+     "b": "Aisyah|gave her classmate a hand|with|the bicycle."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Jun Hao {{ignored his friend}} on the bus because he was still upset.",
+     "sc": "Jun Hao was upset that his friend had told his secret, so on the bus he stared out of the window and would not reply. He ___.",
+     "b": "Jun Hao|gave his friend the cold shoulder|on|the bus."
+    },
+    {
+     "sw": "Daniel {{ignored his friend}} at recess after the quarrel about the cards.",
+     "sc": "Ethan’s old friend waved and called out to him at the canteen, but Ethan turned his back and walked away. He ___.",
+     "b": "Ethan|gave his friend the cold shoulder|at|recess."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Farid {{was never apart from his best friend}} during the school holidays.",
+     "sc": "Wei Jie and his best friend sat together in class, queued together at recess and went home together, even on weekends. He ___.",
+     "b": "Wei Jie|was|joined at the hip|with|his cousin."
+    },
+    {
+     "sw": "Daniel {{was always seen with his best friend}} at the East Coast Park picnics.",
+     "sc": "At the swimming pool, the coach never saw Raj without his best friend beside him. He ___.",
+     "b": "Raj|was|joined at the hip|at|the pool."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Mei Ling {{did not blame her friend}} for the broken ruler because it was an accident.",
+     "sc": "At tuition, Rina’s friend accidentally snapped her ruler and looked very worried, but Rina said nobody was at fault. She ___.",
+     "b": "Rina|let her friend off the hook|at|tuition."
+    },
+    {
+     "sw": "Nora {{cleared her friend of blame}} when the real culprit owned up to the mess.",
+     "sc": "Mei Ling thought her friend had hidden the football, but then her little brother admitted that he had taken it. She ___.",
+     "b": "Mei Ling|let her friend off the hook|after|the talk."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Jia Hao {{was in agreement with his teammates}} about the colours for their poster.",
+     "sc": "Before the quiz, Jia Hao’s team talked through the rules until everyone knew who would answer which topic. He ___.",
+     "b": "Jia Hao|was|on the same page|during|the quiz."
+    },
+    {
+     "sw": "Arjun {{understood the plan just as his teammates did}} after the long meeting.",
+     "sc": "The coach explained the baton order twice until all of the relay runners knew it. Arjun ___.",
+     "b": "Arjun|was|on the same page|at|practice."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Siti {{had the same opinion as her sister}} about which film to watch on Hari Raya.",
+     "sc": "At the market, Su Lin and her sister each pointed at the same red bag and called it the prettiest. She ___.",
+     "b": "Su Lin|saw eye to eye|at|the market."
+    },
+    {
+     "sw": "Priya {{shared the view of her sister}} on what to cook for their grandmother.",
+     "sc": "Rina and her sister both thought the new curry puffs at the hawker centre were the best in town. She ___.",
+     "b": "Rina|saw eye to eye|during|the debate."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Zara {{was friendly and chatty with everyone}} at her cousin’s Deepavali open house.",
+     "sc": "At the Chinese New Year gathering, Su Lin moved from table to table, greeting every aunty, uncle and cousin. She ___.",
+     "b": "Su Lin|was|a social butterfly|at|the party."
+    },
+    {
+     "sw": "Rina {{loved talking to new people}} on the first day of camp.",
+     "sc": "On the first day of camp, Rina introduced herself to every pupil in the hall before the games began. She ___.",
+     "b": "Rina|was|a social butterfly|during|the camp."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Arjun {{took the praise his friend deserved}} by showing the class the model.",
+     "sc": "Farid’s friend built the winning model, but Farid proudly presented it to the visitors and everyone clapped for him. He ___.",
+     "b": "Farid|stole his friend’s thunder|during|the show."
+    },
+    {
+     "sw": "Wei Jie {{ruined his friend’s big moment}} by announcing the news before he could.",
+     "sc": "Jun Hao’s friend was ready to reveal the surprise for the birthday girl, but Jun Hao blurted it out first. He ___.",
+     "b": "Jun Hao|stole his friend’s thunder|at|the party."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "“Jun Hao {{spoiled everyone’s fun}} at the picnic by moaning,” said Siti.",
+     "sc": "At the sleepover, Jun Hao kept saying every game was boring. Siti sighed, “He ___.”",
+     "b": "“Jun Hao|was|a wet blanket|again,”|said Siti."
+    },
+    {
+     "sw": "“Farid {{spoiled everyone’s fun}} on the school trip by complaining,” said Nora.",
+     "sc": "Everyone sang and danced on the bus, but Farid grumbled about the noise. Nora said, “He ___.”",
+     "b": "“Farid|was|a wet blanket|yesterday,”|said Nora."
+    }
+   ]
+  }
+ ]
+}

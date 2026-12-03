@@ -1,0 +1,155 @@
+{
+ "level": 12,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Priya {{annoyed her brother greatly}} by tapping her pencil all through his homework.",
+     "sc": "Priya tapped her pencil on the table for an hour while her brother tried to study. She ___.",
+     "b": "Priya|drove her brother up the wall|during|dinner."
+    },
+    {
+     "sw": "Zara {{annoyed her brother greatly}} by humming loudly on the long bus ride.",
+     "sc": "Zara hummed one tune again and again on the long bus ride while her brother groaned. She ___.",
+     "b": "Zara|drove her brother up the wall|on|the bus."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Ravi {{encouraged his friend}} to eat a whole chilli just for fun.",
+     "sc": "Ravi’s friend wondered whether to eat a whole chilli, and Ravi kept clapping and chanting for him to try. He ___.",
+     "b": "Ravi|egged his friend on|at|the hawker centre."
+    },
+    {
+     "sw": "Farid {{encouraged his friend}} to wear a funny wig to assembly.",
+     "sc": "Farid’s friend was unsure about wearing a funny wig, but Farid kept cheering him forward. He ___.",
+     "b": "Farid|egged his friend on|before|assembly."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Daniel {{made things worse}} when he cheered for one side in the swing quarrel.",
+     "sc": "Two children were quarrelling over one swing, and Daniel shouted that the little one was cheating. He ___.",
+     "b": "Daniel|fanned the flames|at|the playground."
+    },
+    {
+     "sw": "Arjun {{made things worse}} when he repeated a rude remark to the angry boys.",
+     "sc": "Two boys were upset about a rude remark, and Arjun kept repeating it to both. He ___.",
+     "b": "Arjun|fanned the flames|during|the argument."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Jun Hao {{became very angry}} when his little cousin drew on his homework.",
+     "sc": "Jun Hao found crayon scribbles across his neat homework, and his cousin giggled. He ___.",
+     "b": "Jun Hao|flew off the handle|at|his cousin."
+    },
+    {
+     "sw": "Kai {{became very angry}} when the game froze just before he won.",
+     "sc": "Kai’s tablet froze just as he was about to win the level. He ___.",
+     "b": "Kai|flew off the handle|at|the screen."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "The queue {{became too wild}} when the canteen ran out of chicken rice.",
+     "sc": "Everyone pushed and shouted for the last plate of chicken rice at recess. The queue ___.",
+     "b": "The queue|got out of hand|during|recess."
+    },
+    {
+     "sw": "Su Lin’s water game {{became too wild}} when the whole block joined in.",
+     "sc": "Su Lin planned a small water game at the void deck, but forty children arrived. The game ___.",
+     "b": "The water game|got out of hand|at|the void deck."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Mum {{became extremely angry}} when she found muddy shoe prints on the clean floor.",
+     "sc": "Mum mopped the whole flat, then saw muddy footprints leading from the door to the sofa. She ___.",
+     "b": "Mum|hit the roof|when|she|saw the mess."
+    },
+    {
+     "sw": "Ms Lee {{became extremely angry}} when the class lost the borrowed science kit.",
+     "sc": "Ms Lee found that the class had broken the borrowed science kit and said nothing. She ___.",
+     "b": "Ms Lee|hit the roof|at|the news."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Grandma {{said no firmly}} when the twins begged for a fourth ice cream.",
+     "sc": "The twins begged for a fourth ice cream at the market. Grandma ___.",
+     "b": "Grandma|put her foot down|at|the market."
+    },
+    {
+     "sw": "Ms Lim {{said no firmly}} when Class 5B asked to skip the spelling test.",
+     "sc": "Class 5B asked Ms Lim to skip the spelling test and pleaded in a chorus. She ___.",
+     "b": "Ms Lim|put her foot down|before|the test."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Ethan {{spoiled his sister’s happy moment}} by telling her the magic show was boring.",
+     "sc": "Ethan’s sister could not stop smiling about her magic show tickets, but he said it would be boring. He ___.",
+     "b": "Ethan|rained on his sister’s parade|before|the show."
+    },
+    {
+     "sw": "Wei Jie {{spoiled his sister’s happy moment}} by saying her painting looked messy.",
+     "sc": "Wei Jie’s sister proudly showed him her first painting, and he said the colours were ugly. He ___.",
+     "b": "Wei Jie|rained on his sister’s parade|at|the school fair."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Hui Min {{caused a lot of trouble}} when she said the class monitors were unfair.",
+     "sc": "Hui Min announced in front of everyone that the monitors picked only their friends. She ___.",
+     "b": "Hui Min|stirred up a hornet’s nest|during|the meeting."
+    },
+    {
+     "sw": "Mei Ling {{caused a lot of trouble}} when she moved everyone’s seats around without asking.",
+     "sc": "Mei Ling swapped everyone’s seats before school without asking anybody, and the class came in furious. She ___.",
+     "b": "Mei Ling|stirred up a hornet’s nest|before|school."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "For Kai, the missed bus {{was the final upset}} after a day of small troubles.",
+     "sc": "Kai spilled his milk and lost his seat, and then the bus left without him. That ___.",
+     "b": "The missed bus|was|the last straw|for|poor Kai."
+    },
+    {
+     "sw": "For Jia Hao, the leaking pen {{was the final upset}} on top of a long day.",
+     "sc": "Jia Hao forgot his lunch money, got a low mark, and then his pen leaked all over his bag. That ___.",
+     "b": "The leaking pen|was|the last straw|for|poor Jia Hao."
+    }
+   ]
+  }
+ ]
+}

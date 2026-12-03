@@ -1,0 +1,32 @@
+{ "level": 7, "items": [
+{ "n": 1, "ctx": [
+ { "sw": "Daniel {{had a very hard training session}} at the pool before the competition.", "sc": "Daniel’s swimming coach made the team do drill after drill without any rest. He ___.", "b": "Daniel|had|a gruelling training session|before|the gala." },
+ { "sw": "Jun Hao {{had a very hard training session}} with the basketball CCA after school.", "sc": "The basketball coach made the team run, jump and shoot non-stop on a hot afternoon. He ___.", "b": "Jun Hao|had|a gruelling training session|with|the team." } ] },
+{ "n": 2, "ctx": [
+ { "sw": "Nora {{was in great pain}} with an earache on the long bus ride home.", "sc": "Nora’s ear hurt more and more on the long bus ride home, and she could only hold her head. She ___.", "b": "Nora|was|in torment|on|the bus." },
+ { "sw": "Rina {{was in great pain}} from a bad stomach ache the whole night.", "sc": "A bad stomach ache kept Rina awake at her grandparents’ house, and nothing helped until morning. She ___.", "b": "Rina|was|in torment|during|the night." } ] },
+{ "n": 3, "ctx": [
+ { "sw": "Jun Hao {{had cuts on his arms}} after he squeezed through the thorny bushes to find his ball.", "sc": "Jun Hao climbed through a thorny hedge at the playground to fetch his ball. He ___.", "b": "Jun Hao|had lacerations on his arms|after|the climb." },
+ { "sw": "Ethan {{had cuts on his arms}} after the scared kitten scratched him many times.", "sc": "Ethan’s scared kitten clawed at him many times when he picked it up in the HDB flat. He ___.", "b": "Ethan|had lacerations on his arms|from|the kitten." } ] },
+{ "n": 4, "ctx": [
+ { "sw": "Rina {{had a sore knee}} the morning after the netball match.", "sc": "Rina knelt on the hard netball court yesterday, and today she pressed her knee gently. She ___.", "b": "Rina|had|a tender knee|after|the match." },
+ { "sw": "Su Lin {{had a sore knee}} after kneeling on the hard floor for ages.", "sc": "Su Lin helped her mother wash the hard kitchen floor on her hands and knees all morning. She ___.", "b": "Su Lin|had|a tender knee|after|the scrubbing." } ] },
+{ "n": 5, "ctx": [
+ { "sw": "Wei Jie {{rolled about}} on the grass when a sharp stitch hit him during the run.", "sc": "A sharp stitch hit Wei Jie’s side as he ran the last round of the field. He ___.", "b": "Wei Jie|writhed in pain|on|the grass." },
+ { "sw": "Jia Hao {{rolled about}} on the sofa because his stomach hurt so much.", "sc": "Jia Hao ate too many spicy chicken wings at the hawker centre, and his stomach hurt badly that night. He ___.", "b": "Jia Hao|writhed in pain|on|the sofa." } ] },
+{ "n": 6, "ctx": [
+ { "sw": "Zara {{had a bad toothache}} on the day of the family trip to the zoo.", "sc": "At the zoo, Zara’s back tooth started to hurt so much that she could not finish her lunch. She ___.", "b": "Zara|had|an agonising toothache|at|the zoo." },
+ { "sw": "Raj {{had a bad toothache}} at his grandparents’ house during Deepavali.", "sc": "During Deepavali, everyone offered Raj sweets, but a tooth hurt too much to chew. He ___.", "b": "Raj|had|an agonising toothache|during|the festival." } ] },
+{ "n": 7, "ctx": [
+ { "sw": "Mei {{had a very bad headache}} after waiting in the hot sun all morning.", "sc": "Mei stood in the hot sun on the field for the whole morning with no hat. By lunch she ___.", "b": "Mei|had|an excruciating headache|after|the parade." },
+ { "sw": "Daniel {{had a very bad headache}} during the noisy school disco in the hall.", "sc": "The music at the school disco was so loud that the walls shook, and Daniel held his head. He ___.", "b": "Daniel|had|an excruciating headache|during|the disco." } ] },
+{ "n": 8, "ctx": [
+ { "sw": "Siti {{had a sore toe}} after a heavy bag of rice fell on it.", "sc": "A heavy bag of rice rolled off the trolley and landed on Siti’s foot at the market. She ___.", "b": "Siti|had|a throbbing toe|after|the market." },
+ { "sw": "Priya {{had a sore toe}} after dancing in tight shoes at the school concert.", "sc": "Priya danced for an hour in tight new shoes, then took one off and rubbed her smallest toe. She ___.", "b": "Priya|had|a throbbing toe|after|the show." } ] },
+{ "n": 9, "ctx": [
+ { "sw": "“The old printer {{was very annoying}} this morning,” said Jun Hao.", "sc": "The school printer jammed again just as Jun Hao needed to hand in his project. Jun Hao sighed and said, “It ___.”", "b": "“It|was|a pain in the neck|again,”|said Jun Hao." },
+ { "sw": "“My cousin {{was very annoying}} on the MRT,” said Siti.", "sc": "Siti’s cousin kept poking her and asking the same question all through the MRT ride. Siti sighed and said, “He ___.”", "b": "“He|was|a pain in the neck|all day,”|said Siti." } ] },
+{ "n": 10, "ctx": [
+ { "sw": "Zara {{had a very long wait}} at the airport because the flight was delayed.", "sc": "Zara’s flight to Penang was delayed again, and she watched the clock for hours. She ___.", "b": "Zara|had|a torturous wait|at|the airport." },
+ { "sw": "Raj {{had a very long wait}} in the hot queue for the new ride.", "sc": "Raj stood in the hot queue for the new ride while the line barely moved. He ___.", "b": "Raj|had|a torturous wait|in|the queue." } ] }
+] }

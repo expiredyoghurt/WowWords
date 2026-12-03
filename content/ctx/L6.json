@@ -1,0 +1,32 @@
+{ "level": 6, "items": [
+{ "n": 1, "ctx": [
+ { "sw": "Jun Hao {{was full of energy}} on the bus to the science centre.", "sc": "Daniel ate cake and sweets at his cousin’s party, and now it was nearly bedtime. He ___.", "b": "Daniel|was|bouncing off the walls|after|the party." },
+ { "sw": "Su Lin {{was too lively to settle}} in the lift after the swimming lesson.", "sc": "Rain kept Wei Jie indoors all day on a wet Sunday, and he had nowhere to run. He ___.", "b": "Wei Jie|was|bouncing off the walls|during|the rain." } ] },
+{ "n": 2, "ctx": [
+ { "sw": "Wei Jie {{raced off eagerly}} down the slide when the lifeguard waved.", "sc": "At the swimming carnival, Zara stood on the diving block as the starter raised his arm. She ___.", "b": "Zara|raced off with adrenaline pumping|from|the block." },
+ { "sw": "Arjun {{raced off eagerly}} across the field when the football match began.", "sc": "Arjun heard the crowd roar as the cross-country run began at East Coast Park. He ___.", "b": "Arjun|raced off with adrenaline pumping|at|the start." } ] },
+{ "n": 3, "ctx": [
+ { "sw": "“I {{felt very excited}} in the crowd at the parade,” said Raj.", "sc": "Raj waited with the crowd as the National Day parade was about to start. He grinned and said, “I ___.”", "b": "“I|felt a buzz|tonight,”|said Raj." },
+ { "sw": "“I {{felt very excited}} at the Hari Raya bazaar this evening,” said Siti.", "sc": "Siti walked past the bright lights and busy stalls of the Hari Raya bazaar. She smiled and said, “I ___.”", "b": "“I|felt a buzz|here,”|said Siti." } ] },
+{ "n": 4, "ctx": [
+ { "sw": "Rina {{felt excited}} when the teacher opened the box of new library books.", "sc": "The teacher walked in holding a large box and said she had news about the class trip. Rina ___.", "b": "Rina|felt|a ripple of excitement|before|the news." },
+ { "sw": "Su Lin {{felt excited}} as the MRT train pulled into the airport station.", "sc": "Su Lin looked out of the MRT window as the train slid into Changi Airport station for her first flight. She ___.", "b": "Su Lin|felt|a ripple of excitement|on|the train." } ] },
+{ "n": 5, "ctx": [
+ { "sw": "Daniel {{made everyone talk}} when he brought a tortoise to school.", "sc": "Daniel took a baby tortoise out of a box during show-and-tell. He ___.", "b": "Daniel|caused a stir|when|he|opened the box." },
+ { "sw": "Raj {{made everyone talk}} when he arrived at the Deepavali party in a gold costume.", "sc": "A famous footballer walked into the school canteen during recess. He ___.", "b": "Raj|caused a stir|at|the Deepavali party." } ] },
+{ "n": 6, "ctx": [
+ { "sw": "“I {{was very excited}} before the swimming gala,” said Jun Hao.", "sc": "Jun Hao stood behind the starting blocks at the swimming gala. He took a deep breath and said, “I ___.”", "b": "“I|was|pumped|all day,”|said Jun Hao." },
+ { "sw": "“I {{was very excited}} when the bell rang for the school holidays,” said Zara.", "sc": "Zara packed her bag on the last day of term, and the school holidays were about to start. Zara beamed and said, “I ___.”", "b": "“I|was|pumped|all week,”|said Zara." } ] },
+{ "n": 7, "ctx": [
+ { "sw": "Nora {{was very excited}} at breakfast before the school concert.", "sc": "Nora could hardly sit still at the table before her first piano concert. She ___.", "b": "Nora|was|bursting with excitement|before|the concert." },
+ { "sw": "Farid {{was very excited}} at the gate of the science centre.", "sc": "Farid waited at the gate of the science centre for the doors of the new space show to open. He ___.", "b": "Farid|was|bursting with excitement|at|the gate." } ] },
+{ "n": 8, "ctx": [
+ { "sw": "“Nora {{was very keen}} in the garden club today,” said Raj.", "sc": "Nora planted every seed and watered every pot in the school garden. Raj smiled and said, “Nora ___.”", "b": "“Nora|was|an eager beaver|all afternoon,”|said Raj." },
+ { "sw": "“Arjun {{was very keen}} at the clean-up on Saturday,” said Su Lin.", "sc": "Arjun was the first to arrive and asked for extra jobs at the school clean-up day. Su Lin laughed and said, “Arjun ___.”", "b": "“Arjun|was|an eager beaver|again,”|said Su Lin." } ] },
+{ "n": 9, "ctx": [
+ { "sw": "Rina {{sang with great energy}} at the National Day rehearsal on the field.", "sc": "Rina’s class stood on the field to practise the National Day song, and she loved every word. She ___.", "b": "Rina|sang with fervour|during|the rehearsal." },
+ { "sw": "Aisyah {{sang with great energy}} at her grandparents’ house during Hari Raya.", "sc": "At her grandparents’ house, the family gathered round to sing a favourite Hari Raya song. Aisyah ___.", "b": "Aisyah|sang with fervour|at|her grandparents’ house." } ] },
+{ "n": 10, "ctx": [
+ { "sw": "Wei Jie {{worked very hard}} on the cardboard model for the science fair.", "sc": "Wei Jie wanted to win a prize at the science fair with his cardboard bridge. He ___.", "b": "Wei Jie|worked with zeal|for|the fair." },
+ { "sw": "Farid {{worked very hard}} at the market stall to help his grandfather on Saturday.", "sc": "Farid’s grandfather needed help to pack fruit at the market stall, and Farid wanted to be useful. He ___.", "b": "Farid|worked with zeal|at|the stall." } ] }
+] }

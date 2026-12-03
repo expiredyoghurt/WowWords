@@ -26,42 +26,69 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Hui Min [was very happy → was in a state of bliss] when her drawing won first prize.
   - Scene: Hui Min’s drawing hung in the school hall. She **was in a state of bliss**.
   - Build: Hui Min / was / in a state of bliss / all day.
+  - Extra 1: Zara [was perfectly happy → was in a state of bliss] while she lay in the hammock at her grandparents’ house. / The exams were over, and Zara lay on the grass at East Coast Park with no homework at all. She **was in a state of bliss**. / Zara / was / in a state of bliss / during / the holidays.
+  - Extra 2: Su Lin [was totally happy → was in a state of bliss] as she napped in the cosy library corner. / Nora’s grandmother made her favourite kueh, and the whole family sat together at the table. She **was in a state of bliss**. / Nora / was / in a state of bliss / with / her kueh.
 - **on cloud nine** · *adjective* · means “extremely happy, as if floating”
   - Swap: Kai [was very happy → was on cloud nine] when his team won the relay.
   - Scene: Kai’s team crossed the finishing line first. He **was on cloud nine**.
   - Build: Kai / was / on cloud nine / after / the race.
+  - Extra 1: Wei Jie [was extremely happy → was on cloud nine] when he scored the winning goal at CCA. / Wei Jie’s name was called out as Player of the Year in the school hall. He **was on cloud nine**. / Wei Jie / was / on cloud nine / during / the assembly.
+  - Extra 2: Jun Hao [was thrilled → was on cloud nine] when his grandparents bought him a new bicycle. / Jun Hao had waited all year for a trip to the science centre, and today the tickets arrived. He **was on cloud nine**. / Jun Hao / was / on cloud nine / when / he / got the bicycle.
 - **over the moon** · *adjective* · means “very, very pleased”
   - Swap: Priya [was very pleased → was over the moon] when she got a puppy.
   - Scene: Mum brought a puppy home for Priya. She **was over the moon**.
   - Build: Priya / was / over the moon / with / her new puppy.
+  - Extra 1: Rina [was really pleased → was over the moon] when her cousin arrived for Hari Raya. / Rina’s cousin from Malaysia had finally arrived to spend Hari Raya with her family. She **was over the moon**. / Rina / was / over the moon / at / the visit.
+  - Extra 2: Zara [was very pleased → was over the moon] when the teacher praised her story in class. / Zara’s teacher read her story to the whole class and said it was the best. She **was over the moon**. / Zara / was / over the moon / after / the lesson.
 - **dizzy with delight** · *adjective* · means “so pleased that your head spins”
   - Swap: Ravi [was very glad → was dizzy with delight] when he heard the good news.
   - Scene: Ravi’s teacher said he had won the prize. He **was dizzy with delight**.
   - Build: Ravi / was / dizzy with delight / when / he / heard the news.
+  - Extra 1: Arjun [was overjoyed → was dizzy with delight] when the zookeeper let him feed a giraffe. / Arjun opened a box at Deepavali and found the toy train he had wished for all year. He **was dizzy with delight**. / Arjun / was / dizzy with delight / at / the surprise.
+  - Extra 2: Daniel [was very glad → was dizzy with delight] when the bus finally reached the science centre. / Daniel’s mum phoned to say he had been chosen to play in the school band. He **was dizzy with delight**. / Daniel / was / dizzy with delight / at / the announcement.
 - **jumping for joy** · *verb phrase* · means “so glad you cannot stay still”
   - Swap: Aisyah [was happy → was jumping for joy] when the school trip was announced.
   - Scene: The teacher said the class could go to the zoo. Aisyah **was jumping for joy**.
   - Build: Aisyah / was / jumping for joy / at / the news.
+  - Extra 1: Siti [was so happy → was jumping for joy] when the rain stopped and recess began. / The heavy rain stopped, and Mr Tan let everyone play on the field. Siti **was jumping for joy**. / Siti / jumped for joy / when / she / saw the sun.
+  - Extra 2: Mei Ling [was very excited → was jumping for joy] when her parents said yes to a sleepover. / Mei Ling opened the letter and found she had won a place in the school art show. She **was jumping for joy**. / Mei Ling / was / jumping for joy / on / the bus.
 - **in high spirits** · *adjective* · means “cheerful and full of energy”
   - Swap: Farid [was cheerful → was in high spirits] on the first day of the holidays.
   - Scene: The holidays had just begun. Farid **was in high spirits**.
   - Build: Farid / was / in high spirits / at / the park.
+  - Extra 1: Raj [was cheerful → was in high spirits] at the Chinese New Year gathering at his friend’s house. / The class sang songs on the bus to the science centre, and everyone clapped along. Raj **was in high spirits**. / Raj / was / in high spirits / on / the bus.
+  - Extra 2: Ethan [was cheerful → was in high spirits] while he helped his gran at the market. / On National Day, Ethan wore his red shirt and waved a flag with his neighbours at the void deck. He **was in high spirits**. / Ethan / was / in high spirits / during / the parade.
 - **having a whale of a time** · *verb phrase* · means “enjoying yourself very much”
   - Swap: Mei [was enjoying herself → was having a whale of a time] at the pool with her cousins.
   - Scene: Mei and her cousins splashed in the pool all afternoon. She **was having a whale of a time**.
   - Build: Mei / was / having a whale of a time / at / the pool.
+  - Extra 1: Su Lin [was enjoying herself → was having a whale of a time] during the school camp with her classmates. / Su Lin raced down the slides and played catch with her cousins until sunset. She **was having a whale of a time**. / Su Lin / was / having a whale of a time / at / the playground.
+  - Extra 2: Zara [enjoyed herself very much → was having a whale of a time] at her grandparents’ house last weekend. / Zara tried every exhibit at the science centre and laughed with her friends all afternoon. She **was having a whale of a time**. / Zara / had a whale of a time / at / the science centre.
 - **in seventh heaven** · *adjective* · means “enjoying the best feeling ever”
   - Swap: Jia Hao [was very happy → was in seventh heaven] while he ate his favourite chicken rice.
   - Scene: Jia Hao tasted his favourite chicken rice at the hawker centre. He **was in seventh heaven**.
   - Build: Jia Hao / was / in seventh heaven / with / his chicken rice.
+  - Extra 1: Jun Hao [was extremely happy → was in seventh heaven] while he floated on his back in the pool. / Jun Hao lay on a soft beanbag in the library and began the last book of his favourite series. He **was in seventh heaven**. / Jun Hao / was / in seventh heaven / at / the pool.
+  - Extra 2: Ravi [was extremely happy → was in seventh heaven] when he met his favourite footballer at the mall. / Ravi got his favourite footballer’s signature on his jersey at the mall, and the player even smiled. He **was in seventh heaven**. / Ravi / was / in seventh heaven / with / his signed jersey.
 - **grin from ear to ear** · *verb phrase* · means “smile very widely”
   - Swap: Ben [smiled widely → grinned from ear to ear] when he saw his birthday cake.
   - Scene: Ben saw the huge birthday cake with his name on it. He **grinned from ear to ear**.
   - Build: Ben / grinned from ear to ear / when / he / saw the cake.
+  - Extra 1: Farid [smiled very widely → grinned from ear to ear] when the teacher handed back his full-marks test. / Farid turned over his spelling test and saw full marks in red ink. He **grinned from ear to ear**. / Farid / grinned from ear to ear / when / he / saw it.
+  - Extra 2: Daniel [smiled broadly → grinned from ear to ear] when he saw his grandmother waiting at the gate. / Daniel stepped off the MRT and spotted his grandmother holding a sign with his name. He **grinned from ear to ear**. / Daniel / was / grinning from ear to ear / at / the station.
 - **walking on air** · *verb phrase* · means “so happy you feel weightless”
   - Swap: Hui Min [was very happy → was walking on air] after she passed her piano exam.
   - Scene: Hui Min’s piano teacher clapped for her. She **was walking on air**.
   - Build: Hui Min / was / walking on air / after / her piano exam.
+  - Extra 1: Nora [was very happy → was walking on air] after she was chosen as class monitor. / The teacher announced that Nora would be class monitor for the whole year. She **was walking on air**. / Nora / was / walking on air / after / the announcement.
+  - Extra 2: Rina [was extremely happy → was walking on air] after she swam her first full lap. / Rina swam a full lap of the pool without stopping, and her coach gave her a high five. She **was walking on air**. / Rina / walked on air / after / her swimming lesson.
+- **Mild to strong (LD1-1):** in high spirits → over the moon → in seventh heaven (why: In high spirits is cheerful, over the moon is very pleased, and in seventh heaven is the best feeling ever.)
+- **Mild to strong (LD1-2):** grin from ear to ear → jumping for joy → in a state of bliss (why: A wide grin shows you are happy, jumping for joy means you cannot stay still, and a state of bliss is perfect happiness with no worries.)
+- **Mild to strong (LD1-3):** having a whale of a time → walking on air → on cloud nine (why: Having a whale of a time is plain enjoyment, walking on air feels weightless, and on cloud nine is extreme happiness.)
+- **Better or too much? (SG1-1):** Kai’s sister gave him a small sticker. He ___. Right: **in high spirits** (other: in seventh heaven). Why: A small sticker is a small joy, so in high spirits fits better than in seventh heaven.
+- **Better or too much? (SG1-2):** After three years of piano practice, Rina won the top prize at the national competition. She ___. Right: **walking on air** (other: in high spirits). Why: A top national prize is a huge moment, so walking on air fits better than the mild in high spirits.
+- **Better or too much? (SG1-3):** Su Lin’s class played a short game of catch before lunch. She ___. Right: **having a whale of a time** (other: in a state of bliss). Why: A quick game is fun but not perfect, so having a whale of a time fits better than in a state of bliss.
+- **Better or too much? (SG1-4):** Ravi had trained for years and was finally picked for the national swim team. He ___. Right: **on cloud nine** (other: in high spirits). Why: Years of work paying off is a big joy, so on cloud nine is stronger and fits better than in high spirits.
 - **Story order:** Mei practised her song every night. Then she sang it on stage at school. In the end, everyone clapped and Mei was over the moon. (why: She practises first, then sings, then feels happy.)
 - **Less is more (LM1-1):** As usual, Mei ~~was walking on air as she tied~~ her shoelaces. At assembly, Mei **was over the moon** because she won the spelling prize. Like every day, she ~~was in seventh heaven while she queued~~ at the canteen. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM1-2):** As usual, Raj ~~had a whale of a time as he washed~~ the car. Like every Saturday, he ~~was dizzy with delight while he put~~ the bucket away. Then his father gave him a new bicycle, and Raj **grinned from ear to ear**. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -72,42 +99,68 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Farid [was very sad → was down in the dumps] when his best friend moved away.
   - Scene: Farid’s best friend moved to another country. He **was down in the dumps**.
   - Build: Farid / was / down in the dumps / after / the move.
+  - Extra 1: Wei Jie [was very sad → was down in the dumps] when the swimming lesson was cancelled again. / A thunderstorm stopped the whole class from using the pool, and Wei Jie sat alone on the bench. He **was down in the dumps**. / Wei Jie / was / down in the dumps / at / the pool.
+  - Extra 2: Daniel [was very sad → was down in the dumps] when the Chinese New Year holiday ended. / Daniel’s class team lost the final of the school quiz after leading all the way. He **was down in the dumps**. / Daniel / was / down in the dumps / after / the quiz.
 - **heart-rending** · *adjective* · means “so sad that it upsets everyone”
   - Swap: Priya [heard very sad news → heard heart-rending news] about her favourite teacher.
   - Scene: The principal told Priya that her favourite teacher was leaving. She **heard heart-rending news**.
   - Build: Priya / heard heart-rending news / at / assembly.
+  - Extra 1: Su Lin [heard very sad news → heard heart-rending news] about a neighbour’s home after the storm. / The radio said floods had swept through a faraway village, and many families had lost their homes. Mei **heard heart-rending news**. / Mei / heard heart-rending news / on / the radio.
+  - Extra 2: Zara [heard very sad news → heard heart-rending news] about a boy who lost his home. / At assembly, the principal read a letter from a village school that had lost its library in a fire. Zara **heard heart-rending news**. / Zara / heard heart-rending news / from / her teacher.
 - **feeling blue** · *adjective* · means “a little unhappy”
   - Swap: Aisyah [was a little sad → was feeling blue] when it rained all weekend.
   - Scene: It rained all weekend and the picnic was cancelled. Aisyah **was feeling blue**.
   - Build: Aisyah / was / feeling blue / on / a rainy day.
+  - Extra 1: Rina [was a little sad → was feeling blue] when her cousins left after the long weekend. / Rina saved a seat for her friend at recess, but the friend sat with another group. She **was feeling blue**. / Rina / was / feeling blue / at / recess.
+  - Extra 2: Siti [was a little sad → was feeling blue] when her favourite show ended last night. / Siti’s favourite show ended last night, and the sofa felt too quiet. She **was feeling blue**. / Siti / was / feeling blue / after / the show.
 - **heavy-hearted** · *adjective* · means “weighed down by sorrow”
   - Swap: Ravi [was very sad → was heavy-hearted] after he said goodbye to his cousins.
   - Scene: Ravi waved goodbye to his cousins at the airport. He **was heavy-hearted**.
   - Build: Ravi / was / heavy-hearted / at / the airport. The guide lists “heavy-hearted / heavy heart”. Both are accepted forms.
+  - Extra 1: Arjun [was very sad → was heavy-hearted] when he gave away his old bicycle. / Arjun’s family packed the last box and left the flat where he had grown up. He **was heavy-hearted**. / Arjun / was / heavy-hearted / at / the door.
+  - Extra 2: Wei Jie [was very sad → was heavy-hearted] when the school year ended. / Wei Jie carried his old toys to the donation box at the void deck, knowing he had outgrown them. He **was heavy-hearted**. / Wei Jie / was / heavy-hearted / at / the void deck.
 - **wretched with grief** · *adjective* · means “deeply unhappy over a great loss”
   - Swap: Kai [was very unhappy → was wretched with grief] after his pet hamster ran away.
   - Scene: Kai’s pet hamster had run away and could not be found. He **was wretched with grief**.
   - Build: Kai / was / wretched with grief / for / a week. CHECK: “grief” usually means losing someone. The scene is a lost pet hamster that ran away.
+  - Extra 1: Jun Hao [was deeply unhappy → was wretched with grief] after his old school was knocked down. / The school hall where Jun Hao had spent six happy years was pulled down, and nothing was left. He **was wretched with grief**. / Jun Hao / was / wretched with grief / at / the news.
+  - Extra 2: Daniel [was extremely sad → was wretched with grief] when his grandmother’s old house had to be sold. / Daniel’s grandparents’ house, full of his happiest memories, was sold to strangers, and the keys were handed over. He **was wretched with grief**. / Daniel / was / wretched with grief / at / the house.
 - **in the doldrums** · *adjective* · means “feeling flat and without any cheer”
   - Swap: Mei [was sad and bored → was in the doldrums] after all her friends went overseas.
   - Scene: All of Mei’s friends were overseas for the holidays. She **was in the doldrums**.
   - Build: Mei / was / in the doldrums / during / the holidays.
+  - Extra 1: Priya [was sad and bored → was in the doldrums] while she stayed home with a cold. / Priya had a cold and stayed home all week, with nothing to do and nobody to play with. She **was in the doldrums**. / Priya / was / in the doldrums / at / home.
+  - Extra 2: Zara [was sad and bored → was in the doldrums] after the exciting school camp was over. / Camp had ended, and every day now felt like the same grey routine of homework and chores. Zara **was in the doldrums**. / Zara / was / in the doldrums / after / the camp.
 - **bummed out** (chatty) · *adjective* · means “sad and let down”
   - Swap: “I [was very sad → was bummed out] about the cancelled match,” said Ben.
   - Scene: Ben’s football match was cancelled again. “I **was bummed out**,” he said.
   - Build: “I / was / bummed out / today,” / said Ben.
+  - Extra 1: “I [was very sad → was bummed out] when the National Day show was cancelled,” said Siti. / Siti had waited all week to watch the National Day fireworks, but the rain stopped the show. She said, “I **was bummed out**.” / “I / was / bummed out / tonight,” / said Siti.
+  - Extra 2: “I [was very sad → was bummed out] when the zoo trip was postponed,” said Raj. / Raj had looked forward to the zoo trip for weeks, but it was postponed because of the haze. He said, “I **was bummed out**.” / “I / was / bummed out / yesterday,” / said Raj.
 - **reduced to tears** · *verb phrase* · means “so upset that you start crying”
   - Swap: Hui Min [cried a lot → was reduced to tears] when she lost her favourite toy.
   - Scene: Hui Min dropped her ice cream on the MRT floor. She **was reduced to tears**.
   - Build: Hui Min / was / reduced to tears / at / the mall.
+  - Extra 1: Rina [cried a lot → was reduced to tears] when her balloon floated up over the playground. / Rina’s grandmother’s teapot slipped from her hands and smashed on the kitchen floor in front of everyone. She **was reduced to tears**. / Rina / was / reduced to tears / at / the party.
+  - Extra 2: Mei Ling [cried a lot → was reduced to tears] when she lost her pocket money at the market. / Mei Ling’s mind went blank during her solo on stage, and everyone in the hall looked at her. She **was reduced to tears**. / Mei Ling / was / reduced to tears / on / the stage.
 - **crestfallen** · *single word* · means “sad because hopes were not met”
   - Swap: Jia Hao [looked very sad → looked crestfallen] when he saw his low score.
   - Scene: Jia Hao hoped to win the spelling bee but came last. He **looked crestfallen**.
   - Build: Jia Hao / looked / crestfallen / at / his result.
+  - Extra 1: Ethan [looked very sad → looked crestfallen] when his sandcastle was washed away by a wave. / Ethan trained hard for the relay team, but the coach did not call his name. He **looked crestfallen**. / Ethan / looked / crestfallen / at / the list.
+  - Extra 2: Nora [looked very sad → looked crestfallen] when the library was closed all day. / Nora saved her pocket money for weeks to see the science centre show, but all tickets were gone. She **looked crestfallen**. / Nora / looked / crestfallen / at / the gate.
 - **sinking feeling** · *noun phrase* · means “a worry that something has gone wrong”
   - Swap: Farid [felt worried → had a sinking feeling] when he saw the empty bus stop.
   - Scene: The school bus drove off without Farid. He **had a sinking feeling**.
   - Build: Farid / had / a sinking feeling / at / the bus stop.
+  - Extra 1: Arjun [felt worried → had a sinking feeling] when he could not find his wallet at the market. / Arjun reached the school gate and remembered that his project was still on his desk at home. He **had a sinking feeling**. / Arjun / had / a sinking feeling / at / the market.
+  - Extra 2: Jun Hao [felt worried → had a sinking feeling] when the coach asked him to swim first. / Jun Hao had forgotten to study for the quiz, and the teacher was already handing out papers. He **had a sinking feeling**. / Jun Hao / had / a sinking feeling / before / the quiz.
+- **Mild to strong (LD2-1):** feeling blue → down in the dumps → wretched with grief (why: Feeling blue is a little unhappy, down in the dumps is gloomy, and wretched with grief is deep sorrow over a great loss.)
+- **Mild to strong (LD2-2):** crestfallen → heavy-hearted → reduced to tears (why: Crestfallen is disappointment, heavy-hearted is weighed down by sorrow, and reduced to tears is so upset that you cry.)
+- **Better or too much? (SG2-1):** Mei’s picnic was moved indoors because of light rain. She ___. Right: **feeling blue** (other: reduced to tears). Why: A small disappointment is a little unhappy feeling, so feeling blue fits better than reduced to tears.
+- **Better or too much? (SG2-2):** Jun Hao’s pet rabbit of ten years ran away and was never found. He ___. Right: **wretched with grief** (other: down in the dumps). Why: Losing a pet of ten years is a great loss, so wretched with grief fits better than the milder down in the dumps.
+- **Better or too much? (SG2-3):** Daniel hoped to be chosen as team captain, but Farid was picked instead. He ___. Right: **crestfallen** (other: wretched with grief). Why: Missing out on a hoped-for role is a small letdown, so crestfallen fits better than wretched with grief.
+- **Better or too much? (SG2-4):** Priya’s model, built over weeks, was crushed when a box fell on it. She ___. Right: **reduced to tears** (other: in the doldrums). Why: Weeks of work ruined is very upsetting, so reduced to tears fits better than the flat, low in the doldrums.
 - **Story order:** Aisyah’s kite flew away over the trees. Soon she could not see it at all. At last, Aisyah was reduced to tears. (why: The kite flies off, then is gone, then she cries.)
 - **Less is more (LM2-1):** When her best friend moved to another school, Aisyah **was reduced to tears**. As usual, her brother ~~was in the doldrums as he ate~~ his toast. Like every morning, her father ~~was wretched with grief while he read~~ the newspaper. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM2-2):** As usual, Wei Jie ~~was down in the dumps as he sharpened~~ his pencils. Like every day, the cleaner ~~felt blue while she swept~~ the corridor. When the team lost the final, Wei Jie **looked crestfallen**. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -118,42 +171,68 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Ravi [was very angry → was blinded by rage] when his brother broke his model.
   - Scene: Ravi’s brother stepped on his model on purpose. He **was blinded by rage**.
   - Build: Ravi / was / blinded by rage / for / a moment.
+  - Extra 1: Raj [was very angry → was blinded by rage] when another boy tore up his drawing. / A boy kicked Raj’s new football over the fence on purpose, in front of the class. He **was blinded by rage**. / Raj / was / blinded by rage / at / the fence.
+  - Extra 2: Wei Jie [was very angry → was blinded by rage] when the other team cheated at the tournament. / The referee ignored a clear foul during the final game, and the other team scored. Wei Jie **was blinded by rage**. / Wei Jie / was / blinded by rage / during / the game.
 - **go ballistic** (chatty) · *verb phrase* · means “become suddenly and wildly furious”
   - Swap: “Dad [was very angry → went ballistic] about the muddy floor,” said Ben.
   - Scene: Ben tracked mud across Dad’s clean floor. “Dad **went ballistic**,” he said.
   - Build: “Dad / went ballistic / today,” / said Ben.
+  - Extra 1: “Coach [was very angry → went ballistic] when we all forgot our PE shoes,” said Farid. / The whole class forgot their PE shoes again, and Coach could not believe it. He said, “Coach **went ballistic**.” / “Coach / went ballistic / yesterday,” / said Farid.
+  - Extra 2: “Uncle [was very angry → went ballistic] when someone scratched his new car,” said Raj. / Raj’s uncle walked to the car park and saw a long scratch down his new car. He said, “Uncle **went ballistic**.” / “Uncle / went ballistic / then,” / said Raj.
 - **burst a blood vessel** · *verb phrase* · means “so angry that you almost explode”
   - Swap: Kai [was extremely angry → nearly burst a blood vessel] when his sister deleted his game.
   - Scene: Kai’s sister deleted his game by mistake. He **nearly burst a blood vessel**.
   - Build: Kai / nearly burst a blood vessel / when / he / saw it. CHECK: the phrase itself contains “blood”. Your rule bans blood in sentences, so I kept only the phrase. Drop it if you prefer.
+  - Extra 1: Farid [was extremely cross → nearly burst a blood vessel] when his friend lost the library book he had borrowed. / Farid’s friend had borrowed his new game console and left it out in the rain. He **nearly burst a blood vessel**. / Farid / nearly burst a blood vessel / at / the news.
+  - Extra 2: Su Lin [was really furious → nearly burst a blood vessel] when her teammate laughed at her mistake. / Su Lin’s friend told the whole class her secret and everyone laughed. She **nearly burst a blood vessel**. / Su Lin / nearly burst a blood vessel / at / recess.
 - **expressed outrage** · *verb phrase* · means “showed great anger about something unfair”
   - Swap: Mei [showed great anger → expressed outrage] when someone littered in the park.
   - Scene: A boy threw rubbish into the pond at the park. Mei **expressed outrage**.
   - Build: Mei / expressed outrage / when / she / saw the rubbish.
+  - Extra 1: Priya [showed great anger → expressed outrage] when a man shouted at the hawker uncle. / Priya saw bigger pupils push to the front of the canteen queue and ignore the little ones. She **expressed outrage**. / Priya / expressed outrage / at / the queue.
+  - Extra 2: Zara [showed great anger → expressed outrage] when the umpire gave the other team an unfair point. / Zara’s class lost their turn on the field because older pupils took it without asking. Zara **expressed outrage**. / Zara / expressed outrage / at / the umpire.
 - **on a warpath** · *adjective* · means “angry and ready to scold someone”
   - Swap: Mum [was very cross → was on the warpath] when she saw the messy room.
   - Scene: Mum saw crayon marks all over the new wall. She **was on the warpath**.
   - Build: Mum / was / on the warpath / after / the mess.
+  - Extra 1: Grandma [was very cross → was on the warpath] when someone ate the last kueh before dinner. / Grandma found muddy footprints from the front door all the way to the kitchen. She **was on the warpath**. / Grandma / was / on the warpath / after / dinner.
+  - Extra 2: Ms Tan [was very cross → was on the warpath] when she found sweet wrappers on the library floor. / Ms Tan came back to the classroom and found the whole class shouting and running around. She **was on the warpath**. / Ms Tan / was / on the warpath / in / the library.
 - **hissy fit** (chatty) · *noun phrase* · means “a loud outburst of temper”
   - Swap: “My little sister [had a big tantrum → threw a hissy fit] at the shop,” said Mei.
   - Scene: Mei’s little sister wanted a toy but did not get it. “She **threw a hissy fit**,” said Mei.
   - Build: “She / threw a hissy fit / today,” / said Mei.
+  - Extra 1: “My cousin [had a big tantrum → threw a hissy fit] when she lost the board game,” said Siti. / Siti’s cousin was losing badly at the board game and wanted to start again. Siti said, “She **threw a hissy fit**.” / “She / threw a hissy fit / yesterday,” / said Siti.
+  - Extra 2: “Rina [had a big tantrum → threw a hissy fit] because the playground was closed,” said Zara. / Rina wanted to play at the playground, but it was shut for repairs and her mother said no. Zara said, “She **threw a hissy fit**.” / “Rina / threw a hissy fit / again,” / said Zara.
 - **animosity** · *single word* · means “strong dislike between people”
   - Swap: Jia Hao [was angry and unfriendly → felt animosity] whenever Ken teased him.
   - Scene: Ken teased Jia Hao every day at recess. Jia Hao **felt animosity**.
   - Build: Jia Hao / felt animosity / at / school.
+  - Extra 1: Daniel [was angry and unfriendly → felt animosity] towards the boy who had cheated in the race. / Arjun and Ken had argued about a place in the team all term and never spoke. Arjun **felt animosity**. / Arjun / felt animosity / at / every practice.
+  - Extra 2: Raj [was angry and unfriendly → felt animosity] towards his old friend after a big quarrel. / Since the unfair football match, Raj would not speak to or smile at the other class. He **felt animosity**. / Raj / felt animosity / after / the match.
 - **tongue-lashing** · *noun phrase* · means “a long, angry scolding”
   - Swap: Farid [was scolded angrily → got a tongue-lashing] for breaking the window.
   - Scene: Farid broke a window with his ball. He **got a tongue-lashing**.
   - Build: Farid / got a tongue-lashing / from / his coach.
+  - Extra 1: Ethan [was scolded angrily → got a tongue-lashing] for running down the busy school corridor. / Ethan left the lab tap running and flooded the floor of the science room, just as the teacher walked in. He **got a tongue-lashing**. / Ethan / got a tongue-lashing / from / the teacher.
+  - Extra 2: Raj [was scolded angrily → got a tongue-lashing] by his mother for coming home very late. / Raj promised to be home by six but stayed at the playground until it was dark. He **got a tongue-lashing**. / Raj / got a tongue-lashing / from / his mum.
 - **exasperated** · *single word* · means “very annoyed and out of patience”
   - Swap: Priya [was very annoyed → was exasperated] when her brother kept asking the same question.
   - Scene: Priya’s brother asked the same question ten times. She **was exasperated**.
   - Build: Priya / was / exasperated / at / her brother.
+  - Extra 1: Su Lin [was very annoyed → was exasperated] when the lift broke down again that week. / Su Lin’s group-mates would not stop chatting, and she had asked them three times to start the project. She **was exasperated**. / Su Lin / was / exasperated / with / her group.
+  - Extra 2: Mei [was very annoyed → was exasperated] when the queue at the canteen barely moved. / Mei had cleaned the floor three times, but the puppy kept dragging mud back inside. She **was exasperated**. / Mei / was / exasperated / at / the puppy.
 - **blow your top** (chatty) · *verb phrase* · means “lose your temper suddenly”
   - Swap: “Dad [lost his temper → blew his top] when he saw the mess,” said Kai.
   - Scene: Kai spilt paint on the sofa. “Dad **blew his top**,” he said.
   - Build: “Dad / blew his top / today,” / said Kai.
+  - Extra 1: “Our neighbour [lost his temper → blew his top] when a ball hit his window,” said Raj. / A football bounced off the neighbour’s window while Raj played at the void deck. He said, “Our neighbour **blew his top**.” / “Our neighbour / blew his top / yesterday,” / said Raj.
+  - Extra 2: “Mr Tan [lost his temper → blew his top] when the class kept making noise,” said Jun Hao. / The class kept chatting after the bell, and Mr Tan’s face went very red. He said, “Mr Tan **blew his top**.” / “Mr Tan / blew his top / suddenly,” / said Jun Hao.
+- **Mild to strong (LD3-1):** exasperated → on a warpath → blinded by rage (why: Exasperated is annoyed and out of patience, on the warpath is angry and ready to scold, and blinded by rage is so furious you cannot think.)
+- **Mild to strong (LD3-2):** expressed outrage → tongue-lashing → burst a blood vessel (why: Expressing outrage is showing anger about something unfair, a tongue-lashing is a long angry scolding, and the third phrase is almost exploding with anger.)
+- **Better or too much? (SG3-1):** Jia Hao kept tapping Mei Ling’s desk while she tried to read. She ___. Right: **exasperated** (other: blinded by rage). Why: Constant tapping is annoying but small, so exasperated fits better than blinded by rage.
+- **Better or too much? (SG3-2):** Wei Jie’s teammate lied and let Wei Jie take the blame for a broken trophy in front of the whole school. He ___. Right: **blinded by rage** (other: exasperated). Why: Being blamed unfairly in front of everyone is a big hurt, so blinded by rage fits better than exasperated.
+- **Better or too much? (SG3-3):** The school gave the field to a visiting group, though the Primary 6 pupils had booked it, and Rina stood up in the hall. She ___. Right: **expressed outrage** (other: exasperated). Why: An unfair decision that affects everyone deserves strong, public anger, so expressed outrage fits better than exasperated.
+- **Better or too much? (SG3-4):** Siti’s mother saw muddy footprints on the clean floor and wanted to know whose they were. She ___. Right: **on a warpath** (other: blinded by rage). Why: Muddy footprints are a small problem, so on the warpath fits better than blinded by rage.
 - **Story order:** Ravi’s little brother broke his model plane. Then Ravi stomped around the room. Finally, Mum walked in and saw that Ravi was on the warpath. (why: The plane breaks, then he stomps, then Mum notices.)
 - **Less is more (LM3-1):** As usual, Daniel ~~was exasperated as he zipped~~ up his bag. When someone scribbled on his project, Daniel **was blinded by rage**. Like every afternoon, his friend ~~was on the warpath as he wiped~~ the whiteboard. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM3-2):** When the bully broke her ruler, Hui Min **expressed outrage**. As usual, the monitor ~~felt animosity as he handed~~ out the books. Like every Friday, the teacher ~~was exasperated while she watered~~ the plants. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -164,42 +243,69 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: “I [felt scared → had the heebie-jeebies] in the dark corridor,” said Mei.
   - Scene: Mei walked down the dark corridor alone. “I **had the heebie-jeebies**,” she said.
   - Build: “I / had / the heebie-jeebies / today,” / said Mei.
+  - Extra 1: “I [felt scared → had the heebie-jeebies] when the lift lights flickered at night,” said Priya. / A strange shadow moved across the wall of the empty void deck as Priya walked home alone. She said, “I **had the heebie-jeebies**.” / “I / had / the heebie-jeebies / tonight,” / said Priya.
+  - Extra 2: “I [felt scared → had the heebie-jeebies] when we told ghost stories at camp,” said Ethan. / Ethan lay in his sleeping bag at camp while everyone whispered about the old school’s ghost. He said, “I **had the heebie-jeebies**.” / “I / had / the heebie-jeebies / at camp,” / said Ethan.
 - **blood run cold** · *verb phrase* · means “feel sudden, icy terror”
   - Swap: Hui Min [was terrified → felt her blood run cold] when she heard footsteps behind her.
   - Scene: Hui Min heard footsteps behind her in the empty car park. She **felt her blood run cold**.
   - Build: Hui Min / felt / her blood run cold / at / the sound. CHECK: the phrase itself contains “blood”. Kept only inside the phrase. Drop it if you prefer.
+  - Extra 1: Zara [was terrified → felt her blood run cold] when a hand touched her shoulder from behind. / Zara woke at night and saw a tall shape standing in the dark doorway of her room. She **felt her blood run cold**. / Zara / felt / her blood run cold / at / the shape.
+  - Extra 2: Siti [was terrified → felt her blood run cold] when she saw a long snake in the grass. / Siti stepped into the dark storeroom for the PE mats and something cold brushed her ankle. She **felt her blood run cold**. / Siti / felt / her blood run cold / in / the storeroom.
 - **to get goose bumps** · *verb phrase* · means “skin prickles up because of fright”
   - Swap: Kai [felt a chill → got goose bumps] when the ghost story reached the scary part.
   - Scene: The storyteller whispered the scariest part of the ghost story. Kai **got goose bumps**.
   - Build: Kai / got goose bumps / during / the story. CHECK: the guide says “to get goose bumps”. I store “get/got goose bumps” as the accepted forms.
+  - Extra 1: Ravi [felt a chill → got goose bumps] when the wind howled outside his window. / Ravi walked through the old, empty school hall at dusk, and the floor creaked behind him. He **got goose bumps**. / Ravi / got goose bumps / in / the hall.
+  - Extra 2: Farid [felt a chill → got goose bumps] when the scary music started in the film. / At the science centre, Farid stepped into a dark room where eerie whispers came from the speakers. He **got goose bumps**. / Farid / got goose bumps / at / the exhibit.
 - **deer caught in the headlights** · *noun phrase* · means “frozen and unable to move from fear”
   - Swap: Priya [froze → stood like a deer caught in the headlights] when the big dog ran towards her.
   - Scene: A big dog ran towards Priya at the gate. She **stood like a deer caught in the headlights**.
   - Build: Priya / stood like a deer caught in the headlights / at / the gate. CHECK: long tile (“stood like a deer caught in the headlights”). May wrap on a small phone.
+  - Extra 1: Mei [froze → stood like a deer caught in the headlights] when a monkey jumped onto the bench beside her. / A big hissing cat leapt out in front of Mei in the dark corridor. She **stood like a deer caught in the headlights**. / Mei / stood like a deer caught in the headlights / in / the corridor.
+  - Extra 2: Zara [froze → stood like a deer caught in the headlights] when the teacher suddenly asked her to read aloud. / Zara stepped on stage and saw hundreds of faces, and every word of her speech vanished from her mind. She **stood like a deer caught in the headlights**. / Zara / stood like a deer caught in the headlights / on / stage.
 - **sense of foreboding** · *noun phrase* · means “a feeling that something bad will happen”
   - Swap: Ravi [felt uneasy → had a sense of foreboding] when dark clouds covered the sky.
   - Scene: Dark clouds covered the sky before the big match. Ravi **had a sense of foreboding**.
   - Build: Ravi / had / a sense of foreboding / at / the start.
+  - Extra 1: Jun Hao [felt uneasy → had a sense of foreboding] when the old bridge began to creak under his feet. / The sea at East Coast Park turned strangely quiet, and all the birds flew away at once. Jun Hao **had a sense of foreboding**. / Jun Hao / had / a sense of foreboding / at / the beach.
+  - Extra 2: Arjun [felt uneasy → had a sense of foreboding] when the principal asked to see him after assembly. / Arjun’s parents whispered behind a closed door for an hour, and nobody told him why. He **had a sense of foreboding**. / Arjun / had / a sense of foreboding / at / home.
 - **heart missed a beat** · *verb phrase* · means “suddenly feel a jolt of fear”
   - Swap: Mei [was shocked → felt as if her heart missed a beat] when the lights went out.
   - Scene: All the lights went out during the thunderstorm. Mei **felt as if her heart missed a beat**.
   - Build: Mei / felt as if her heart missed a beat / at / the thunder. CHECK: long tile (“felt as if her heart missed a beat”). May wrap on a small phone.
+  - Extra 1: Priya [was shocked → felt as if her heart missed a beat] when a loud bang came from the kitchen. / Priya was reading quietly in the library when a book crashed to the floor beside her. She **felt as if her heart missed a beat**. / Priya / felt as if her heart missed a beat / in / the library.
+  - Extra 2: Siti [was shocked → felt as if her heart missed a beat] when her brother jumped out from behind the door. / Siti was crossing the road when a bicycle suddenly sped past very close to her. She **felt as if her heart missed a beat**. / Siti / felt as if her heart missed a beat / on / the road.
 - **on pins and needles** · *adjective* · means “nervous while waiting for what happens”
   - Swap: Farid [was very nervous → was on pins and needles] while he waited for his result.
   - Scene: Farid waited outside the room for his exam result. He **was on pins and needles**.
   - Build: Farid / was / on pins and needles / at / the door.
+  - Extra 1: Ethan [was very nervous → was on pins and needles] while the teacher marked his spelling test. / Ethan stood in the school hall as the judges whispered together about the winner of the drawing contest. He **was on pins and needles**. / Ethan / was / on pins and needles / at / the hall.
+  - Extra 2: Daniel [was very nervous → was on pins and needles] while the lucky draw numbers were read out. / Daniel sat in the hall with his ticket in his hand, listening for the next number to be called. He **was on pins and needles**. / Daniel / was / on pins and needles / during / the draw.
 - **scared out of one’s wits** · *adjective* · means “extremely frightened”
   - Swap: Hui Min [was very frightened → was scared out of her wits] when a bat flew past her.
   - Scene: A bat flew right past Hui Min at dusk. She **was scared out of her wits**.
   - Build: Hui Min / was / scared out of her wits / at / dusk.
+  - Extra 1: Rina [was very frightened → was scared out of her wits] when a cockroach flew onto her arm. / Rina was alone in the flat when the front door rattled loudly in the night. She **was scared out of her wits**. / Rina / was / scared out of her wits / at / night.
+  - Extra 2: Nora [was very frightened → was scared out of her wits] when a huge lizard dropped from the ceiling. / Nora opened the dusty cupboard at her grandparents’ house and something suddenly leapt out at her. She **was scared out of her wits**. / Nora / was / scared out of her wits / at / the cupboard.
 - **shake like a leaf** · *verb phrase* · means “tremble badly from fear”
   - Swap: Kai [trembled → shook like a leaf] when the lift stopped between floors.
   - Scene: The lift in the HDB block stopped between floors. Kai **shook like a leaf**.
   - Build: Kai / shook like a leaf / when / he / heard the alarm.
+  - Extra 1: Arjun [trembled → shook like a leaf] when he had to walk across the dark field. / Arjun stood at the top of the high diving board for the first time and looked down at the water. He **shook like a leaf**. / Arjun / shook like a leaf / on / the board.
+  - Extra 2: Jia Hao [trembled → shook like a leaf] while he waited alone outside the principal’s office. / Jia Hao had to speak in front of the whole school for the very first time, and the hall went silent. He **shook like a leaf**. / Jia Hao / shook like a leaf / on / stage.
 - **hyperventilate** · *single word* · means “breathe too fast because of panic”
   - Swap: Aisyah [panicked → began to hyperventilate] when she lost her mum in the crowd.
   - Scene: Aisyah could not find her mum in the crowded mall. She **began to hyperventilate**.
   - Build: Aisyah / began / to hyperventilate / at / the mall.
+  - Extra 1: Priya [panicked → began to hyperventilate] when she realised she had left her bag on the bus. / Priya had five minutes before her speech, and she suddenly could not find her notes anywhere. She **began to hyperventilate**. / Priya / began / to hyperventilate / before / the speech.
+  - Extra 2: Siti [panicked → began to hyperventilate] when the door of the toilet stuck and would not open. / Siti was stuck at the very back of a packed, hot MRT carriage and could not reach the door. She **began to hyperventilate**. / Siti / began / to hyperventilate / on / the MRT.
+- **Mild to strong (LD4-1):** to get goose bumps → blood run cold → scared out of one’s wits (why: Goose bumps are a small shiver of fright, the second is sudden icy terror, and scared out of her wits is extreme fright.)
+- **Mild to strong (LD4-2):** on pins and needles → shake like a leaf → hyperventilate (why: On pins and needles is nervous waiting, shaking like a leaf is trembling badly, and hyperventilating is panic that affects your breathing.)
+- **Mild to strong (LD4-3):** sense of foreboding → heart missed a beat → deer caught in the headlights (why: A sense of foreboding is a worry about what may come, a heart missing a beat is a quick jolt of fear, and a deer in the headlights is frozen with fear.)
+- **Better or too much? (SG4-1):** A cool breeze blew through the empty school hall as Arjun walked in. He ___. Right: **to get goose bumps** (other: shake like a leaf). Why: A cool breeze gives a small prickle of fear, so getting goose bumps fits better than shaking like a leaf.
+- **Better or too much? (SG4-2):** During the school camp, a huge thunderclap shook the tent in the dark. Zara ___. Right: **scared out of one’s wits** (other: heart missed a beat). Why: A sudden crash in the dark is very frightening, so scared out of her wits fits better than a heart that missed a beat.
+- **Better or too much? (SG4-3):** Rina opened her bag and a toy spider her brother had hidden jumped out. She ___. Right: **heart missed a beat** (other: hyperventilate). Why: A harmless toy gives a short jolt, so her heart missing a beat fits better than hyperventilating.
+- **Better or too much? (SG4-4):** Ethan stepped onto the stage to speak to five hundred pupils for the first time. He ___. Right: **shake like a leaf** (other: to get goose bumps). Why: Facing five hundred pupils is a big fear, so shaking like a leaf fits better than just getting goose bumps.
 - **Story order:** Kai walked into the dark storeroom at school. Soon he heard a strange noise behind the shelf. Finally, Kai shook like a leaf and ran out. (why: He goes in, hears a noise, then runs out afraid.)
 - **Less is more (LM4-1):** As usual, Farid ~~was on pins and needles as he brushed~~ his teeth. Like every night, he ~~felt a sense of foreboding while he folded~~ his towel. When the lights went out in the empty hall, Farid **shook like a leaf**. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM4-2):** As usual, Su Lin ~~was scared out of her wits as she opened~~ her water bottle. When a hand touched her shoulder in the dark, Su Lin **felt her blood run cold**. Like every day, her cousin ~~got goose bumps while he set~~ the table. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -210,42 +316,68 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Ravi [was very surprised → was at a loss for words] when his whole class jumped out.
   - Scene: Ravi’s whole class jumped out and shouted happy birthday. He **was at a loss for words**.
   - Build: Ravi / was / at a loss for words / at / the party.
+  - Extra 1: Wei Jie [was too surprised to speak → was at a loss for words] when his cousin appeared at the market. / Wei Jie walked into the library and saw his teacher dressed as a giant bear. He **was at a loss for words**. / Wei Jie / was / at a loss for words / in / the library.
+  - Extra 2: Jun Hao [could not say a word → was at a loss for words] when the bus clapped for him. / Jun Hao arrived at the MRT station and found his whole football team waiting with a giant card. He **was at a loss for words**. / Jun Hao / was / at a loss for words / at / the station.
 - **dumbstruck** · *single word* · means “silent with shock”
   - Swap: Mei [was shocked → was dumbstruck] when her teacher called her name as the winner.
   - Scene: The principal called Mei’s name as the winner of the contest. She **was dumbstruck**.
   - Build: Mei / was / dumbstruck / at / the news.
+  - Extra 1: Rina [was shocked into silence → was dumbstruck] when the lift doors opened and her cousins cheered. / Rina’s grandfather, who always sat quietly, suddenly stood up and played a drum solo at the Chinese New Year dinner. She **was dumbstruck**. / Rina / was / dumbstruck / by / the solo.
+  - Extra 2: Zara [was shocked → was dumbstruck] when her brother handed her the lost keychain after a year. / At the science centre, Zara watched a robot call out her name and wave at her from the stage. She **was dumbstruck**. / Zara / was / dumbstruck / at / the science centre.
 - **taken aback** · *adjective* · means “surprised and a little shocked”
   - Swap: Kai [was surprised → was taken aback] when the shy boy sang loudly.
   - Scene: The quietest boy in class sang loudly on stage. Kai **was taken aback**.
   - Build: Kai / was / taken aback / by / the song.
+  - Extra 1: Ethan [was a little shocked → was taken aback] when his friend refused a free ice cream at recess. / Ethan’s calm grandmother said she wanted to ride the tallest roller coaster at the funfair. He **was taken aback**. / Ethan / was / taken aback / by / her answer.
+  - Extra 2: Raj [was surprised → was taken aback] when his neighbour offered him a lift to tuition. / At the PE lesson, the strictest coach in school suddenly gave Raj a high five and a big smile. He **was taken aback**. / Raj / was / taken aback / at / the offer.
 - **dropped a bombshell** · *verb phrase* · means “gave shocking news without warning”
   - Swap: Mum [gave us shocking news → dropped a bombshell] at dinner.
   - Scene: At dinner, Mum said we were moving house next week. She **dropped a bombshell**.
   - Build: Mum / dropped a bombshell / at / dinner. CHECK: “bombshell” contains “bomb”. It is a news idiom, but a word-list reader may flag it.
+  - Extra 1: Grandma [gave everyone shocking news → dropped a bombshell] during the Hari Raya lunch. / Grandma sat the family down at the table and said she was moving to Johor next month. She **dropped a bombshell**. / Grandma / dropped a bombshell / during / lunch.
+  - Extra 2: Nora [gave her friends shocking news → dropped a bombshell] on the bus ride home. / At the CCA meeting, Nora told her team that she was leaving to join another club. She **dropped a bombshell**. / Nora / dropped a bombshell / at / the meeting.
 - **caught off guard** · *adjective* · means “surprised when not ready”
   - Swap: Farid [was surprised → was caught off guard] when the teacher gave a quiz.
   - Scene: The teacher gave a surprise quiz in the first lesson. Farid **was caught off guard**.
   - Build: Farid / was / caught off guard / by / the quiz.
+  - Extra 1: Arjun [was surprised → was caught off guard] when a friend tapped his shoulder from behind in the library. / While Arjun queued for noodles at the canteen, a ball suddenly flew past his face. He **was caught off guard**. / Arjun / was / caught off guard / by / the ball.
+  - Extra 2: Jia Hao [was surprised → was caught off guard] when his mother asked him to sing at the dinner. / Jia Hao was daydreaming when his teacher suddenly asked him to read aloud. He **was caught off guard**. / Jia Hao / was / caught off guard / during / the lesson.
 - **flabbergasted** · *single word* · means “shocked and amazed”
   - Swap: Hui Min [was amazed → was flabbergasted] when she saw the huge cake.
   - Scene: Hui Min opened the door and saw a giant cake shaped like a car. She **was flabbergasted**.
   - Build: Hui Min / was / flabbergasted / by / the cake.
+  - Extra 1: Siti [was shocked and amazed → was flabbergasted] when the robot carried her bag. / Siti saw her father, who never danced, jump on stage and dance with the lion dance troupe. She **was flabbergasted**. / Siti / was / flabbergasted / at / the sight.
+  - Extra 2: Mei Ling [was amazed → was flabbergasted] when her dad bought her a puppy. / Mei Ling came home from school and found a fluffy puppy waiting in a box with her name on it. She **was flabbergasted**. / Mei Ling / was / flabbergasted / by / the gift.
 - **stupefied** · *single word* · means “too amazed to think clearly”
   - Swap: Jia Hao [was shocked → was stupefied] when the magician made a coin vanish.
   - Scene: The magician made a coin vanish from Jia Hao’s hand. He **was stupefied**.
   - Build: Jia Hao / was / stupefied / by / the trick.
+  - Extra 1: Raj [was too amazed to think → was stupefied] when the water changed colour three times. / At the science centre, the water in the tube turned blue, then red, then clear, right in front of Raj. He **was stupefied**. / Raj / was / stupefied / by / the show.
+  - Extra 2: Daniel [was amazed → was stupefied] when his grandfather solved the hard puzzle in one minute. / Daniel saw a street performer at East Coast Park jump through three hoops in the air. He **was stupefied**. / Daniel / was / stupefied / by / the stunt.
 - **jaw-dropping** · *adjective* · means “so amazing it leaves you staring”
   - Swap: Aisyah [saw an amazing trick → saw a jaw-dropping trick] at the circus.
   - Scene: A performer flew over the crowd at the circus. Aisyah **saw a jaw-dropping trick**.
   - Build: Aisyah / saw a jaw-dropping trick / at / the circus.
+  - Extra 1: Nora [saw an amazing trick → saw a jaw-dropping trick] at the Chinese New Year show. / A street magician at East Coast Park pulled a long scarf out of a tiny cup. Nora **saw a jaw-dropping trick**. / Nora / saw a jaw-dropping trick / at / the park.
+  - Extra 2: Zara [saw an amazing trick → saw a jaw-dropping trick] when her uncle made a card disappear. / At the Deepavali gathering, Zara’s cousin balanced on one hand and spun a plate on his foot. She **saw a jaw-dropping trick**. / Zara / saw a jaw-dropping trick / at / the party.
 - **confound** · *single word* · means “puzzle and surprise greatly”
   - Swap: Ben [was puzzled → was confounded] when the puzzle box opened by itself.
   - Scene: The puzzle box opened by itself in front of Ben. He **was confounded**.
   - Build: Ben / was / confounded / by / the box.
+  - Extra 1: Wei Jie [was puzzled → was confounded] when the lights in the hall switched on by themselves. / Wei Jie put his pencil case in his bag, yet it appeared on his desk with a note he had not written. He **was confounded**. / Wei Jie / was / confounded / by / the note.
+  - Extra 2: Ethan [was puzzled → was confounded] when the maths answer was different every time he checked. / Ethan added the same numbers three times and got three different answers. He **was confounded**. / Ethan / was / confounded / by / the sum.
 - **out of the blue** · *verb phrase* · means “suddenly and without any warning”
   - Swap: Aunt Lan [called suddenly → called out of the blue] while we ate dinner.
   - Scene: We had not heard from Aunt Lan for years. One evening, she **called out of the blue**.
   - Build: Aunt Lan / called out of the blue / after / school. CHECK: “out of the blue” is a time phrase, not a verb. I marked it as a verb phrase because the tile is “called out of the blue”.
+  - Extra 1: Siti’s cousin [called suddenly → called out of the blue] while the family was having lunch. / Nobody expected any visitors or calls on that quiet Sunday afternoon. Then Siti’s cousin **called out of the blue**. / Siti’s cousin / called out of the blue / on / a Sunday.
+  - Extra 2: Madam Chua [called suddenly → called out of the blue] on the first day of the school holidays. / Madam Chua had moved to Ipoh years ago and had never rung our family. One morning, she **called out of the blue**. / Madam Chua / called out of the blue / before / breakfast.
+- **Mild to strong (LD5-1):** caught off guard → taken aback → flabbergasted (why: Caught off guard is surprised when not ready, taken aback is a little shocked, and flabbergasted is shocked and amazed.)
+- **Mild to strong (LD5-2):** confound → dumbstruck → stupefied (why: Confounded is puzzled and surprised, dumbstruck is silent with shock, and stupefied is too amazed to think clearly.)
+- **Better or too much? (SG5-1):** The librarian asked Kai a question about his book that he had not expected. He ___. Right: **caught off guard** (other: stupefied). Why: A small, unexpected question only catches you unprepared, so caught off guard fits better than stupefied.
+- **Better or too much? (SG5-2):** Mei Ling heard her name called as the winner of the grand prize, a trip around the world. She ___. Right: **flabbergasted** (other: taken aback). Why: A grand prize is a huge shock, so flabbergasted fits better than the milder taken aback.
+- **Better or too much? (SG5-3):** Raj’s usually quiet friend suddenly shouted a loud hello at him. He ___. Right: **taken aback** (other: stupefied). Why: A loud hello is a small shock, so taken aback fits better than stupefied.
+- **Better or too much? (SG5-4):** Priya’s favourite swimmer walked into the school hall and stood right in front of her. She ___. Right: **dumbstruck** (other: taken aback). Why: Meeting her hero face to face is a huge shock, so dumbstruck fits better than taken aback.
 - **Story order:** Farid walked into the classroom after recess. Soon the lights went off and the class sang loudly. Finally, Farid was caught off guard when he saw a cake. (why: He walks in, the lights go off, then he sees the cake.)
 - **Less is more (LM5-1):** When the teacher announced a surprise test, Ravi **was taken aback**. As usual, his deskmate ~~was flabbergasted as he packed~~ his pencil case. Like every break, the girl beside him ~~was dumbstruck while she ate~~ her biscuit. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM5-2):** As usual, Nora ~~was caught off guard as she hung~~ up her jacket. Like every morning, her uncle ~~was stupefied while he tied~~ his shoes. When her cousin called her out of the blue, Nora **was at a loss for words**. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -256,42 +388,68 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Kai [was full of energy → was bouncing off the walls] before the school camp began.
   - Scene: Tomorrow was the first day of the school camp. Kai **was bouncing off the walls**.
   - Build: Kai / was / bouncing off the walls / at / home.
+  - Extra 1: Jun Hao [was full of energy → was bouncing off the walls] on the bus to the science centre. / Daniel ate cake and sweets at his cousin’s party, and now it was nearly bedtime. He **was bouncing off the walls**. / Daniel / was / bouncing off the walls / after / the party.
+  - Extra 2: Su Lin [was too lively to settle → was bouncing off the walls] in the lift after the swimming lesson. / Rain kept Wei Jie indoors all day on a wet Sunday, and he had nowhere to run. He **was bouncing off the walls**. / Wei Jie / was / bouncing off the walls / during / the rain.
 - **adrenaline pumping** · *noun phrase* · means “a rush of energy and thrill”
   - Swap: Ravi [raced off eagerly → raced off with adrenaline pumping] when the whistle blew.
   - Scene: The whistle blew for the final relay. Ravi **raced off with adrenaline pumping**.
   - Build: Ravi / raced off with adrenaline pumping / at / the whistle. CHECK: “raced off with adrenaline pumping” is the most natural way I found to use “adrenaline pumping”. Read it aloud.
+  - Extra 1: Wei Jie [raced off eagerly → raced off with adrenaline pumping] down the slide when the lifeguard waved. / At the swimming carnival, Zara stood on the diving block as the starter raised his arm. She **raced off with adrenaline pumping**. / Zara / raced off with adrenaline pumping / from / the block.
+  - Extra 2: Arjun [raced off eagerly → raced off with adrenaline pumping] across the field when the football match began. / Arjun heard the crowd roar as the cross-country run began at East Coast Park. He **raced off with adrenaline pumping**. / Arjun / raced off with adrenaline pumping / at / the start.
 - **buzz** (chatty) · *single word* · means “a lively, excited feeling in the air”
   - Swap: “I [felt very excited → felt a buzz] at the funfair,” said Mei.
   - Scene: Mei stood in the line for the big roller coaster. “I **felt a buzz**,” she said.
   - Build: “I / felt a buzz / today,” / said Mei.
+  - Extra 1: “I [felt very excited → felt a buzz] in the crowd at the parade,” said Raj. / Raj waited with the crowd as the National Day parade was about to start. He grinned and said, “I **felt a buzz**.” / “I / felt a buzz / tonight,” / said Raj.
+  - Extra 2: “I [felt very excited → felt a buzz] at the Hari Raya bazaar this evening,” said Siti. / Siti walked past the bright lights and busy stalls of the Hari Raya bazaar. She smiled and said, “I **felt a buzz**.” / “I / felt a buzz / here,” / said Siti.
 - **ripple of excitement** · *noun phrase* · means “a small wave of eager feeling”
   - Swap: Priya [felt excited → felt a ripple of excitement] when the curtain began to rise.
   - Scene: The curtain slowly began to rise at the school concert. Priya **felt a ripple of excitement**.
   - Build: Priya / felt / a ripple of excitement / at / the concert.
+  - Extra 1: Rina [felt excited → felt a ripple of excitement] when the teacher opened the box of new library books. / The teacher walked in holding a large box and said she had news about the class trip. Rina **felt a ripple of excitement**. / Rina / felt / a ripple of excitement / before / the news.
+  - Extra 2: Su Lin [felt excited → felt a ripple of excitement] as the MRT train pulled into the airport station. / Su Lin looked out of the MRT window as the train slid into Changi Airport station for her first flight. She **felt a ripple of excitement**. / Su Lin / felt / a ripple of excitement / on / the train.
 - **cause a stir** · *verb phrase* · means “make people talk and get excited”
   - Swap: Farid [made everyone talk → caused a stir] when he arrived on a skateboard.
   - Scene: Farid rode a skateboard into the school hall. He **caused a stir**.
   - Build: Farid / caused a stir / when / he / rode in.
+  - Extra 1: Daniel [made everyone talk → caused a stir] when he brought a tortoise to school. / Daniel took a baby tortoise out of a box during show-and-tell. He **caused a stir**. / Daniel / caused a stir / when / he / opened the box.
+  - Extra 2: Raj [made everyone talk → caused a stir] when he arrived at the Deepavali party in a gold costume. / A famous footballer walked into the school canteen during recess. He **caused a stir**. / Raj / caused a stir / at / the Deepavali party.
 - **pumped** (chatty) · *adjective* · means “very excited and ready to go”
   - Swap: “I [was very excited → was pumped] for the sports day,” said Ben.
   - Scene: It was the morning of the big sports day. “I **was pumped**,” said Ben.
   - Build: “I / was / pumped / today,” / said Ben.
+  - Extra 1: “I [was very excited → was pumped] before the swimming gala,” said Jun Hao. / Jun Hao stood behind the starting blocks at the swimming gala. He took a deep breath and said, “I **was pumped**.” / “I / was / pumped / all day,” / said Jun Hao.
+  - Extra 2: “I [was very excited → was pumped] when the bell rang for the school holidays,” said Zara. / Zara packed her bag on the last day of term, and the school holidays were about to start. Zara beamed and said, “I **was pumped**.” / “I / was / pumped / all week,” / said Zara.
 - **burst with excitement** · *verb phrase* · means “unable to hide how thrilled you are”
   - Swap: Aisyah [was very excited → was bursting with excitement] on the morning of the trip.
   - Scene: Aisyah woke up early on the morning of the zoo trip. She **was bursting with excitement**.
   - Build: Aisyah / was / bursting with excitement / at / breakfast.
+  - Extra 1: Nora [was very excited → was bursting with excitement] at breakfast before the school concert. / Nora could hardly sit still at the table before her first piano concert. She **was bursting with excitement**. / Nora / was / bursting with excitement / before / the concert.
+  - Extra 2: Farid [was very excited → was bursting with excitement] at the gate of the science centre. / Farid waited at the gate of the science centre for the doors of the new space show to open. He **was bursting with excitement**. / Farid / was / bursting with excitement / at / the gate.
 - **eager beaver** (chatty) · *noun phrase* · means “someone who is keen to work hard”
   - Swap: “Mei [was very keen → was an eager beaver] in class today,” said Ben.
   - Scene: Mei put up her hand for every question. “Mei **was an eager beaver**,” said Ben.
   - Build: “Mei / was / an eager beaver / today,” / said Ben.
+  - Extra 1: “Nora [was very keen → was an eager beaver] in the garden club today,” said Raj. / Nora planted every seed and watered every pot in the school garden. Raj smiled and said, “Nora **was an eager beaver**.” / “Nora / was / an eager beaver / all afternoon,” / said Raj.
+  - Extra 2: “Arjun [was very keen → was an eager beaver] at the clean-up on Saturday,” said Su Lin. / Arjun was the first to arrive and asked for extra jobs at the school clean-up day. Su Lin laughed and said, “Arjun **was an eager beaver**.” / “Arjun / was / an eager beaver / again,” / said Su Lin.
 - **fervour** · *single word* · means “strong, burning enthusiasm”
   - Swap: Hui Min [sang with great energy → sang with fervour] at the school concert.
   - Scene: Hui Min loved the song and wanted to do her best. She **sang with fervour**.
   - Build: Hui Min / sang with fervour / at / the concert.
+  - Extra 1: Rina [sang with great energy → sang with fervour] at the National Day rehearsal on the field. / Rina’s class stood on the field to practise the National Day song, and she loved every word. She **sang with fervour**. / Rina / sang with fervour / during / the rehearsal.
+  - Extra 2: Aisyah [sang with great energy → sang with fervour] at her grandparents’ house during Hari Raya. / At her grandparents’ house, the family gathered round to sing a favourite Hari Raya song. Aisyah **sang with fervour**. / Aisyah / sang with fervour / at / her grandparents’ house.
 - **zeal** · *single word* · means “great energy and keen interest”
   - Swap: Jia Hao [worked very hard → worked with zeal] on the class project.
   - Scene: Jia Hao loved the class project about the zoo. He **worked with zeal**.
   - Build: Jia Hao / worked with zeal / on / the project.
+  - Extra 1: Wei Jie [worked very hard → worked with zeal] on the cardboard model for the science fair. / Wei Jie wanted to win a prize at the science fair with his cardboard bridge. He **worked with zeal**. / Wei Jie / worked with zeal / for / the fair.
+  - Extra 2: Farid [worked very hard → worked with zeal] at the market stall to help his grandfather on Saturday. / Farid’s grandfather needed help to pack fruit at the market stall, and Farid wanted to be useful. He **worked with zeal**. / Farid / worked with zeal / at / the stall.
+- **Mild to strong (LD6-1):** ripple of excitement → adrenaline pumping → burst with excitement (why: A ripple of excitement is small, adrenaline pumping is a rush of thrill, and bursting with excitement cannot be hidden at all.)
+- **Mild to strong (LD6-2):** zeal → fervour → bounce off the walls (why: Zeal is keen energy and interest, fervour is burning enthusiasm, and bouncing off the walls is too full of energy to settle.)
+- **Better or too much? (SG6-1):** Mrs Lim said there might be a class trip next term, but nothing was sure yet. Hui Min ___. Right: **ripple of excitement** (other: burst with excitement). Why: A maybe is only a small spark of eagerness, so a ripple of excitement fits better than bursting with excitement.
+- **Better or too much? (SG6-2):** It was the night before Rina’s first trip overseas, and her bags had been packed for a week. She ___. Right: **burst with excitement** (other: ripple of excitement). Why: A first trip overseas is thrilling, so bursting with excitement fits better than a ripple of excitement.
+- **Better or too much? (SG6-3):** The school bell for the holidays was about to ring, and Ethan’s family was leaving for the beach straight after. He ___. Right: **bounce off the walls** (other: ripple of excitement). Why: Holidays beginning right away fill a child with energy, so bouncing off the walls fits better than a small ripple.
+- **Better or too much? (SG6-4):** The starting whistle blew for the final race on Sports Day. Raj ___. Right: **adrenaline pumping** (other: ripple of excitement). Why: A final race makes the body surge, so adrenaline pumping fits better than a small ripple of excitement.
 - **Story order:** Ben packed his bag for the school camp. Then he waited by the gate for the bus. In the end, Ben was bouncing off the walls when the bus arrived. (why: He packs, then waits, then the bus comes.)
 - **Less is more (LM6-1):** As usual, Jun Hao ~~was bouncing off the walls as he stacked~~ the chairs. When the coach named him captain, Jun Hao **felt a ripple of excitement**. Like every Tuesday, his sister ~~was bursting with excitement while she folded~~ the laundry. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM6-2):** On the morning of the race, Ann **raced off with adrenaline pumping**. As usual, her neighbour ~~worked with zeal as he trimmed~~ the hedge. Like every Sunday, the baker ~~sang with fervour while he kneaded~~ the dough. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -302,42 +460,68 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Ravi [had a very hard training session → had a gruelling training session] on Saturday.
   - Scene: Ravi ran laps for two hours in the heat. He **had a gruelling training session**.
   - Build: Ravi / had / a gruelling training session / at / school.
+  - Extra 1: Daniel [had a very hard training session → had a gruelling training session] at the pool before the competition. / Daniel’s swimming coach made the team do drill after drill without any rest. He **had a gruelling training session**. / Daniel / had / a gruelling training session / before / the gala.
+  - Extra 2: Jun Hao [had a very hard training session → had a gruelling training session] with the basketball CCA after school. / The basketball coach made the team run, jump and shoot non-stop on a hot afternoon. He **had a gruelling training session**. / Jun Hao / had / a gruelling training session / with / the team.
 - **torment** · *single word* · means “great suffering of body or mind”
   - Swap: Mei [was in great pain → was in torment] with a toothache all night.
   - Scene: Mei’s tooth ached badly and she could not sleep. She **was in torment**.
   - Build: Mei / was / in torment / for / hours. CHECK: “torment” is a heavy word. The scene is a toothache.
+  - Extra 1: Nora [was in great pain → was in torment] with an earache on the long bus ride home. / Nora’s ear hurt more and more on the long bus ride home, and she could only hold her head. She **was in torment**. / Nora / was / in torment / on / the bus.
+  - Extra 2: Rina [was in great pain → was in torment] from a bad stomach ache the whole night. / A bad stomach ache kept Rina awake at her grandparents’ house, and nothing helped until morning. She **was in torment**. / Rina / was / in torment / during / the night.
 - **lacerations** · *single word* · means “deep cuts in the skin”
   - Swap: Kai [had cuts on his arms → had lacerations on his arms] after he fell into the rose bush.
   - Scene: Kai fell into a prickly rose bush at the park. He **had lacerations on his arms**.
   - Build: Kai / had lacerations on his arms / after / the fall. CHECK: “lacerations” means deep cuts. The scene is a rose bush, but you may find it too graphic.
+  - Extra 1: Jun Hao [had cuts on his arms → had lacerations on his arms] after he squeezed through the thorny bushes to find his ball. / Jun Hao climbed through a thorny hedge at the playground to fetch his ball. He **had lacerations on his arms**. / Jun Hao / had lacerations on his arms / after / the climb.
+  - Extra 2: Ethan [had cuts on his arms → had lacerations on his arms] after the scared kitten scratched him many times. / Ethan’s scared kitten clawed at him many times when he picked it up in the HDB flat. He **had lacerations on his arms**. / Ethan / had lacerations on his arms / from / the kitten.
 - **tender** · *adjective* · means “sore when touched”
   - Swap: Aisyah [had a sore knee → had a tender knee] after she fell off her bicycle.
   - Scene: Aisyah fell off her bicycle and landed on one knee. She **had a tender knee**.
   - Build: Aisyah / had / a tender knee / after / the fall.
+  - Extra 1: Rina [had a sore knee → had a tender knee] the morning after the netball match. / Rina knelt on the hard netball court yesterday, and today she pressed her knee gently. She **had a tender knee**. / Rina / had / a tender knee / after / the match.
+  - Extra 2: Su Lin [had a sore knee → had a tender knee] after kneeling on the hard floor for ages. / Su Lin helped her mother wash the hard kitchen floor on her hands and knees all morning. She **had a tender knee**. / Su Lin / had / a tender knee / after / the scrubbing.
 - **writhed** · *single word* · means “twisted and turned because of pain”
   - Swap: Farid [rolled about → writhed in pain] when his leg cramped badly.
   - Scene: Farid’s leg cramped badly during the swimming lesson. He **writhed in pain**.
   - Build: Farid / writhed in pain / during / the lesson.
+  - Extra 1: Wei Jie [rolled about → writhed in pain] on the grass when a sharp stitch hit him during the run. / A sharp stitch hit Wei Jie’s side as he ran the last round of the field. He **writhed in pain**. / Wei Jie / writhed in pain / on / the grass.
+  - Extra 2: Jia Hao [rolled about → writhed in pain] on the sofa because his stomach hurt so much. / Jia Hao ate too many spicy chicken wings at the hawker centre, and his stomach hurt badly that night. He **writhed in pain**. / Jia Hao / writhed in pain / on / the sofa.
 - **agonising** · *adjective* · means “causing very sharp, terrible pain”
   - Swap: Priya [had a bad toothache → had an agonising toothache] the night before her exam.
   - Scene: Priya’s tooth hurt terribly the night before her exam. She **had an agonising toothache**.
   - Build: Priya / had / an agonising toothache / at / night.
+  - Extra 1: Zara [had a bad toothache → had an agonising toothache] on the day of the family trip to the zoo. / At the zoo, Zara’s back tooth started to hurt so much that she could not finish her lunch. She **had an agonising toothache**. / Zara / had / an agonising toothache / at / the zoo.
+  - Extra 2: Raj [had a bad toothache → had an agonising toothache] at his grandparents’ house during Deepavali. / During Deepavali, everyone offered Raj sweets, but a tooth hurt too much to chew. He **had an agonising toothache**. / Raj / had / an agonising toothache / during / the festival.
 - **excruciating** · *adjective* · means “unbearably painful”
   - Swap: Ravi [had a very bad headache → had an excruciating headache] after the loud fireworks.
   - Scene: Ravi’s head hurt terribly after the loud fireworks. He **had an excruciating headache**.
   - Build: Ravi / had / an excruciating headache / after / the show.
+  - Extra 1: Mei [had a very bad headache → had an excruciating headache] after waiting in the hot sun all morning. / Mei stood in the hot sun on the field for the whole morning with no hat. By lunch she **had an excruciating headache**. / Mei / had / an excruciating headache / after / the parade.
+  - Extra 2: Daniel [had a very bad headache → had an excruciating headache] during the noisy school disco in the hall. / The music at the school disco was so loud that the walls shook, and Daniel held his head. He **had an excruciating headache**. / Daniel / had / an excruciating headache / during / the disco.
 - **throbbing** · *adjective* · means “beating with sharp, repeated pain”
   - Swap: Hui Min [had a sore toe → had a throbbing toe] after she kicked the table leg.
   - Scene: Hui Min kicked the table leg by accident. She **had a throbbing toe**.
   - Build: Hui Min / had / a throbbing toe / after / the kick.
+  - Extra 1: Siti [had a sore toe → had a throbbing toe] after a heavy bag of rice fell on it. / A heavy bag of rice rolled off the trolley and landed on Siti’s foot at the market. She **had a throbbing toe**. / Siti / had / a throbbing toe / after / the market.
+  - Extra 2: Priya [had a sore toe → had a throbbing toe] after dancing in tight shoes at the school concert. / Priya danced for an hour in tight new shoes, then took one off and rubbed her smallest toe. She **had a throbbing toe**. / Priya / had / a throbbing toe / after / the show.
 - **pain in the neck** (chatty) · *noun phrase* · means “an annoying person or thing”
   - Swap: “My little brother [was very annoying → was a pain in the neck] today,” said Mei.
   - Scene: Mei’s brother hid her pencil case three times. “He **was a pain in the neck**,” she said.
   - Build: “He / was / a pain in the neck / today,” / said Mei. CHECK: the guide has a typo (“pain the neck”). Fixed to “pain in the neck”. Listed under Pain in the guide but it means “annoying”.
+  - Extra 1: “The old printer [was very annoying → was a pain in the neck] this morning,” said Jun Hao. / The school printer jammed again just as Jun Hao needed to hand in his project. Jun Hao sighed and said, “It **was a pain in the neck**.” / “It / was / a pain in the neck / again,” / said Jun Hao.
+  - Extra 2: “My cousin [was very annoying → was a pain in the neck] on the MRT,” said Siti. / Siti’s cousin kept poking her and asking the same question all through the MRT ride. Siti sighed and said, “He **was a pain in the neck**.” / “He / was / a pain in the neck / all day,” / said Siti.
 - **torturous** · *adjective* · means “very unpleasant and seeming endless”
   - Swap: Aisyah [had a very long wait → had a torturous wait] for her test results.
   - Scene: Aisyah waited for hours for her test results. She **had a torturous wait**.
   - Build: Aisyah / had / a torturous wait / at / home. CHECK: “torturous” is a heavy word. The scene is a long wait for results.
+  - Extra 1: Zara [had a very long wait → had a torturous wait] at the airport because the flight was delayed. / Zara’s flight to Penang was delayed again, and she watched the clock for hours. She **had a torturous wait**. / Zara / had / a torturous wait / at / the airport.
+  - Extra 2: Raj [had a very long wait → had a torturous wait] in the hot queue for the new ride. / Raj stood in the hot queue for the new ride while the line barely moved. He **had a torturous wait**. / Raj / had / a torturous wait / in / the queue.
+- **Mild to strong (LD7-1):** tender → throbbing → agonising (why: A tender knee is only sore when touched, a throbbing toe beats with repeated pain, and an agonising toothache is very sharp, terrible pain.)
+- **Mild to strong (LD7-2):** gruelling → torturous → torment (why: A gruelling session is hard and tiring, a torturous wait is very unpleasant and seems endless, and torment is great suffering of body or mind.)
+- **Better or too much? (SG7-1):** Mei scraped her knee lightly in the playground, and it only hurt when someone touched it. She ___. Right: **tender** (other: torment). Why: A knee that is only sore to touch is a small pain, so a tender knee fits better than being in torment.
+- **Better or too much? (SG7-2):** Zara fell badly from the monkey bars, and her knee hurt so much that she could not stand for an hour. She ___. Right: **torment** (other: tender). Why: Pain so great that she cannot stand is a big hurt, so in torment fits better than a tender knee.
+- **Better or too much? (SG7-3):** Wei Jie’s coach made the team run up and down the stairs for an hour in the heat. Wei Jie ___. Right: **gruelling** (other: writhed). Why: Hard running is tiring, not truly painful, so a gruelling training session fits better than writhed in pain.
+- **Better or too much? (SG7-4):** Jun Hao’s head had been pounding all morning, and he could not bear the bright light in class. He ___. Right: **excruciating** (other: writhed). Why: A headache that is unbearable fits excruciating, while writhing is more for pain that twists the whole body.
 - **Story order:** Aisyah fell off her bicycle at the park. Soon her knee hurt every time she walked. Finally, the nurse said Aisyah had a tender knee. (why: She falls, then her knee hurts, then the nurse checks it.)
 - **Less is more (LM7-1):** As usual, Ben ~~had a throbbing toe as he poured~~ his juice. Like every day, his teacher ~~was in torment while she marked~~ the books. When the heavy box fell on his foot, Ben **writhed in pain**. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM7-2):** As usual, Kai ~~had an agonising toothache as he sipped~~ his milk. When he fell off the swing, Kai **had a tender knee** for days. Like every break, his friend ~~had an excruciating headache while he read~~ a comic. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -348,42 +532,68 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Ravi [was very tired → was dead tired] after the long hike.
   - Scene: Ravi hiked up the hill for three hours. He **was dead tired**.
   - Build: Ravi / was / dead tired / after / the hike. CHECK: “dead” is in the phrase. No sentence is about death.
+  - Extra 1: Jun Hao [was very tired → was dead tired] after helping at the school carnival all day. / Jun Hao set up stalls and carried boxes at the school carnival from morning till night. He **was dead tired**. / Jun Hao / was / dead tired / after / the carnival.
+  - Extra 2: Daniel [was very tired → was dead tired] after the long drive back from Johor. / Daniel’s family sat in traffic for six hours on the way home from Johor. He **was dead tired**. / Daniel / was / dead tired / when / he / arrived.
 - **sleep like a log** · *verb phrase* · means “rest deeply and not wake up”
   - Swap: Mei [slept very deeply → slept like a log] after the school camp.
   - Scene: Mei came home from a tiring school camp. She **slept like a log**.
   - Build: Mei / slept like a log / after / the camp.
+  - Extra 1: Priya [slept very deeply → slept like a log] after the long day at East Coast Park. / Priya cycled and played at East Coast Park until the sun set, then went straight to bed. She **slept like a log**. / Priya / slept like a log / after / the cycling.
+  - Extra 2: Hui Min [slept very deeply → slept like a log] on the long bus ride home from Malacca. / Hui Min leaned her head on the window of the coach during the long trip back from Malacca. She **slept like a log**. / Hui Min / slept like a log / on / the bus.
 - **worn out** · *adjective* · means “having no energy left”
   - Swap: Kai [was very tired → was worn out] after the long relay.
   - Scene: Kai ran the last leg of the relay. He **was worn out**.
   - Build: Kai / was / worn out / after / the race.
+  - Extra 1: Raj [was very tired → was worn out] after carrying heavy shopping bags around the market. / Raj followed his grandmother from stall to stall at the market, carrying every heavy bag. He **was worn out**. / Raj / was / worn out / after / the shopping.
+  - Extra 2: Ethan [was very tired → was worn out] after two swimming lessons in one day. / Ethan had swimming lessons in the morning and a long PE lesson in the afternoon. He **was worn out**. / Ethan / was / worn out / by / evening.
 - **burn out** · *verb phrase* · means “become exhausted from too much effort”
   - Swap: Priya [was exhausted → was burnt out] after weeks of tests.
   - Scene: Priya studied for tests every night for weeks. She **was burnt out**.
   - Build: Priya / was / burnt out / after / the tests.
+  - Extra 1: Mei Ling [was exhausted → was burnt out] after months of tuition, piano and swimming every week. / Mei Ling went to tuition, piano and swimming lessons every day for months, with no free time. She **was burnt out**. / Mei Ling / was / burnt out / from / too much work.
+  - Extra 2: Aisyah [was exhausted → was burnt out] after running the school fundraiser for weeks. / Aisyah planned the school fundraiser, made posters and counted money every single evening for a month. She **was burnt out**. / Aisyah / was / burnt out / after / the fundraiser.
 - **ready to drop** · *adjective* · means “so tired you might fall down”
   - Swap: Farid [was very tired → was ready to drop] at the end of sports day.
   - Scene: Farid ran in three races on sports day. He **was ready to drop**.
   - Build: Farid / was / ready to drop / at / the end.
+  - Extra 1: Wei Jie [was very tired → was ready to drop] when the long cross-country run ended. / Wei Jie ran the whole cross-country route at East Coast Park, up every slope. He **was ready to drop**. / Wei Jie / was / ready to drop / when / he / finished.
+  - Extra 2: Arjun [was very tired → was ready to drop] after dancing for hours at the Deepavali party. / Arjun danced at the Deepavali party for hours without sitting down once. He **was ready to drop**. / Arjun / was / ready to drop / after / the party.
 - **hit the sack** (chatty) · *verb phrase* · means “go to bed”
   - Swap: “I [went to bed → hit the sack] early after the long day,” said Ben.
   - Scene: Ben felt sleepy after the long day. “I **hit the sack**,” he said.
   - Build: “I / hit the sack / early,” / said Ben.
+  - Extra 1: “I [went to bed → hit the sack] right after the football match,” said Wei Jie. / Wei Jie was too sleepy to watch TV after the football match. Wei Jie yawned and said, “I **hit the sack**.” / “I / hit the sack / early,” / said Wei Jie.
+  - Extra 2: “I [went to bed → hit the sack] at eight o’clock last night,” said Nora. / Nora had to wake at five for the school trip the next day. Nora yawned and said, “I **hit the sack**.” / “I / hit the sack / straight away,” / said Nora.
 - **dog-tired** · *adjective* · means “so tired you cannot go on”
   - Swap: Aisyah [was very tired → was dog-tired] after walking around the zoo.
   - Scene: Aisyah walked around the huge zoo all day. She **was dog-tired**.
   - Build: Aisyah / was / dog-tired / after / the walk.
+  - Extra 1: Rina [was very tired → was dog-tired] after the long school trip to the science centre. / Rina followed her class from exhibit to exhibit at the science centre for hours. She **was dog-tired**. / Rina / was / dog-tired / after / the trip.
+  - Extra 2: Zara [was very tired → was dog-tired] after helping her family clean the flat for Chinese New Year. / Zara swept, mopped and wiped every window in the HDB flat before Chinese New Year. She **was dog-tired**. / Zara / was / dog-tired / after / the cleaning.
 - **out like a light** · *adjective* · means “asleep almost at once”
   - Swap: Kai [fell asleep quickly → was out like a light] when his head touched the pillow.
   - Scene: Kai’s head touched the pillow after a long day. He **was out like a light**.
   - Build: Kai / was / out like a light / at / bedtime.
+  - Extra 1: Farid [fell asleep quickly → was out like a light] on the sofa when the film began. / Farid curled up on the sofa to watch a film after his swimming lesson, and it had only just begun. He **was out like a light**. / Farid / was / out like a light / during / the film.
+  - Extra 2: Ravi [fell asleep quickly → was out like a light] in the car after the trip to the beach. / Ravi buckled his seat belt in the back of the car after a long day at the beach. He **was out like a light**. / Ravi / was / out like a light / in / the car.
 - **dead on one’s feet** · *adjective* · means “so tired you can barely stand”
   - Swap: Hui Min [was very tired → was dead on her feet] after the long school day.
   - Scene: Hui Min had a long day with three tests. She **was dead on her feet**.
   - Build: Hui Min / was / dead on her feet / after / school. CHECK: “dead” is in the phrase. No sentence is about death.
+  - Extra 1: Rina [was very tired → was dead on her feet] after working at her aunt’s hawker stall all evening. / Rina helped her aunt serve noodles at the hawker centre stall from lunch until closing time. She **was dead on her feet**. / Rina / was / dead on her feet / after / the rush.
+  - Extra 2: Priya [was very tired → was dead on her feet] at the end of the school open house. / Priya guided visitors around the school open house all day without sitting down. She **was dead on her feet**. / Priya / was / dead on her feet / by / closing time.
 - **drained** · *single word* · means “emptied of all strength”
   - Swap: Ravi [felt very tired → felt drained] after the long exam.
   - Scene: Ravi finished his last exam paper at noon. He **felt drained**.
   - Build: Ravi / felt / drained / after / the exam.
+  - Extra 1: Daniel [felt very tired → felt drained] after the long chess tournament at the library. / Daniel thought hard through five chess games in a row at the tournament. He **felt drained**. / Daniel / felt / drained / after / the games.
+  - Extra 2: Kai [felt very tired → felt drained] after performing in two shows in one day at the school hall. / Kai played the drums in the morning show and the evening show at the school hall. He **felt drained**. / Kai / felt / drained / after / the shows.
+- **Mild to strong (LD8-1):** worn out → dead tired → dead on one’s feet (why: Worn out is no energy left, the second is hardly able to move, and the third is barely able to stand.)
+- **Mild to strong (LD8-2):** drained → dog-tired → ready to drop (why: Drained is emptied of strength, dog-tired is too tired to go on, and ready to drop is so tired you might fall down.)
+- **Better or too much? (SG8-1):** Daniel played football at recess and then sat down for the English lesson. He ___. Right: **worn out** (other: ready to drop). Why: A recess game leaves you with little energy, not ready to fall, so worn out fits better than ready to drop.
+- **Better or too much? (SG8-2):** Rina walked around the zoo in the hot sun for six hours, then climbed all the stairs home. She ___. Right: **dead on one’s feet** (other: worn out). Why: Six hours in the sun is exhausting, so being on her feet with no strength left fits... .
+- **Better or too much? (SG8-3):** Wei Jie ran the whole cross-country race in the heat and could barely walk to the finishing line. He ___. Right: **ready to drop** (other: worn out). Why: Barely walking after a hard race means he might fall, so ready to drop fits better than worn out.
+- **Better or too much? (SG8-4):** Ethan had been awake since dawn, hiked all day at camp, and could hardly keep his eyes open. He ___. Right: **dead tired** (other: worn out). Why: Hardly keeping his eyes open is extreme sleepiness, so the stronger phrase fits better than worn out.
 - **Story order:** Kai ran in three races on sports day. Then he walked home in the hot sun. In the end, Kai was out like a light before dinner. (why: He races, then walks home, then falls asleep.)
 - **Less is more (LM8-1):** After the long hike, Hana **was dog-tired**. As usual, her brother ~~was ready to drop as he watered~~ the plants. Like every morning, her mother ~~felt drained while she poured~~ the tea. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM8-2):** As usual, Sam ~~was worn out as he brushed~~ his hair. Like every day, his teacher ~~was dead on her feet while she wrote~~ the date. After the school camp, Sam **slept like a log** all afternoon. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -396,42 +606,62 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Ravi [was a welcome sight → was a sight for sore eyes] when he arrived with the umbrella.
   - Scene: Mei waited in the rain until Dad came with an umbrella. He **was a sight for sore eyes**.
   - Build: Dad / was / a sight for sore eyes / at / the gate.
+  - Extra 1: Mum’s van [was a welcome sight → was a sight for sore eyes] to Jia Hao after the long school camp. / Priya missed her pet rabbit badly during the two-week camp. At home, the fluffy rabbit **was a sight for sore eyes**. / The rabbit / was / a sight for sore eyes / at / the door.
+  - Extra 2: The shady tree [was a welcome sight → was a sight for sore eyes] to the sweaty cyclists. / Farid’s group had walked around the zoo for hours in the midday heat. The ice cream stall near the exit **was a sight for sore eyes**. / The stall / was / a sight for sore eyes / to / the tired pupils.
 - **best thing since sliced bread** · *noun phrase* · means “something wonderful and very useful”
   - Swap: Aisyah [called it wonderful → called it the best thing since sliced bread] when she tried the new robot kit.
   - Scene: Aisyah built a moving car in minutes with the robot kit. She **called it the best thing since sliced bread**.
   - Build: Aisyah called it / the best thing since sliced bread / at / lunch.
+  - Extra 1: Siti [called it wonderful → called it the best thing since sliced bread] after using the foldable umbrella for the first time. / Ravi’s grandmother used to carry heavy shopping bags home from the market, until Ravi gave her a small trolley. She **called it the best thing since sliced bread**. / Grandma called it / the best thing since sliced bread / at / the market.
+  - Extra 2: Mei Ling [called it wonderful → called it the best thing since sliced bread] when her teacher showed the class a talking dictionary app. / Wind always tangled Hui Min’s hair at the pool until Aunty gave her a hair band that never slipped. She **called it the best thing since sliced bread**. / Hui Min called it / the best thing since sliced bread / after / swimming.
 - **cream of the crop** · *noun phrase* · means “the very best of a group”
   - Swap: Wei Jie [was among the best → was the cream of the crop] in the school choir this year.
   - Scene: Wei Jie scored the highest marks in the choir audition. He **was the cream of the crop**.
   - Build: Wei Jie / was / the cream of the crop / at / the audition.
+  - Extra 1: Su Lin’s cake [was among the best → was the cream of the crop] at the school bake sale. / Out of two hundred durians at the market stall, Uncle picked the ripest and sweetest one. That durian **was the cream of the crop**. / That durian / was / the cream of the crop / at / the stall.
+  - Extra 2: Ethan [was among the best → was the cream of the crop] runners in the whole district last year. / Hundreds of children sent drawings for the art camp, but only five were chosen for the gallery wall. Rina’s sketch **was the cream of the crop**. / Rina’s sketch / was / the cream of the crop / at / the gallery.
 - **hit the nail on the head** · *verb phrase* · means “say exactly the right thing”
   - Swap: Nora [said exactly the right thing → hit the nail on the head] when she explained why the plant had wilted.
   - Scene: Nora guessed that the plant needed more sunlight, and she was correct. She **hit the nail on the head**.
   - Build: Nora / hit the nail on the head / at / the meeting.
+  - Extra 1: Jun Hao [said exactly the right thing → hit the nail on the head] about why the cake sank. / Ms Lim asked why the class hamster ran all night, and Aisyah guessed it was bored, which was right. She **hit the nail on the head**. / Aisyah / hit the nail on the head / in / the lesson.
+  - Extra 2: Daniel [answered exactly right → hit the nail on the head] when Dad asked where the missing key was. / Everyone argued about what the puzzle picture showed, but Kai said it was a lighthouse, and it was. He **hit the nail on the head**. / Kai / hit the nail on the head / with / his answer.
 - **in the bag** · *adjective* · means “almost certain to be won”
   - Swap: Kai [felt sure of winning → had it in the bag] when his team led by ten points.
   - Scene: Kai’s team was ten points ahead with one minute left. He **had it in the bag**.
   - Build: Kai / had / it in the bag / by / halftime.
+  - Extra 1: Priya [felt sure of winning → had it in the bag] the spelling bee when her rival forgot a word. / Jun Hao’s chess opponent had only a king left, while Jun Hao still had his queen and both rooks. He **had it in the bag**. / Jun Hao / had / it in the bag / after / three moves.
+  - Extra 2: Zara [felt sure of winning → had it in the bag] the race when the other girls slowed at the turn. / In the penalty kicks, Wei Jie’s team led by four goals to one, with only one kick left. He **had it in the bag**. / Wei Jie / had / it in the bag / before / the last kick.
 - **lion’s share** · *noun phrase* · means “the biggest part of something”
   - Swap: Daniel [took the biggest part → took the lion’s share] of the pizza because he was very hungry.
   - Scene: The pizza was cut into eight slices, and Daniel was starving. He **took the lion’s share**.
   - Build: Daniel took / the lion’s share / at / lunch.
+  - Extra 1: Mei Ling [took the biggest part → took the lion’s share] of the shade because she felt very hot. / Twenty children shared one tray of kueh at the party, but Arjun was first in line and very hungry. He **took the lion’s share**. / Arjun took / the lion’s share / at / the party.
+  - Extra 2: Ethan [took the biggest part → took the lion’s share] of the sofa, so his sisters had no room. / Su Lin’s team made most of the posters for the science fair, while the others drew only one each. She **took the lion’s share**. / Su Lin took / the lion’s share / for / the fair.
 - **the best of both worlds** · *noun phrase* · means “all the good things from two choices”
   - Swap: Priya [had every advantage → had the best of both worlds] because her flat was near the beach and the school.
   - Scene: Priya’s flat is close to the park and the shopping mall. She **had the best of both worlds**.
   - Build: Priya / had / the best of both worlds / in / her estate.
+  - Extra 1: Hui Min [had every advantage → had the best of both worlds] because her estate has a pool and a library. / Siti’s flat has a calm garden at the back and a lively food court at the front door. She **had the best of both worlds**. / Siti / had / the best of both worlds / in / her flat.
+  - Extra 2: Raj [had every advantage → had the best of both worlds] because he could join the football team and the choir. / Mum let Zara have half a plate of chicken rice and half a plate of fried noodles at dinner. She **had the best of both worlds**. / Zara / had / the best of both worlds / at / dinner.
 - **the icing on the cake** · *noun phrase* · means “a lovely extra on top of good news”
   - Swap: Raj [got a lovely extra → got the icing on the cake] when his prize came with a free ticket to the zoo.
   - Scene: Raj won the art prize, and the judges gave him a zoo ticket as well. He **got the icing on the cake**.
   - Build: Raj / got / the icing on the cake / at / the end.
+  - Extra 1: Rina [got a lovely extra → got the icing on the cake] when her trip included a free ice cream. / Ravi passed his violin exam, and then his teacher gave him a shiny gold badge. He **got the icing on the cake**. / Ravi / got / the icing on the cake / after / the exam.
+  - Extra 2: Priya [got a lovely extra → got the icing on the cake] when the Deepavali dinner finished with a surprise cake. / Nora got full marks for her project, and her teacher also chose it for the school display. She **got the icing on the cake**. / Nora / got / the icing on the cake / at / assembly.
 - **piece of cake** · *noun phrase* · means “very easy to do”
   - Swap: Mei [found it very easy → found it a piece of cake] when the quiz had only simple sums.
   - Scene: The maths quiz had only simple sums. Mei **found it a piece of cake**.
   - Build: Mei found it / a piece of cake / at / school.
+  - Extra 1: Arjun [found it very easy → found it a piece of cake] to fold the paper boat after his uncle’s lesson. / Su Lin had swum two lengths every week for years, so the test lap at the school pool held no worries. She **found it a piece of cake**. / Su Lin found it / a piece of cake / at / the pool.
+  - Extra 2: Daniel [found it very easy → found it a piece of cake] to tie his shoelaces now that he had practised. / The pancake recipe needed only three things, and Kai had made it with Mum many times. He **found it a piece of cake**. / Kai found it / a piece of cake / in / the kitchen.
 - **on the ball** · *adjective* · means “alert and quick to act”
   - Swap: Zara [was alert and quick → was on the ball] when the teacher asked a tricky question.
   - Scene: The teacher asked a tricky question, and Zara answered at once. She **was on the ball**.
   - Build: Zara / was / on the ball / during / the quiz.
+  - Extra 1: Jia Hao [was alert and quick → was on the ball] when the ball bounced towards the open goal. / The lift doors began to close, and Mei pressed the button just in time to hold them for her grandmother. She **was on the ball**. / Mei / was / on the ball / at / the lift.
+  - Extra 2: Raj [was alert and quick → was on the ball] when the quiz host changed the rules suddenly. / When the fire drill bell rang, Ethan grabbed his bag and led his group to the field before anyone else. He **was on the ball**. / Ethan / was / on the ball / during / the drill.
 - **Story order:** Mei sat down to do the maths quiz. Then she read the first few sums. In the end, Mei found it a piece of cake and finished early. (why: She sits down, reads the sums, then finishes early.)
 - **Less is more (LM9-1):** As usual, Ravi ~~was on the ball as he sharpened~~ his pencil. During the maths quiz, Mei **found it a piece of cake** because she had practised every night. Like every day, Kai ~~had it in the bag when he queued~~ at the canteen. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM9-2):** After an hour in the rain, Dad **was a sight for sore eyes** at the gate. As usual, Priya ~~got the icing on the cake as she poured~~ her milk. Like every day, Zara ~~was the cream of the crop as she walked~~ to school. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -442,42 +672,62 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Farid [faced it bravely → bit the bullet] and ran the whole cross-country route in the rain.
   - Scene: It was raining hard, but Farid still had to run the cross-country route. He **bit the bullet**.
   - Build: Farid / bit the bullet / before / the race.
+  - Extra 1: Aisyah [faced it bravely → bit the bullet] and took the injection at the clinic. / Kai trembled at the edge of the cold pool, but the swimming test started in one minute. He **bit the bullet**. / Kai / bit the bullet / at / the pool.
+  - Extra 2: Ravi [faced it bravely → bit the bullet] and told Mum about his poor test marks. / Siti was nervous about her first solo song, but the audience was already seated in the school hall. She **bit the bullet**. / Siti / bit the bullet / before / the song.
 - **call it a day** · *verb phrase* · means “stop working for now”
   - Swap: Jun Hao [stopped for the day → called it a day] when the sun began to set and he felt tired.
   - Scene: Jun Hao had weeded the garden for three hours, and it was getting dark. He **called it a day**.
   - Build: Jun Hao / called it a day / at / six o’clock.
+  - Extra 1: Farid [stopped for the day → called it a day] when the library announced it was closing. / Nora’s family had cleaned the whole flat for Hari Raya since morning, and everyone’s arms ached. Mum **called it a day**. / Mum / called it a day / at / sunset.
+  - Extra 2: Hui Min [stopped for the day → called it a day] after painting the CCA mural for two hours. / Ravi had solved ten sums, but the numbers began to blur in front of his tired eyes. He **called it a day**. / Ravi / called it a day / after / ten sums.
 - **get your act together** · *verb phrase* · means “start doing things in an organised way”
   - Swap: Priya [became organised → got her act together] when she saw her messy desk before the test.
   - Scene: Priya’s desk was a mess before the big test. She **got her act together**.
   - Build: Priya / got her act together / before / the test.
+  - Extra 1: Mei [became organised → got her act together] after she lost her pencil case twice in one week. / Aisyah kept arriving late for CCA, but this week she wrote a timetable and was early every day. She **got her act together**. / Aisyah / got her act together / before / the show.
+  - Extra 2: Rina [became organised → got her act together] after her teacher warned her about the late homework. / Zara’s bag was always messy and her homework always late, until she made a plan with a tidy folder. She **got her act together**. / Zara / got her act together / for / the exam.
 - **give something a shot** · *verb phrase* · means “try it for the first time”
   - Swap: Ravi [tried it → gave it a shot] when his friend showed him how to juggle.
   - Scene: Ravi’s friend showed him how to juggle three balls. He **gave it a shot**.
   - Build: Ravi / gave it a shot / after / school.
+  - Extra 1: Jia Hao [tried it → gave it a shot] when his uncle offered to teach him chess. / Ethan had never ridden a unicycle, but the CCA teacher held it steady and nodded kindly. He **gave it a shot**. / Ethan / gave it a shot / after / school.
+  - Extra 2: Arjun [tried it → gave it a shot] when the stall owner let him have a go at pulling noodles. / At the science centre, a guide invited Daniel to build a tiny rocket from straws. He **gave it a shot**. / Daniel / gave it a shot / at / the centre.
 - **hit the books** · *verb phrase* · means “study hard”
   - Swap: Su Lin [studied hard → hit the books] when the exams were two weeks away.
   - Scene: Su Lin’s exams were only two weeks away. She **hit the books**.
   - Build: Su Lin / hit the books / after / dinner.
+  - Extra 1: Priya [studied hard → hit the books] after her mum reminded her about the maths test. / Zara’s spelling test was nine days away, so she cleared her desk and opened her notes. She **hit the books**. / Zara / hit the books / on / the weekend.
+  - Extra 2: Hui Min [studied hard → hit the books] after the teacher handed back her poor spelling results. / Nora wanted to score well in her exams, so she turned down the movie and sat at a library desk with her notes. She **hit the books**. / Nora / hit the books / at / the library.
 - **leave no stone unturned** · *verb phrase* · means “try every possible way”
   - Swap: Mei [tried every way → left no stone unturned] to find her lost library card.
   - Scene: Mei’s library card was missing, so she searched every room, bag and drawer. She **left no stone unturned**.
   - Build: Mei / left no stone unturned / at / home.
+  - Extra 1: Siti [tried every way → left no stone unturned] to find her lost kitten near the void deck. / Su Lin needed a rare book for her project, so she asked every librarian, visited three libraries and searched online. She **left no stone unturned**. / Su Lin / left no stone unturned / for / the book.
+  - Extra 2: Nora’s dad [tried every way → left no stone unturned] to find the right piano teacher for her. / Mum wanted the perfect cake for Grandma’s birthday, so she visited every bakery in town and phoned ten more. Mum **left no stone unturned**. / Mum / left no stone unturned / for / the cake.
 - **run like the wind** · *verb phrase* · means “go extremely fast”
   - Swap: Kai [ran extremely fast → ran like the wind] when the school bus started to leave.
   - Scene: The school bus began to leave without Kai. He **ran like the wind**.
   - Build: Kai / ran like the wind / to / the stop.
+  - Extra 1: Jun Hao [ran extremely fast → ran like the wind] across the field when the final bell rang. / Ethan heard the starting whistle at sports day and overtook every other runner in his race. He **ran like the wind**. / Ethan / ran like the wind / at / sports day.
+  - Extra 2: Ravi [ran extremely fast → ran like the wind] to the shelter when the sudden rain began. / Farid saw the ice cream van about to leave the playground, and he had his coins ready. He **ran like the wind**. / Farid / ran like the wind / to / the van.
 - **run out of steam** · *verb phrase* · means “lose all your energy”
   - Swap: Wei Jie [lost all his energy → ran out of steam] halfway through the long hike.
   - Scene: The hike up the hill was long, and Wei Jie was slowing down. He **ran out of steam**.
   - Build: Wei Jie / ran out of steam / during / the hike.
+  - Extra 1: Jia Hao [lost all his energy → ran out of steam] before the last lap of the swimming race. / Arjun had cycled along East Coast Park for hours, and now his legs felt like jelly. He **ran out of steam**. / Arjun / ran out of steam / at / the bridge.
+  - Extra 2: Ravi [lost all his energy → ran out of steam] while dancing at the Deepavali party late in the evening. / Ethan skipped fast at the start, but by the hundredth skip his jumps got lower and lower. He **ran out of steam**. / Ethan / ran out of steam / during / the challenge.
 - **take a crack at it** · *verb phrase* · means “make an attempt”
   - Swap: Zara [made an attempt → took a crack at it] when the teacher asked for someone to solve the puzzle.
   - Scene: The teacher put a hard puzzle on the board and asked for a volunteer. Zara **took a crack at it**.
   - Build: Zara / took a crack at it / after / lunch.
+  - Extra 1: Rina [made an attempt → took a crack at it] when the teacher asked who could build a paper bridge. / Nobody in the family could finish the giant jigsaw, so Grandpa asked Hui Min to fill in the hardest corner. She **took a crack at it**. / Hui Min / took a crack at it / after / dinner.
+  - Extra 2: Aisyah [made an attempt → took a crack at it] even though the sailing knot was very tricky. / Every adult had failed to open Grandma’s stuck jar at the Hari Raya visit, so Aisyah walked forward. She **took a crack at it**. / Aisyah / took a crack at it / during / the visit.
 - **wrap your head around something** · *verb phrase* · means “understand a very hard idea”
   - Swap: Daniel [could not understand it → could not wrap his head around it] even after the teacher explained long division twice.
   - Scene: The teacher explained long division twice, but Daniel was still lost. He **could not wrap his head around it**.
   - Build: Daniel could not / wrap his head around it / at / first. CHECK: this phrase takes “something”; the game stores it as “wrap his/her/my head around”.
+  - Extra 1: Arjun [could not understand it → could not wrap his head around it] even after his sister drew a diagram. / Jun Hao’s cousin told him at the science centre that space has no edge and goes on for ever. He **could not wrap his head around it**. / Jun Hao could not / wrap his head around it / at / the centre.
+  - Extra 2: Farid [could not understand it → could not wrap his head around it] when Dad explained how Wi-Fi travels. / Raj’s sister explained how a robot could learn from pictures, but the idea seemed too big for him. He **could not wrap his head around it**. / Raj could not / wrap his head around it / in / class.
 - **Story order:** Su Lin looked at the calendar on her wall. Next she saw that her exams were close. Finally, Su Lin hit the books every evening. (why: She sees the calendar, notices the exams, then studies.)
 - **Less is more (LM10-1):** As usual, Su Lin ~~hit the books as she brushed~~ her teeth. Like every night, Farid ~~called it a day as he switched~~ off the lamp. When the bus began to leave, Kai **ran like the wind** to the stop. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM10-2):** As usual, Jun Hao ~~gave it a shot as he tied~~ his shoelaces. Like every day, Nora ~~ran out of steam as she walked~~ to class. Before the dentist’s visit, Kai **bit the bullet** and sat still. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -488,42 +738,62 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Priya [listened closely → was all ears] when the teacher began to tell the class about the trip.
   - Scene: The teacher said she had exciting news about the trip. Priya **was all ears**.
   - Build: Priya / was / all ears / during / the talk.
+  - Extra 1: Su Lin [listened closely → was all ears] as Grandpa described his old kampong home. / Grandpa lowered his voice to tell a story from his boyhood. Su Lin **was all ears**. / Su Lin / was / all ears / at / her grandparents’ house.
+  - Extra 2: Rina [listened closely → was all ears] while the guide explained how the robot arm worked. / The science centre guide leaned forward to reveal a surprising fact about the robot. Rina **was all ears**. / Rina / was / all ears / during / the tour.
 - **beat around the bush** · *verb phrase* · means “avoid getting to the point”
   - Swap: Ravi [avoided the point → beat around the bush] instead of saying that he broke the ruler.
   - Scene: Ravi did not want to say that he broke the ruler. He **beat around the bush**.
   - Build: Ravi / beat around the bush / for / ages.
+  - Extra 1: Jia Hao [avoided the point → beat around the bush] instead of admitting he had forgotten his homework. / Mum asked whether Jia Hao had finished his homework, but he only talked about the rain. He **beat around the bush**. / Jia Hao / beat around the bush / at / tuition.
+  - Extra 2: Arjun [avoided the point → beat around the bush] when Grandma asked who ate the last kueh. / Grandma asked who had eaten the last kueh, but Arjun spoke about the lovely weather. He **beat around the bush**. / Arjun / beat around the bush / before / dinner.
 - **elephant in the room** · *noun phrase* · means “an obvious problem nobody mentions”
   - Swap: Aisyah [ignored the obvious problem → ignored the elephant in the room] when the group chatted about everything except the late project.
   - Scene: Nobody in the group mentioned the late project. Aisyah **ignored the elephant in the room**.
   - Build: Aisyah ignored / the elephant in the room / at / lunch.
+  - Extra 1: Siti [ignored the obvious problem → ignored the elephant in the room] as everyone chatted about food, not the leaking roof. / Everyone at the table chatted about food, but nobody mentioned the leaking roof. Siti **ignored the elephant in the room**. / Siti / ignored the elephant in the room / at / dinner.
+  - Extra 2: Hui Min [ignored the obvious problem → ignored the elephant in the room] as the club chatted about snacks, not the missing money. / The CCA members chatted about snacks, but nobody spoke about the missing money. Hui Min **ignored the elephant in the room**. / Hui Min / ignored the elephant in the room / during / lunch.
 - **fish for compliments** · *verb phrase* · means “try to get people to praise you”
   - Swap: Kai [tried to get praise → fished for compliments] by asking everyone whether his new haircut looked good.
   - Scene: Kai asked everybody whether his new haircut looked good. He **fished for compliments**.
   - Build: Kai / fished for compliments / at / school.
+  - Extra 1: Ethan [tried to get praise → fished for compliments] by saying his drawing was terrible and waiting for replies. / Ethan held up his messy drawing and said loudly that it was awful, then waited. He **fished for compliments**. / Ethan / fished for compliments / at / recess.
+  - Extra 2: Jun Hao [tried to get praise → fished for compliments] by sighing that he was the slowest runner. / Jun Hao finished the race in tenth place and sighed that he was so slow. He **fished for compliments**. / Jun Hao / fished for compliments / after / the race.
 - **full of hot air** · *adjective* · means “talking a lot with nothing real behind it”
   - Swap: Jun Hao [talked big but did nothing → was full of hot air] when he promised to win every race.
   - Scene: Jun Hao boasted that he would win every race, but he came last. He **was full of hot air**.
   - Build: Jun Hao / was / full of hot air / at / the track.
+  - Extra 1: Farid [talked big but did nothing → was full of hot air] about the robot he promised to build. / Farid promised loudly to build a robot by Friday, but he had not started. He **was full of hot air**. / Farid / was / full of hot air / at / tuition.
+  - Extra 2: Wei Jie [talked big but did nothing → was full of hot air] about baking cakes for the class. / Wei Jie promised loudly to bake cakes for the whole class, but the oven stayed cold. He **was full of hot air**. / Wei Jie / was / full of hot air / at / recess.
 - **hold one’s tongue** · *verb phrase* · means “stay quiet when you want to speak”
   - Swap: Wei Jie [stayed quiet → held his tongue] although he wanted to correct his friend’s mistake.
   - Scene: Wei Jie wanted to correct his friend, but he knew it would be rude. He **held his tongue**.
   - Build: Wei Jie / held his tongue / during / the talk.
+  - Extra 1: Raj [stayed quiet → held his tongue] while his cousin told a long story full of mistakes. / Raj’s cousin told a story full of mistakes, and Raj wanted to correct him at once. He **held his tongue**. / Raj / held his tongue / at / the table.
+  - Extra 2: Kai [stayed quiet → held his tongue] when Grandpa told the same joke for the third time. / Grandpa told the same joke again, and Kai wanted to say he had heard it. He **held his tongue**. / Kai / held his tongue / during / the visit.
 - **let the cat out of the bag** · *verb phrase* · means “let a secret slip by accident”
   - Swap: Nora [told the secret by mistake → let the cat out of the bag] when she mentioned the surprise party.
   - Scene: Nora promised to keep the surprise party quiet, but she mentioned it to Dad. She **let the cat out of the bag**.
   - Build: Nora / let the cat out of the bag / at / dinner.
+  - Extra 1: Zara [told the secret by mistake → let the cat out of the bag] when she asked about the surprise cake. / Zara promised to keep Dad’s surprise cake quiet, but she thanked Mum for it too early. She **let the cat out of the bag**. / Zara / let the cat out of the bag / at / breakfast.
+  - Extra 2: Mei Ling [told the secret by mistake → let the cat out of the bag] when she gushed about the farewell video. / Mei Ling’s class planned a farewell video for Ms Lee, but Mei Ling hummed its song in front of her. She **let the cat out of the bag**. / Mei Ling / let the cat out of the bag / at / recess.
 - **pipe down** (chatty) · *verb phrase* · means “stop making noise”
   - Swap: “Zara [went quiet → piped down] when the principal walked in,” said Mei.
   - Scene: The principal walked into the noisy hall. “Zara **piped down**,” he said.
   - Build: “Zara / piped down / today,” / said Mei. CHECK: chatty (pipe down). Appears only in dialogue.
+  - Extra 1: “Priya [went quiet → piped down] when the bus driver glanced back,” said Jun Hao. / The bus rang with loud chatter until the driver glanced into his mirror. Jun Hao said, “Priya **piped down**.” / “Priya / piped down / quickly,” / said Jun Hao.
+  - Extra 2: “Rina [went quiet → piped down] when the librarian raised her hand,” said Kai. / The library hummed with whispers until the librarian raised her hand. Kai said, “Rina **piped down**.” / “Rina / piped down / then,” / said Kai.
 - **pull someone’s leg** · *verb phrase* · means “tease a person with a made-up story”
   - Swap: Hui Min [was teasing her friend → was pulling her friend’s leg] when she said the test was cancelled.
   - Scene: Hui Min told her friend that the test was cancelled, but it was a joke. She **was pulling her friend’s leg**.
   - Build: Hui Min / was / pulling her friend’s leg / at / lunch. CHECK: the phrase needs someone’s leg; stored as “was pulling his/her friend’s leg”.
+  - Extra 1: Siti [was teasing her friend → was pulling her friend’s leg] when she said a monkey was in class. / Siti told Mei there was a monkey in their classroom, then burst out giggling. She **was pulling her friend’s leg**. / Siti / was / pulling her friend’s leg / at / recess.
+  - Extra 2: Su Lin [was teasing her friend → was pulling her friend’s leg] by saying the canteen had run out of rice. / Su Lin told Rina the canteen had no rice left, then chuckled at her worried face. She **was pulling her friend’s leg**. / Su Lin / was / pulling her friend’s leg / during / recess.
 - **spill the beans** · *verb phrase* · means “share every private detail”
   - Swap: Farid [revealed the secret → spilled the beans] about the class gift to Ms Tan.
   - Scene: The class planned a secret gift for their teacher, but Farid told her about it. He **spilled the beans**.
   - Build: Farid / spilled the beans / at / lunch.
+  - Extra 1: Daniel [revealed the secret → spilled the beans] about the surprise trip to his cousin. / The family kept the trip to the zoo quiet, but Daniel told his cousin all about it. He **spilled the beans**. / Daniel / spilled the beans / during / the call.
+  - Extra 2: Ravi [revealed the secret → spilled the beans] about the class play before the show. / Ravi’s drama group promised to hide the ending of the play, but he told everyone at the canteen. He **spilled the beans**. / Ravi / spilled the beans / at / recess.
 - **Story order:** The class planned a surprise for Ms Tan. Soon Farid was asked what the class was planning. At last, Farid spilled the beans by accident. (why: The plan is made, Farid is asked, then he lets it out.)
 - **Less is more (LM11-1):** As usual, Priya ~~was all ears as she ate~~ her toast. Like every morning, Wei Jie ~~held his tongue as he waited~~ for the lift. When Ms Tan asked about the gift, Farid **spilled the beans** by accident. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM11-2):** As usual, Kai ~~fished for compliments while he combed~~ his hair. Like every day, Raj ~~was full of hot air as he drank~~ his juice. Before the surprise party, Nora **let the cat out of the bag** to Dad. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -534,42 +804,62 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Mei [annoyed her brother greatly → drove her brother up the wall] by singing the same song all day.
   - Scene: Mei sang the same song all morning, and her brother covered his ears. She **drove her brother up the wall**.
   - Build: Mei / drove her brother up the wall / at / home.
+  - Extra 1: Priya [annoyed her brother greatly → drove her brother up the wall] by tapping her pencil all through his homework. / Priya tapped her pencil on the table for an hour while her brother tried to study. She **drove her brother up the wall**. / Priya / drove her brother up the wall / during / dinner.
+  - Extra 2: Zara [annoyed her brother greatly → drove her brother up the wall] by humming loudly on the long bus ride. / Zara hummed one tune again and again on the long bus ride while her brother groaned. She **drove her brother up the wall**. / Zara / drove her brother up the wall / on / the bus.
 - **egg someone on** · *verb phrase* · means “push a person to do something silly”
   - Swap: Daniel [encouraged his friend → egged his friend on] to jump off the low wall even though it was risky.
   - Scene: Daniel’s friend wanted to jump off the low wall, and Daniel cheered. He **egged his friend on**.
   - Build: Daniel / egged his friend on / at / the park.
+  - Extra 1: Ravi [encouraged his friend → egged his friend on] to eat a whole chilli just for fun. / Ravi’s friend wondered whether to eat a whole chilli, and Ravi kept clapping and chanting for him to try. He **egged his friend on**. / Ravi / egged his friend on / at / the hawker centre.
+  - Extra 2: Farid [encouraged his friend → egged his friend on] to wear a funny wig to assembly. / Farid’s friend was unsure about wearing a funny wig, but Farid kept cheering him forward. He **egged his friend on**. / Farid / egged his friend on / before / assembly.
 - **fan the flames** · *verb phrase* · means “make a bad situation worse”
   - Swap: Raj [made things worse → fanned the flames] when he laughed at the two arguing boys.
   - Scene: Two boys were arguing about a football, and Raj laughed at them. He **fanned the flames**.
   - Build: Raj / fanned the flames / during / the quarrel.
+  - Extra 1: Daniel [made things worse → fanned the flames] when he cheered for one side in the swing quarrel. / Two children were quarrelling over one swing, and Daniel shouted that the little one was cheating. He **fanned the flames**. / Daniel / fanned the flames / at / the playground.
+  - Extra 2: Arjun [made things worse → fanned the flames] when he repeated a rude remark to the angry boys. / Two boys were upset about a rude remark, and Arjun kept repeating it to both. He **fanned the flames**. / Arjun / fanned the flames / during / the argument.
 - **fly off the handle** · *verb phrase* · means “become angry all of a sudden”
   - Swap: Ravi [became very angry → flew off the handle] when someone knocked over his tower of blocks.
   - Scene: Someone knocked over Ravi’s tower of blocks. He **flew off the handle**.
   - Build: Ravi / flew off the handle / at / the noise.
+  - Extra 1: Jun Hao [became very angry → flew off the handle] when his little cousin drew on his homework. / Jun Hao found crayon scribbles across his neat homework, and his cousin giggled. He **flew off the handle**. / Jun Hao / flew off the handle / at / his cousin.
+  - Extra 2: Kai [became very angry → flew off the handle] when the game froze just before he won. / Kai’s tablet froze just as he was about to win the level. He **flew off the handle**. / Kai / flew off the handle / at / the screen.
 - **get out of hand** · *verb phrase* · means “become too wild to control”
   - Swap: Zara’s game [became too wild → got out of hand] when twenty children joined in.
   - Scene: Twenty children ran around at Zara’s party and nobody listened. The party **got out of hand**.
   - Build: The game / got out of hand / during / the break.
+  - Extra 1: The queue [became too wild → got out of hand] when the canteen ran out of chicken rice. / Everyone pushed and shouted for the last plate of chicken rice at recess. The queue **got out of hand**. / The queue / got out of hand / during / recess.
+  - Extra 2: Su Lin’s water game [became too wild → got out of hand] when the whole block joined in. / Su Lin planned a small water game at the void deck, but forty children arrived. The game **got out of hand**. / The water game / got out of hand / at / the void deck.
 - **hit the roof** · *verb phrase* · means “become extremely angry”
   - Swap: Aisyah’s dad [became extremely angry → hit the roof] when he saw the dent in the car.
   - Scene: Aisyah’s dad saw a big dent in the car door. He **hit the roof**.
   - Build: Dad / hit the roof / when / he / saw the dent.
+  - Extra 1: Mum [became extremely angry → hit the roof] when she found muddy shoe prints on the clean floor. / Mum mopped the whole flat, then saw muddy footprints leading from the door to the sofa. She **hit the roof**. / Mum / hit the roof / when / she / saw the mess.
+  - Extra 2: Ms Lee [became extremely angry → hit the roof] when the class lost the borrowed science kit. / Ms Lee found that the class had broken the borrowed science kit and said nothing. She **hit the roof**. / Ms Lee / hit the roof / at / the news.
 - **put one’s foot down** · *verb phrase* · means “firmly refuse to allow something”
   - Swap: Mum [said no firmly → put her foot down] when the children asked to stay up after midnight.
   - Scene: The children begged to stay up after midnight. Mum **put her foot down**.
   - Build: Mum / put her foot down / at / bedtime.
+  - Extra 1: Grandma [said no firmly → put her foot down] when the twins begged for a fourth ice cream. / The twins begged for a fourth ice cream at the market. Grandma **put her foot down**. / Grandma / put her foot down / at / the market.
+  - Extra 2: Ms Lim [said no firmly → put her foot down] when Class 5B asked to skip the spelling test. / Class 5B asked Ms Lim to skip the spelling test and pleaded in a chorus. She **put her foot down**. / Ms Lim / put her foot down / before / the test.
 - **rain on somebody’s parade** · *verb phrase* · means “ruin another person’s happy moment”
   - Swap: Raj [spoiled his sister’s happy moment → rained on his sister’s parade] by saying her cake looked burnt.
   - Scene: Raj’s sister was proud of her cake, but he said it looked burnt. He **rained on his sister’s parade**.
   - Build: Raj / rained on his sister’s parade / during / dinner. CHECK: the sentence has a girl calling her brother’s cake burnt. Mild, but read it.
+  - Extra 1: Ethan [spoiled his sister’s happy moment → rained on his sister’s parade] by telling her the magic show was boring. / Ethan’s sister could not stop smiling about her magic show tickets, but he said it would be boring. He **rained on his sister’s parade**. / Ethan / rained on his sister’s parade / before / the show.
+  - Extra 2: Wei Jie [spoiled his sister’s happy moment → rained on his sister’s parade] by saying her painting looked messy. / Wei Jie’s sister proudly showed him her first painting, and he said the colours were ugly. He **rained on his sister’s parade**. / Wei Jie / rained on his sister’s parade / at / the school fair.
 - **stir up a hornet’s nest** · *verb phrase* · means “cause a lot of trouble and anger”
   - Swap: Nora [caused a lot of trouble → stirred up a hornet’s nest] when she told the class who had cheated.
   - Scene: Nora told the whole class who had copied the answers. She **stirred up a hornet’s nest**.
   - Build: Nora / stirred up a hornet’s nest / at / school.
+  - Extra 1: Hui Min [caused a lot of trouble → stirred up a hornet’s nest] when she said the class monitors were unfair. / Hui Min announced in front of everyone that the monitors picked only their friends. She **stirred up a hornet’s nest**. / Hui Min / stirred up a hornet’s nest / during / the meeting.
+  - Extra 2: Mei Ling [caused a lot of trouble → stirred up a hornet’s nest] when she moved everyone’s seats around without asking. / Mei Ling swapped everyone’s seats before school without asking anybody, and the class came in furious. She **stirred up a hornet’s nest**. / Mei Ling / stirred up a hornet’s nest / before / school.
 - **the last straw** · *noun phrase* · means “the final problem that ends your patience”
   - Swap: For Ravi, the broken pencil [was the final upset → was the last straw] after a bad day.
   - Scene: Ravi had a bad day, and then his pencil snapped. It **was the last straw**.
   - Build: The snapped pencil / was / the last straw / for / poor Ravi.
+  - Extra 1: For Kai, the missed bus [was the final upset → was the last straw] after a day of small troubles. / Kai spilled his milk and lost his seat, and then the bus left without him. That **was the last straw**. / The missed bus / was / the last straw / for / poor Kai.
+  - Extra 2: For Jia Hao, the leaking pen [was the final upset → was the last straw] on top of a long day. / Jia Hao forgot his lunch money, got a low mark, and then his pen leaked all over his bag. That **was the last straw**. / The leaking pen / was / the last straw / for / poor Jia Hao.
 - **Story order:** Ravi built a tall tower of blocks. Then his little brother ran past and knocked it down. Finally, Ravi flew off the handle and shouted. (why: He builds the tower, it is knocked down, then he shouts.)
 - **Less is more (LM12-1):** As usual, Ravi ~~flew off the handle as he opened~~ his lunch box. When the children asked to stay up late, Mum **put her foot down** at once. Like every day, Raj ~~fanned the flames while he sat~~ at his desk. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM12-2):** As usual, Nora ~~hit the roof as she watered~~ the plants. At the meeting, Zara **stirred up a hornet’s nest** by naming who was wrong. Like every day, Kai ~~got out of hand as he fed~~ the fish. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -580,42 +870,62 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Daniel [was kind and patient with his friend → cut his friend some slack] after he forgot the book.
   - Scene: Daniel’s friend forgot the book for the second time, but Daniel stayed patient. He **cut his friend some slack**.
   - Build: Daniel / cut his friend some slack / after / class.
+  - Extra 1: Farid [was gentle with his friend → cut his friend some slack] when the project came in two days late. / Ethan’s friend had been unwell all week and handed in his share of the project very late, but Ethan did not mind. He **cut his friend some slack**. / Jia Hao / cut his friend some slack / at / the library.
+  - Extra 2: Raj [was not strict with his friend → cut his friend some slack] when he kept dropping the ball at practice. / Arjun’s friend kept dropping the ball because he was very tired, but Arjun was not cross at all. He **cut his friend some slack**. / Wei Jie / cut his friend some slack / during / the lesson.
 - **give someone a hand** · *verb phrase* · means “help a person with a task”
   - Swap: Priya [helped her classmate → gave her classmate a hand] with the heavy boxes.
   - Scene: Her classmate could not lift the heavy boxes alone. Priya **gave her classmate a hand**.
   - Build: Priya / gave her classmate a hand / with / the boxes.
+  - Extra 1: Rina [helped her classmate → gave her classmate a hand] with the posters for the school fair. / Su Lin’s classmate was struggling to pin a long banner on the hall wall, so Su Lin walked over and held one end. She **gave her classmate a hand**. / Su Lin / gave her classmate a hand / in / the hall.
+  - Extra 2: Nora [helped her classmate → gave her classmate a hand] with the fractions homework at tuition. / At the void deck, the chain fell off Aisyah’s classmate’s bicycle, and Aisyah knew exactly how to put it back. She **gave her classmate a hand**. / Aisyah / gave her classmate a hand / with / the bicycle.
 - **give someone the cold shoulder** · *verb phrase* · means “ignore a person on purpose”
   - Swap: Kai [ignored his friend → gave his friend the cold shoulder] after they argued about the game.
   - Scene: Kai and his friend argued about the game, and now Kai would not even look at him. He **gave his friend the cold shoulder**.
   - Build: Kai / gave his friend the cold shoulder / at / school.
+  - Extra 1: Jun Hao [ignored his friend → gave his friend the cold shoulder] on the bus because he was still upset. / Jun Hao was upset that his friend had told his secret, so on the bus he stared out of the window and would not reply. He **gave his friend the cold shoulder**. / Jun Hao / gave his friend the cold shoulder / on / the bus.
+  - Extra 2: Daniel [ignored his friend → gave his friend the cold shoulder] at recess after the quarrel about the cards. / Ethan’s old friend waved and called out to him at the canteen, but Ethan turned his back and walked away. He **gave his friend the cold shoulder**. / Ethan / gave his friend the cold shoulder / at / recess.
 - **joined at the hip** · *adjective* · means “always together”
   - Swap: Ravi [was always with his best friend → was joined at the hip to his best friend] at school.
   - Scene: Ravi and his best friend walked, ate and played together every day. He **was joined at the hip to his best friend**.
   - Build: Ravi / was / joined at the hip / with / his friend.
+  - Extra 1: Farid [was never apart from his best friend → was joined at the hip to his best friend] during the school holidays. / Wei Jie and his best friend sat together in class, queued together at recess and went home together, even on weekends. He **was joined at the hip to his best friend**. / Wei Jie / was / joined at the hip / with / his cousin.
+  - Extra 2: Daniel [was always seen with his best friend → was joined at the hip to his best friend] at the East Coast Park picnics. / At the swimming pool, the coach never saw Raj without his best friend beside him. He **was joined at the hip to his best friend**. / Raj / was / joined at the hip / at / the pool.
 - **let someone off the hook** · *verb phrase* · means “free a person from blame”
   - Swap: Zara [excused her friend → let her friend off the hook] when she said sorry for being late.
   - Scene: Zara’s friend was late and said sorry, so Zara did not scold her. She **let her friend off the hook**.
   - Build: Zara / let her friend off the hook / after / school.
+  - Extra 1: Mei Ling [did not blame her friend → let her friend off the hook] for the broken ruler because it was an accident. / At tuition, Rina’s friend accidentally snapped her ruler and looked very worried, but Rina said nobody was at fault. She **let her friend off the hook**. / Rina / let her friend off the hook / at / tuition.
+  - Extra 2: Nora [cleared her friend of blame → let her friend off the hook] when the real culprit owned up to the mess. / Mei Ling thought her friend had hidden the football, but then her little brother admitted that he had taken it. She **let her friend off the hook**. / Mei Ling / let her friend off the hook / after / the talk.
 - **on the same page** · *adjective* · means “understanding and agreeing with others”
   - Swap: Wei Jie [agreed with his teammates → was on the same page as his teammates] about how to win the game.
   - Scene: Wei Jie and his teammates all agreed on the plan for the game. He **was on the same page as his teammates**.
   - Build: Wei Jie / was / on the same page / with / the team.
+  - Extra 1: Jia Hao [was in agreement with his teammates → was on the same page as his teammates] about the colours for their poster. / Before the quiz, Jia Hao’s team talked through the rules until everyone knew who would answer which topic. He **was on the same page as his teammates**. / Jia Hao / was / on the same page / during / the quiz.
+  - Extra 2: Arjun [understood the plan just as his teammates did → was on the same page as his teammates] after the long meeting. / The coach explained the baton order twice until all of the relay runners knew it. Arjun **was on the same page as his teammates**. / Arjun / was / on the same page / at / practice.
 - **see eye to eye** · *verb phrase* · means “have the same opinion”
   - Swap: Hui Min [had the same opinion as her sister → saw eye to eye with her sister] about which pet to adopt.
   - Scene: Hui Min and her sister both wanted a rabbit. She **saw eye to eye with her sister**.
   - Build: Hui Min / saw eye to eye / with / her sister.
+  - Extra 1: Siti [had the same opinion as her sister → saw eye to eye with her sister] about which film to watch on Hari Raya. / At the market, Su Lin and her sister each pointed at the same red bag and called it the prettiest. She **saw eye to eye with her sister**. / Su Lin / saw eye to eye / at / the market.
+  - Extra 2: Priya [shared the view of her sister → saw eye to eye with her sister] on what to cook for their grandmother. / Rina and her sister both thought the new curry puffs at the hawker centre were the best in town. She **saw eye to eye with her sister**. / Rina / saw eye to eye / during / the debate.
 - **social butterfly** · *noun phrase* · means “someone who loves chatting to everyone”
   - Swap: Aisyah [chatted happily to everyone → was a social butterfly] at the school fair.
   - Scene: At the school fair, Aisyah chatted with every single visitor. She **was a social butterfly**.
   - Build: Aisyah / was / a social butterfly / at / the fair.
+  - Extra 1: Zara [was friendly and chatty with everyone → was a social butterfly] at her cousin’s Deepavali open house. / At the Chinese New Year gathering, Su Lin moved from table to table, greeting every aunty, uncle and cousin. She **was a social butterfly**. / Su Lin / was / a social butterfly / at / the party.
+  - Extra 2: Rina [loved talking to new people → was a social butterfly] on the first day of camp. / On the first day of camp, Rina introduced herself to every pupil in the hall before the games began. She **was a social butterfly**. / Rina / was / a social butterfly / during / the camp.
 - **steal someone’s thunder** · *verb phrase* · means “take credit that another person earned”
   - Swap: Raj [took the attention from his friend → stole his friend’s thunder] by announcing his own prize first.
   - Scene: Raj’s friend was about to announce his prize, but Raj spoke first. He **stole his friend’s thunder**.
   - Build: Raj / stole his friend’s thunder / at / assembly. CHECK: “steal” is in the phrase (steal someone’s thunder). No sentence is about stealing; it means taking credit.
+  - Extra 1: Arjun [took the praise his friend deserved → stole his friend’s thunder] by showing the class the model. / Farid’s friend built the winning model, but Farid proudly presented it to the visitors and everyone clapped for him. He **stole his friend’s thunder**. / Farid / stole his friend’s thunder / during / the show.
+  - Extra 2: Wei Jie [ruined his friend’s big moment → stole his friend’s thunder] by announcing the news before he could. / Jun Hao’s friend was ready to reveal the surprise for the birthday girl, but Jun Hao blurted it out first. He **stole his friend’s thunder**. / Jun Hao / stole his friend’s thunder / at / the party.
 - **wet blanket** (chatty) · *noun phrase* · means “a person who spoils others’ fun”
   - Swap: “Ravi [spoiled the fun → was a wet blanket] when he refused to join the game,” said Mei.
   - Scene: Ravi refused to join the game. “He **was a wet blanket**,” she said.
   - Build: “Ravi / was / a wet blanket / today,” / said Mei. CHECK: chatty (wet blanket). Appears only in dialogue.
+  - Extra 1: “Jun Hao [spoiled everyone’s fun → was a wet blanket] at the picnic by moaning,” said Siti. / At the sleepover, Jun Hao kept saying every game was boring. Siti sighed, “He **was a wet blanket**.” / “Jun Hao / was / a wet blanket / again,” / said Siti.
+  - Extra 2: “Farid [spoiled everyone’s fun → was a wet blanket] on the school trip by complaining,” said Nora. / Everyone sang and danced on the bus, but Farid grumbled about the noise. Nora said, “He **was a wet blanket**.” / “Farid / was / a wet blanket / yesterday,” / said Nora.
 - **Story order:** Kai and Jun Hao argued about the game. The next day, Kai walked past Jun Hao in the corridor. In the end, Kai gave his friend the cold shoulder. (why: They argue, then Kai walks past, then he ignores his friend.)
 - **Less is more (LM13-1):** As usual, Aisyah ~~was a social butterfly as she packed~~ her bag. Like every morning, Hui Min ~~was on the same page as her mum while she dressed~~ herself. When the boxes were too heavy, Priya **gave her classmate a hand** at once. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM13-2):** Like every day, Kai ~~was joined at the hip to his shoes while he queued~~ at the gate. As usual, Mei ~~saw eye to eye with her clock as she woke~~ up. When her friend said sorry for being late, Zara **let her friend off the hook** at once. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -626,42 +936,62 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Kai [joined in at once → joined in at the drop of a hat] when his friends asked him to play.
   - Scene: Kai’s friends asked him to play football, and he ran to join them. He **joined in at the drop of a hat**.
   - Build: Kai joined in / at the drop of a hat / after / school.
+  - Extra 1: Ethan [joined in straight away → joined in at the drop of a hat] when Ms Lim needed one more dancer. / A game of five stones at the void deck needed one more player, and nobody had planned it. Jun Hao **joined in at the drop of a hat**. / Arjun joined in / at the drop of a hat / during / recess.
+  - Extra 2: Nora [joined in right away → joined in at the drop of a hat] when Aunty asked who could help wrap ketupat. / A guide at the science centre asked the group for one volunteer to try a game. Raj **joined in at the drop of a hat**. / Siti joined in / at the drop of a hat / at / the party.
 - **by the skin of your teeth** · *adjective* · means “only just, with no time left”
   - Swap: Priya [only just got there → got there by the skin of her teeth] before the doors closed.
   - Scene: Priya ran to the bus stop as the doors began to close. She **got there by the skin of her teeth**.
   - Build: Priya got there / by the skin of her teeth / at / noon.
+  - Extra 1: Su Lin [only just got there → got there by the skin of her teeth] before the school hall doors were locked. / Rina’s tuition class would start at four, and her bus was stuck in traffic until one minute to four. She **got there by the skin of her teeth**. / Aisyah got there / by the skin of her teeth / for / assembly.
+  - Extra 2: Hui Min [only just got there → got there by the skin of her teeth] when the zoo tram was about to leave. / The ferry was pulling away from the jetty, and Mei jumped aboard just as the ramp began to lift. She **got there by the skin of her teeth**. / Zara got there / by the skin of her teeth / before / the bell.
 - **coast is clear** · *noun phrase* · means “no one is around to see”
   - Swap: Ravi [waited until nobody was watching → waited until the coast was clear] before he took a biscuit.
   - Scene: Ravi wanted a biscuit before dinner, but Mum was in the kitchen. He **waited until the coast was clear**.
   - Build: Ravi waited until / the coast was clear / at / home.
+  - Extra 1: Farid [waited until nobody was looking → waited until the coast was clear] before he sneaked a sweet from the jar. / Jia Hao had hidden a comic inside his library book, but the librarian stood right beside him. He **waited until the coast was clear**. / Arjun waited until / the coast was clear / at / recess.
+  - Extra 2: Mei [waited until no one was near → waited until the coast was clear] before she whispered the surprise to Ma. / Grandma was still busy in the living room, so Su Lin could not bring in the surprise cake yet. She **waited until the coast was clear**. / Mei waited until / the coast was clear / at / her grandma’s house.
 - **in the clear** · *adjective* · means “free from danger or blame”
   - Swap: Wei Jie [was safe from blame → was in the clear] when the camera showed who broke the vase.
   - Scene: The camera showed that someone else broke the vase. Wei Jie **was in the clear**.
   - Build: Wei Jie / was / in the clear / at / last.
+  - Extra 1: Jun Hao [was free from blame → was in the clear] when the librarian found the missing book on a shelf. / The PE teacher checked the register and saw that Arjun was at CCA when the ball went missing. He **was in the clear**. / Farid / was / in the clear / after / the check.
+  - Extra 2: Raj [was safe from blame → was in the clear] when the photo showed he was far from the window. / Someone spilt paint in the art room, but Nora had been in the library all lunch with Ms Chen. She **was in the clear**. / Nora / was / in the clear / after / recess.
 - **play it by ear** · *verb phrase* · means “decide as things happen”
   - Swap: Mei [decided as she went → played it by ear] because she did not have a plan for the trip.
   - Scene: Mei had no plan for the day trip. She **played it by ear**.
   - Build: Mei / played it by ear / during / the trip.
+  - Extra 1: Aisyah [decided as things happened → played it by ear] because nobody knew the order of the show. / Hui Min’s cousins arrived early for the Deepavali visit, and nothing had been arranged for the afternoon. She **played it by ear**. / Priya / played it by ear / during / the quiz.
+  - Extra 2: Zara [decided each step as it came → played it by ear] during the treasure hunt at the zoo. / Ms Tan gave Siti a map but no instructions for the zoo trip, so nothing was fixed. She **played it by ear**. / Siti / played it by ear / at / the zoo.
 - **rain or shine** · *noun phrase* · means “whatever the weather is like”
   - Swap: Zara [went jogging whatever the weather → went jogging rain or shine] before the big race.
   - Scene: Zara was training for a big race and never skipped a run. She **went jogging rain or shine**.
   - Build: Zara went jogging / rain or shine / before / dawn.
+  - Extra 1: Su Lin [jogged in any kind of weather → went jogging rain or shine] to stay fit for netball. / Su Lin’s jogging group met at the park every morning, even when it poured or the sun blazed. She **went jogging rain or shine**. / Nora went jogging / rain or shine / after / school.
+  - Extra 2: Rina [ran at the park in every kind of weather → went jogging rain or shine] to prepare for Sports Day. / Zara signed up for the morning jog club, and a storm or a heatwave never kept her at home. She **went jogging rain or shine**. / Rina went jogging / rain or shine / with / her father.
 - **think twice** · *verb phrase* · means “consider carefully before acting”
   - Swap: Nora [considered carefully → thought twice] before she jumped off the high diving board.
   - Scene: The diving board was very high, and Nora looked down at the water. She **thought twice**.
   - Build: Nora / thought twice / before / jumping.
+  - Extra 1: Siti [stopped to consider → thought twice] before she shouted at her friend. / Hui Min’s hand was already on the last piece of cake, but she remembered it was meant for her cousin. She **thought twice**. / Priya / thought twice / at / the stall.
+  - Extra 2: Rina [paused to weigh it up → thought twice] before she climbed the tall tree at the playground. / At the market, Mei saw a toy that cost nearly all her savings. She **thought twice**. / Mei / thought twice / before / buying.
 - **throw caution to the wind** · *verb phrase* · means “take a big risk without worrying”
   - Swap: Jun Hao [took a big risk → threw caution to the wind] and tried out for the school play.
   - Scene: Jun Hao was very shy, but he signed up for the school play anyway. He **threw caution to the wind**.
   - Build: Jun Hao / threw caution to the wind / at / auditions.
+  - Extra 1: Arjun [took a huge chance → threw caution to the wind] and tried the tallest slide at the water park. / Wei Jie had never climbed the high wall at the playground camp, but he scrambled up it with a grin. He **threw caution to the wind**. / Kai / threw caution to the wind / at / camp.
+  - Extra 2: Farid [took a big chance → threw caution to the wind] and entered the cooking contest with a brand new recipe. / Farid had never baked a cake before, but he entered the school baking contest with a recipe he had never tested. He **threw caution to the wind**. / Farid / threw caution to the wind / during / the contest.
 - **turn a blind eye** · *verb phrase* · means “pretend not to see something wrong”
   - Swap: Mr Lee [pretended not to see it → turned a blind eye to it] when the boys ran in the corridor.
   - Scene: The boys ran in the corridor, but Mr Lee kept walking. He **turned a blind eye to it**.
   - Build: Mr Lee / turned a blind eye / to / it.
+  - Extra 1: Uncle Raj [ignored it on purpose → turned a blind eye to it] when the children took extra sweets from the jar. / Mr Tan noticed two pupils sneak into the queue at the canteen, but he said nothing and went on eating his lunch. He **turned a blind eye to it**. / The guard / turned a blind eye / to / it.
+  - Extra 2: Ms Kaur [acted as if she saw nothing → turned a blind eye to it] when two girls whispered during silent reading. / The bus uncle saw a boy put his feet on a seat, but he kept his eyes on the road. He **turned a blind eye to it**. / Uncle Raj / turned a blind eye / to / it.
 - **wild goose chase** · *noun phrase* · means “a hopeless search for something”
   - Swap: Farid [went on a hopeless search → went on a wild goose chase] for his pencil case, which was in his bag all along.
   - Scene: Farid searched all over the school for his pencil case, but it was in his bag. He **went on a wild goose chase**.
   - Build: Farid went on / a wild goose chase / at / school.
+  - Extra 1: Raj [wasted time looking everywhere → went on a wild goose chase] for the hall key that was in his pocket. / A friend said a rare sticker was hidden at the playground, but it was only a joke. After an hour of hunting, Jia Hao **went on a wild goose chase**. / Jia Hao went on / a wild goose chase / in / the library.
+  - Extra 2: Ethan [went on a useless search → went on a wild goose chase] for the right bus stop near the park. / Ethan’s map was upside down, and he walked around the hawker centre for an hour looking for the stall. He **went on a wild goose chase**. / Ethan went on / a wild goose chase / at / the market.
 - **Story order:** Mei and her cousin went to the park. Soon they saw that the rain was coming. In the end, Mei played it by ear and chose a new game. (why: They go to the park, see the rain, then change the plan.)
 - **Less is more (LM14-1):** Like every day, Kai ~~ate his toast rain or shine~~ at breakfast. As usual, Priya ~~thought twice before she closed~~ her bag. When the doors began to close, Mei **got there by the skin of her teeth** at the bus stop. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM14-2):** As usual, Raj ~~turned a blind eye as he swept~~ the floor. Like every night, Su Lin ~~played it by ear while she brushed~~ her teeth. When his pencil case went missing, Farid **went on a wild goose chase** around school. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -672,42 +1002,62 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Kai [was treated the way he treated others → got a taste of his own medicine] when his friend teased him.
   - Scene: Kai often teased his friend, but today his friend teased him back. He **got a taste of his own medicine**.
   - Build: Kai / got / a taste of his own medicine / at / lunch.
+  - Extra 1: Farid [was treated as he treated others → got a taste of his own medicine] when his team left him out. / Farid always chose his friends last for football teams, but today the captain chose him last. He **got a taste of his own medicine**. / Farid / got / a taste of his own medicine / at / recess.
+  - Extra 2: Raj [had the same joke played on him → got a taste of his own medicine] after he hid his sister’s shoes. / Raj hid his sister’s slippers every weekend, but this weekend she hid his. He **got a taste of his own medicine**. / Raj / got / a taste of his own medicine / on / the weekend.
 - **get to the bottom of it** · *verb phrase* · means “find out the real cause”
   - Swap: Priya [found out the real cause → got to the bottom of it] after the sandwiches went missing.
   - Scene: The sandwiches kept going missing from the fridge. Priya **got to the bottom of it**.
   - Build: Priya / got to the bottom of it / at / last.
+  - Extra 1: Rina [worked out what was wrong → got to the bottom of it] after the class plants kept drooping. / The class plants kept drooping even though everyone watered them, so Rina checked every pot, tray and window. She **got to the bottom of it**. / Rina / got to the bottom of it / during / recess.
+  - Extra 2: Zara [found the true cause → got to the bottom of it] after the school bell rang at odd times. / The school bell rang at odd times all week, so Zara kept watching and asking questions. She **got to the bottom of it**. / Zara / got to the bottom of it / by / lunchtime.
 - **go against the grain** · *verb phrase* · means “feel wrong or unnatural to you”
   - Swap: Getting up early [felt unnatural → went against the grain] for Mei because she loved her sleep.
   - Scene: Mei loved to sleep in. A five o’clock alarm **went against the grain** for her.
   - Build: Early rising / went against the grain / for / her. CHECK: the idiom is about what is unnatural for someone; the sentence subject is the activity, not the child.
+  - Extra 1: Talking loudly in public [felt wrong → went against the grain] for Su Lin, who was very quiet. / Su Lin was the quietest girl in class. Shouting cheers in front of the whole school **went against the grain**. / Shouting loudly / went against the grain / for / her.
+  - Extra 2: Eating alone in the canteen [felt strange → went against the grain] to Priya, who loved company. / Priya always chatted with her friends at recess. Eating alone at the canteen **went against the grain**. / Eating alone / went against the grain / at / recess.
 - **jump on the bandwagon** · *verb phrase* · means “join something because it is popular”
   - Swap: Aisyah [joined in because it was popular → jumped on the bandwagon] when everyone began collecting stickers.
   - Scene: Everyone in class suddenly began collecting stickers. Aisyah **jumped on the bandwagon**.
   - Build: Aisyah / jumped on the bandwagon / at / school.
+  - Extra 1: Zara [followed the crowd → jumped on the bandwagon] when every pupil began wearing bright shoelaces. / Suddenly every girl in Primary 5 was wearing bright shoelaces, and Zara had never cared about shoelaces before. She **jumped on the bandwagon**. / Zara / jumped on the bandwagon / after / recess.
+  - Extra 2: Rina [joined the craze → jumped on the bandwagon] after all her cousins began doing a new dance. / All her cousins were posting videos of a new dance at the family gathering, and Rina had not liked dancing before. She **jumped on the bandwagon**. / Rina / jumped on the bandwagon / with / her cousins.
 - **know by heart** · *verb phrase* · means “remember perfectly, word for word”
   - Swap: Su Lin [remembered it perfectly → knew it by heart] after practising the poem every night.
   - Scene: Su Lin practised the poem every night for a week. She **knew it by heart**.
   - Build: Su Lin knew it / by heart / at / the contest.
+  - Extra 1: Hui Min [could say every word of it → knew it by heart] before the National Day show. / Hui Min had sung the National Day song with her class every morning for a month. She **knew it by heart**. / Hui Min knew it / by heart / before / the show.
+  - Extra 2: Nora [remembered it word for word → knew it by heart] after reading the same story every night. / Nora’s little cousin wanted the same bedtime story every night for a month. She **knew it by heart**. / Nora knew it / by heart / for / her cousin.
 - **know something like the back of your hand** · *verb phrase* · means “be completely familiar with it”
   - Swap: Jun Hao [knew it very well → knew it like the back of his hand] after walking the same path to school every day.
   - Scene: Jun Hao walked the same path to school every day for years. He **knew it like the back of his hand**.
   - Build: Jun Hao knew it / like the back of his hand / at / dawn.
+  - Extra 1: The park was easy for Ethan, who [knew it extremely well → knew it like the back of his hand]. / Ethan had cycled in East Coast Park every weekend since he was six. He **knew it like the back of his hand**. / Ethan knew it / like the back of his hand / at / the park.
+  - Extra 2: Daniel [knew it inside out → knew it like the back of his hand] after helping at his uncle’s stall every school holiday. / Daniel helped at his uncle’s hawker stall every school holiday for five years. He **knew it like the back of his hand**. / Daniel knew it / like the back of his hand / at / the stall.
 - **live and learn** · *verb phrase* · means “accept that mistakes teach you things”
   - Swap: Kai [accepted his mistake and moved on → decided to live and learn] after he lost his bus pass.
   - Scene: Kai lost his bus pass and had to pay again. He **decided to live and learn**.
   - Build: Kai decided to / live and learn / at / last.
+  - Extra 1: Wei Jie [chose to learn from his mistake → decided to live and learn] after forgetting his water bottle. / Wei Jie forgot his water bottle on a hot day and had to buy a new one. He **decided to live and learn**. / Wei Jie decided to / live and learn / after / the mix-up.
+  - Extra 2: Raj [accepted the lesson → decided to live and learn] when his kite broke because he used weak string. / Raj’s kite broke in the wind because he had used weak string, but he refused to sulk. He **decided to live and learn**. / Raj decided to / live and learn / at / the park.
 - **on one’s toes** · *adjective* · means “ready and alert”
   - Swap: Ravi [stayed alert → stayed on his toes] while he waited for the ball in the goal.
   - Scene: Ravi was the goalkeeper, and the other team kept shooting. He **stayed on his toes**.
   - Build: Ravi stayed / on his toes / during / the match.
+  - Extra 1: Jun Hao [stayed ready for anything → stayed on his toes] as the quiz questions came fast. / The quiz questions came very fast, and any team could score next. He **stayed on his toes**. / Jun Hao stayed / on his toes / during / the quiz.
+  - Extra 2: Farid [stayed wide awake and ready → stayed on his toes] as he cycled through the crowded market. / Farid cycled slowly through the market, where aunties, trolleys and little children could appear anywhere. He **stayed on his toes**. / Farid stayed / on his toes / at / the market.
 - **slipped someone’s mind** · *verb phrase* · means “be forgotten for a while”
   - Swap: Mei’s homework [was forgotten → slipped her mind] until she reached school.
   - Scene: Mei remembered her homework only after she reached school. It **slipped her mind**.
   - Build: The homework / slipped her mind / at / home.
+  - Extra 1: Zara’s promise to call Grandma [was forgotten → slipped her mind] until the late evening. / Zara had promised to call Grandma after school, but she chatted with friends all afternoon. The promise **slipped her mind**. / The promise / slipped her mind / after / school.
+  - Extra 2: Hui Min’s library book [was forgotten → slipped her mind] until the librarian sent a reminder. / Hui Min had borrowed a library book two weeks ago and tucked it under her bed. The return date **slipped her mind**. / The return date / slipped her mind / for / weeks.
 - **the tip of the iceberg** · *noun phrase* · means “a small part of a bigger problem”
   - Swap: Ravi’s lost pencil [was only a small part of the problem → was only the tip of the iceberg] because his whole bag was a mess.
   - Scene: Ravi lost his pencil, but his whole bag was in a mess. The lost pencil **was only the tip of the iceberg**.
   - Build: The lost pencil was / only the tip of the iceberg / at / best.
+  - Extra 1: The leaking tap [was just a small sign of a bigger problem → was only the tip of the iceberg]. / The leaking tap in Grandma’s kitchen dripped all day, but Dad soon found damp walls and loose pipes too. The tap **was only the tip of the iceberg**. / The leaking tap was / only the tip of the iceberg / at / home.
+  - Extra 2: The noisy fan [was a tiny part of the trouble → was only the tip of the iceberg] in the class. / The classroom fan made a strange noise, and soon the teacher learned that the lights and the door were faulty too. The noisy fan **was only the tip of the iceberg**. / The fan / was only the tip of the iceberg / in / class.
 - **Story order:** Su Lin practised the poem every night. Then she said it out loud to her mum. Finally, on stage, Su Lin knew it by heart. (why: She practises, says it to Mum, then performs on stage.)
 - **Less is more (LM15-1):** As usual, Ravi ~~stayed on his toes as he brushed~~ his hair. Like every day, Mei ~~knew it like the back of her hand as she tied~~ her shoelaces. After a week of practice, Su Lin **knew it by heart** on stage. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM15-2):** When everyone began collecting stickers, Aisyah **jumped on the bandwagon** at once. As usual, Kai ~~decided to live and learn as he ate~~ his rice. Like every day, Zara ~~got to the bottom of it as she brushed~~ her hair. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -718,42 +1068,62 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Swap: Kai [was well again → was back on his feet] after resting at home for three days.
   - Scene: Kai had a bad cold and rested at home for three days. Now he **was back on his feet**.
   - Build: Kai / was / back on his feet / after / a week.
+  - Extra 1: Ravi [was well again → was back on his feet] after a week of rest and warm porridge. / Ravi spent a week in bed with a fever, and today he raced around the field again. He **was back on his feet**. / Ravi / was / back on his feet / after / the fever.
+  - Extra 2: Wei Jie [was well again → was back on his feet] in time for the swimming gala. / Wei Jie had flu all week, but on Saturday he swam laps at the pool again. He **was back on his feet**. / Wei Jie / was / back on his feet / before / the gala.
 - **costs an arm and a leg** · *verb phrase* · means “be extremely expensive”
   - Swap: Mei’s new bicycle [was very expensive → cost an arm and a leg] because it had special gears.
   - Scene: Mei’s new bicycle had special gears and a light frame. It **cost an arm and a leg**.
   - Build: The bicycle / cost an arm and a leg / at / the shop.
+  - Extra 1: The front-row ticket [was very expensive → cost an arm and a leg] because the singer was famous. / The front-row ticket to the famous singer’s show made Dad gasp at its price. It **cost an arm and a leg**. / The ticket / cost an arm and a leg / at / the counter.
+  - Extra 2: The trip to the theme park [was very expensive → cost an arm and a leg] for a family of six. / A family of six wanted to visit a theme park with rides, meals and souvenirs. The trip **cost an arm and a leg**. / The trip / cost an arm and a leg / for / the family.
 - **crack up** · *verb phrase* · means “burst out laughing”
   - Swap: Daniel [burst out laughing → cracked up] when the teacher’s chair made a funny squeak.
   - Scene: The teacher’s chair made a loud, funny squeak. Daniel **cracked up**.
   - Build: Daniel / cracked up / when / he / heard it.
+  - Extra 1: Farid [burst out laughing → cracked up] when the pigeon walked onto the stage. / A pigeon strolled onto the stage during the school concert and bobbed its head. Farid **cracked up**. / Farid / cracked up / when / he / saw it.
+  - Extra 2: Ethan [burst out laughing → cracked up] at the cartoon about a dancing noodle. / The cartoon showed a noodle trying to dance and slipping off the plate. Ethan **cracked up**. / Ethan / cracked up / during / the cartoon.
 - **green with envy** · *adjective* · means “very jealous”
   - Swap: Hui Min [was very jealous → was green with envy] when her cousin showed off a new tablet.
   - Scene: Hui Min’s cousin showed off a shiny new tablet. She **was green with envy**.
   - Build: Hui Min / was / green with envy / at / the party.
+  - Extra 1: Rina [was very jealous → was green with envy] when her friend won the shiny trophy. / Rina’s best friend came home with the biggest prize on Sports Day while Rina got none. She **was green with envy**. / Rina / was / green with envy / at / the stadium.
+  - Extra 2: Aisyah [was very jealous → was green with envy] of her neighbour’s huge new trampoline. / Aisyah looked over the fence at her neighbour’s huge new trampoline and sighed. She **was green with envy**. / Aisyah / was / green with envy / at / the fence.
 - **make yourself scarce** (chatty) · *verb phrase* · means “leave quickly to avoid trouble”
   - Swap: “Kai [went away quickly → made himself scarce] when Mum began to wrap the presents,” said Dad.
   - Scene: Mum began to wrap the birthday presents. “Kai **made himself scarce**,” he said.
   - Build: “Kai / made himself scarce / today,” / said Dad. CHECK: chatty (make yourself scarce). Appears only in dialogue.
+  - Extra 1: “Jun Hao [went away quickly → made himself scarce] when the dishes needed washing,” said Grandma. / The dishes piled up in the sink after the big Deepavali dinner. Grandma said, “Jun Hao **made himself scarce**.” / “Jun Hao / made himself scarce / again,” / said Grandma.
+  - Extra 2: “Arjun [went away quickly → made himself scarce] when the toys needed tidying,” said Ravi. / The cousins started tidying the messy toy room after the party. Ravi said, “Arjun **made himself scarce**.” / “Arjun / made himself scarce / again,” / said Ravi.
 - **nip something in the bud** · *verb phrase* · means “stop a problem early”
   - Swap: Ms Tan [stopped it early → nipped it in the bud] when she saw two children starting to quarrel.
   - Scene: Ms Tan saw two children starting to argue. She **nipped it in the bud**.
   - Build: Ms Tan / nipped it in the bud / at / once.
+  - Extra 1: Mum [stopped it early → nipped it in the bud] when she heard the twins begin to shout at each other. / In the HDB living room, the twins’ voices rose over who should hold the TV remote. Mum **nipped it in the bud**. / Mum / nipped it in the bud / at / home.
+  - Extra 2: Coach Ann [stopped it early → nipped it in the bud] when she noticed the team teasing a new player. / At CCA, a few players started whispering unkind jokes about the new girl. Coach Ann **nipped it in the bud**. / Coach Ann / nipped it in the bud / during / practice.
 - **pig out** (chatty) · *verb phrase* · means “eat far too much”
   - Swap: “Kai [ate far too much → pigged out] at the buffet,” said Dad.
   - Scene: There was a huge birthday buffet. “Kai **pigged out**,” she said.
   - Build: “Kai / pigged out / today,” / said Mum. CHECK: chatty (pig out). Appears only in dialogue.
+  - Extra 1: “Raj [ate far too much → pigged out] at the hawker centre,” said Mum. / The satay stall gave everyone free extra sticks that night. Mum said, “Raj **pigged out**.” / “Raj / pigged out / again,” / said Mum.
+  - Extra 2: “Daniel [ate far too much → pigged out] at the Hari Raya open house,” said Auntie Siti. / The table at the open house was covered with rendang, ketupat and kuih. Auntie Siti said, “Daniel **pigged out**.” / “Daniel / pigged out / today,” / said Auntie.
 - **sweet tooth** · *noun phrase* · means “a great love of sugary food”
   - Swap: Zara [loved sugary food → had a sweet tooth] and always chose cake first.
   - Scene: Zara always picked cake before anything else at the party. She **had a sweet tooth**.
   - Build: Zara / had / a sweet tooth / at / parties.
+  - Extra 1: Rina [loved sugary food → had a sweet tooth] and always asked for extra syrup on her ice kacang. / Rina always asked for extra syrup on her ice kacang and finished every sweet kueh. She **had a sweet tooth**. / Rina / had / a sweet tooth / at / the market.
+  - Extra 2: Su Lin [loved sugary food → had a sweet tooth] so she saved room for dessert at every meal. / Su Lin skipped seconds of rice at Grandma’s house so there was space for pudding. She **had a sweet tooth**. / Su Lin / had / a sweet tooth / at / her grandma’s house.
 - **under the weather** · *adjective* · means “slightly unwell”
   - Swap: Raj [felt slightly unwell → felt under the weather] so he stayed home.
   - Scene: Raj woke up with a sore throat and a tired body. He **felt under the weather**.
   - Build: Raj / felt / under the weather / at / school.
+  - Extra 1: Jia Hao [felt slightly unwell → felt under the weather] after the long PE lesson in the hot sun. / Jia Hao had a mild headache and a runny nose after the PE lesson. He **felt under the weather**. / Jia Hao / felt / under the weather / at / school.
+  - Extra 2: Kai [felt slightly unwell → felt under the weather] on the bus and rested his head on the window. / Kai’s tummy felt a little funny, and his head ached on the way to the zoo. He **felt under the weather**. / Kai / felt / under the weather / on / the bus.
 - **get a kick out of something** · *verb phrase* · means “enjoy it very much”
   - Swap: Priya [enjoyed it very much → got a kick out of it] when her little brother tried to juggle.
   - Scene: Priya’s little brother tried to juggle oranges and dropped them all. She **got a kick out of it**.
   - Build: Priya / got a kick out of it / during / the show.
+  - Extra 1: Mei’s grandpa tried to do a silly dance, and she [enjoyed it very much → got a kick out of it]. / Mei’s grandpa tried a silly dance at the Chinese New Year dinner while everyone clapped. She **got a kick out of it**. / Mei / got a kick out of it / at / dinner.
+  - Extra 2: The puppy chased bubbles around the park, and Zara [enjoyed it very much → got a kick out of it]. / A puppy chased soap bubbles across the grass at East Coast Park, hopping whenever one popped. Zara **got a kick out of it**. / Zara / got a kick out of it / at / the park.
 - **Story order:** Raj woke up with a sore throat. Then he told his mum that his head felt heavy. Finally, Raj admitted that he felt under the weather. (why: He wakes with a sore throat, tells Mum, then admits he is unwell.)
 - **Less is more (LM16-1):** As usual, Daniel ~~felt under the weather as he laced~~ his shoes. Like every day, Priya ~~had a sweet tooth as she walked~~ to class. When her cousin showed off a new tablet, Hui Min **was green with envy** for a moment. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
 - **Less is more (LM16-2):** As usual, Kai ~~got a kick out of it as he buttoned~~ his shirt. Like every night, Zara ~~cracked up as she turned~~ off her lamp. When two children began to quarrel, Ms Tan **nipped it in the bud** at once. (keep the bold one; the struck-through ones are over-dressed ordinary moments)
@@ -1513,4 +1883,45 @@ Read this before any child sees the game. Anything marked **CHECK** is my doubt,
   - Build: Jun Hao / heard / a tapping / inside the box.
   - Ladder: Tell “was curious” · Show “heard a tapping inside the box” · sense: hear · family: curious
 - **Story order:** Mei went to bed in the dark. Soon the house was very quiet. Finally, Mei heard a loud bang. (why: She goes to bed, it gets quiet, then she hears a bang.)
+
+# Author notes: where the AI-drafted v1.0 content is least certain
+
+## NOTES-L11-16.txt
+
+Chatty items (I3-08 pipe down, I8-05 make yourself scarce, I8-07 pig out): the checker needs the scene to end with the blank, so the scene ends “Name ___.” after “X said,” instead of the base pattern “Name ___,” he said. Teacher may want to confirm this reads naturally.
+I4-10 (the last straw): scenes end “That ___.” so “was the last straw” refers back to the event.
+I8-10 (get a kick out of): “it” in the use text refers to the event in the sentence before; check it reads naturally in the Swap sentences.
+Build chunks avoid capitalised last chunks (checker rule), so some names became “poor Kai.” etc.
+
+## NOTES-L2-4.txt
+
+L2-4 doubts:
+- F2-05 wretched with grief: both contexts are loss of a place (old school, grandparents' house) to avoid death; check the grief level suits.
+- F3-03 burst a blood vessel: contexts are strong anger; the idiom itself mentions blood.
+- F4-04 deer caught in the headlights: b chunks need a one-word subject to stay within 12 words (Mei, Zara).
+- Chatty sc ends as: He said, “I ___.” because the checker needs the blank at the very end.
+- F4-02 and F4-08 (and F4-03) can fit similar frightening moments; pupils may find more than one plausible.
+
+## NOTES-L6-8.txt
+
+L6-8: F6-09 fervour and F6-10 zeal sc fit only by 'loved/wanted' cues; F6-04 ripple vs F6-07 burst may both fit mild excitement scenes; F7-04 tender/F7-08 throbbing overlap on sore body part scenes.
+
+## NOTES-ladders.txt
+
+Ordering doubts (please check):
+- LD5-2 (confounded / dumbstruck / stupefied): confounded is puzzlement, not shock, so the scale is loose.
+- LD6-2 (zeal / fervour / bouncing off the walls): zeal and fervour are close; the third is energy, not enthusiasm.
+- LD7-2 (gruelling / torturous / torment): gruelling is about hard effort rather than pain.
+- LD3-2 (outrage / tongue-lashing / burst a blood vessel): mixes feelings with actions.
+- LD2-2 and LD4-2: feeling types differ (disappointment vs sorrow; nerves vs panic), but strength rises.
+- LD8-2 (drained / dog-tired / ready to drop): all close in strength.
+- LD1-3: whale of a time is about enjoyment more than happiness strength.
+
+## NOTES-strength.txt
+
+Level 7 (Pain): phrases are noun-like and tied to body parts, so wrong options are weaker pairs. SG7-4 (excruciating headache vs writhed in pain) is the least clear-cut: both are strong; teacher may wish to review.
+SG7-3: gruelling is tiredness rather than pain; the contrast is "hard effort" versus real pain.
+SG8-2/SG8-4: dead on her feet / dead tired are right only because the wrong option worn out is clearly milder.
+SG3-3: expressed outrage versus exasperated relies on the unfair, public situation.
+SG1-3: having a whale of a time is about fun rather than joy; check it reads as "mild" against in a state of bliss.
 

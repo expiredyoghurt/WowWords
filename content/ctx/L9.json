@@ -1,0 +1,155 @@
+{
+ "level": 9,
+ "items": [
+  {
+   "n": 1,
+   "ctx": [
+    {
+     "sw": "Mum’s van {{was a welcome sight}} to Jia Hao after the long school camp.",
+     "sc": "Priya missed her pet rabbit badly during the two-week camp. At home, the fluffy rabbit ___.",
+     "b": "The rabbit|was|a sight for sore eyes|at|the door."
+    },
+    {
+     "sw": "The shady tree {{was a welcome sight}} to the sweaty cyclists.",
+     "sc": "Farid’s group had walked around the zoo for hours in the midday heat. The ice cream stall near the exit ___.",
+     "b": "The stall|was|a sight for sore eyes|to|the tired pupils."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ctx": [
+    {
+     "sw": "Siti {{called it wonderful}} after using the foldable umbrella for the first time.",
+     "sc": "Ravi’s grandmother used to carry heavy shopping bags home from the market, until Ravi gave her a small trolley. She ___.",
+     "b": "Grandma called it|the best thing since sliced bread|at|the market."
+    },
+    {
+     "sw": "Mei Ling {{called it wonderful}} when her teacher showed the class a talking dictionary app.",
+     "sc": "Wind always tangled Hui Min’s hair at the pool until Aunty gave her a hair band that never slipped. She ___.",
+     "b": "Hui Min called it|the best thing since sliced bread|after|swimming."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ctx": [
+    {
+     "sw": "Su Lin’s cake {{was among the best}} at the school bake sale.",
+     "sc": "Out of two hundred durians at the market stall, Uncle picked the ripest and sweetest one. That durian ___.",
+     "b": "That durian|was|the cream of the crop|at|the stall."
+    },
+    {
+     "sw": "Ethan {{was among the best}} runners in the whole district last year.",
+     "sc": "Hundreds of children sent drawings for the art camp, but only five were chosen for the gallery wall. Rina’s sketch ___.",
+     "b": "Rina’s sketch|was|the cream of the crop|at|the gallery."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ctx": [
+    {
+     "sw": "Jun Hao {{said exactly the right thing}} about why the cake sank.",
+     "sc": "Ms Lim asked why the class hamster ran all night, and Aisyah guessed it was bored, which was right. She ___.",
+     "b": "Aisyah|hit the nail on the head|in|the lesson."
+    },
+    {
+     "sw": "Daniel {{answered exactly right}} when Dad asked where the missing key was.",
+     "sc": "Everyone argued about what the puzzle picture showed, but Kai said it was a lighthouse, and it was. He ___.",
+     "b": "Kai|hit the nail on the head|with|his answer."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "ctx": [
+    {
+     "sw": "Priya {{felt sure of winning}} the spelling bee when her rival forgot a word.",
+     "sc": "Jun Hao’s chess opponent had only a king left, while Jun Hao still had his queen and both rooks. He ___.",
+     "b": "Jun Hao|had|it in the bag|after|three moves."
+    },
+    {
+     "sw": "Zara {{felt sure of winning}} the race when the other girls slowed at the turn.",
+     "sc": "In the penalty kicks, Wei Jie’s team led by four goals to one, with only one kick left. He ___.",
+     "b": "Wei Jie|had|it in the bag|before|the last kick."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ctx": [
+    {
+     "sw": "Mei Ling {{took the biggest part}} of the shade because she felt very hot.",
+     "sc": "Twenty children shared one tray of kueh at the party, but Arjun was first in line and very hungry. He ___.",
+     "b": "Arjun took|the lion’s share|at|the party."
+    },
+    {
+     "sw": "Ethan {{took the biggest part}} of the sofa, so his sisters had no room.",
+     "sc": "Su Lin’s team made most of the posters for the science fair, while the others drew only one each. She ___.",
+     "b": "Su Lin took|the lion’s share|for|the fair."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ctx": [
+    {
+     "sw": "Hui Min {{had every advantage}} because her estate has a pool and a library.",
+     "sc": "Siti’s flat has a calm garden at the back and a lively food court at the front door. She ___.",
+     "b": "Siti|had|the best of both worlds|in|her flat."
+    },
+    {
+     "sw": "Raj {{had every advantage}} because he could join the football team and the choir.",
+     "sc": "Mum let Zara have half a plate of chicken rice and half a plate of fried noodles at dinner. She ___.",
+     "b": "Zara|had|the best of both worlds|at|dinner."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ctx": [
+    {
+     "sw": "Rina {{got a lovely extra}} when her trip included a free ice cream.",
+     "sc": "Ravi passed his violin exam, and then his teacher gave him a shiny gold badge. He ___.",
+     "b": "Ravi|got|the icing on the cake|after|the exam."
+    },
+    {
+     "sw": "Priya {{got a lovely extra}} when the Deepavali dinner finished with a surprise cake.",
+     "sc": "Nora got full marks for her project, and her teacher also chose it for the school display. She ___.",
+     "b": "Nora|got|the icing on the cake|at|assembly."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "ctx": [
+    {
+     "sw": "Arjun {{found it very easy}} to fold the paper boat after his uncle’s lesson.",
+     "sc": "Su Lin had swum two lengths every week for years, so the test lap at the school pool held no worries. She ___.",
+     "b": "Su Lin found it|a piece of cake|at|the pool."
+    },
+    {
+     "sw": "Daniel {{found it very easy}} to tie his shoelaces now that he had practised.",
+     "sc": "The pancake recipe needed only three things, and Kai had made it with Mum many times. He ___.",
+     "b": "Kai found it|a piece of cake|in|the kitchen."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ctx": [
+    {
+     "sw": "Jia Hao {{was alert and quick}} when the ball bounced towards the open goal.",
+     "sc": "The lift doors began to close, and Mei pressed the button just in time to hold them for her grandmother. She ___.",
+     "b": "Mei|was|on the ball|at|the lift."
+    },
+    {
+     "sw": "Raj {{was alert and quick}} when the quiz host changed the rules suddenly.",
+     "sc": "When the fire drill bell rang, Ethan grabbed his bag and led his group to the field before anyone else. He ___.",
+     "b": "Ethan|was|on the ball|during|the drill."
+    }
+   ]
+  }
+ ]
+}
